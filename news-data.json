@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "fetchedAt": "2026-11-28T20:11:47.838385+00:00",
+  "fetchedAt": "2026-11-28T20:59:23.107953+00:00",
   "retentionDays": 3,
-  "count": 350,
+  "count": 340,
   "items": [
     {
       "id": "kyivinfo-9723e43cb530",
@@ -3402,106 +3402,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/108862",
       "publishedAt": "2026-11-25T21:00:43+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-b9ac43f321e7",
-      "title": "😱",
-      "text": "😱 ❗️ ПЕРШІ ЖАХЛИВІ КАДРИ З МІСЦЬ ВЛУЧАННЯ У КИЄВІ/ОБЛАСТІ Дивитись 👇🏽 👇🏽 👇🏽 https://t.me/+NGXyG3sT5qZkZjEy https://t.me/+NGXyG3sT5qZkZjEy https://t.me/+NGXyG3sT5qZkZjEy",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108861",
-      "publishedAt": "2026-11-25T20:52:45+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-aed5927e76b5",
-      "title": "Протягом вечора/ночі можливі повторні пуски, будьте уважні",
-      "text": "Протягом вечора/ночі можливі повторні пуски, будьте уважні",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34393",
-      "publishedAt": "2026-11-25T20:50:20+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-2cb3d4beeb3a",
-      "title": "ВИБУХИ",
-      "text": "ВИБУХИ 💥 перший залп вже впав. Чисто. Увага до нових! ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108860",
-      "publishedAt": "2026-11-25T20:50:04+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-5d4e3667993b",
-      "title": "ВИБУХИ",
-      "text": "ВИБУХИ 💥 перший залп вже впав. Чисто. Увага до нових! ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108859",
-      "publishedAt": "2026-11-25T20:47:36+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-e9e4f76d8890",
-      "title": "Поки все",
-      "text": "Поки все",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34392",
-      "publishedAt": "2026-11-25T20:46:51+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-273acb185366",
-      "title": "4х балістичні РАКЕТИ",
-      "text": "4х балістичні РАКЕТИ 🚀 ⚠️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108858",
-      "publishedAt": "2026-11-25T20:46:35+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-03d9f323d978",
-      "title": "4 цілі",
-      "text": "4 цілі",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34391",
-      "publishedAt": "2026-11-25T20:46:02+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-f45597439f47",
-      "title": "Балістика на Київ",
-      "text": "Балістика на Київ",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34390",
-      "publishedAt": "2026-11-25T20:45:33+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-43cba86b8955",
-      "title": "🔴",
-      "text": "🔴 🔴 🔴 ❗️ БАЛІСТИКА НА КИЇВ 🚀 в укриття! ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108857",
-      "publishedAt": "2026-11-25T20:45:13+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-ea1f5d8441e1",
-      "title": "⚠️",
-      "text": "⚠️ ❗️ УВАГА! ПОВІТРЯНА ТРИВОГА! Всі в УКРИТТЯ! Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108856",
-      "publishedAt": "2026-11-25T20:45:01+00:00",
       "importance": "red"
     }
   ]

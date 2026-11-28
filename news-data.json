@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-11-28T18:15:48.762956+00:00",
+  "fetchedAt": "2026-11-28T19:18:09.569150+00:00",
   "retentionDays": 3,
-  "count": 374,
+  "count": 370,
   "items": [
+    {
+      "id": "kyivinfo-ccd693269601",
+      "title": "❄",
+      "text": "❄ «Зимова країна» офіційно запрацювала на ВДНГ у Києві. 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109138",
+      "publishedAt": "2026-11-28T18:39:55+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivnebo-f98b94aa3b6b",
       "title": "Ваші пару гривень, можуть врятувати комусь життя.  Долучіться, будь ласка, до збору на перехоплювачі реактивних",
@@ -3693,56 +3703,6 @@
       "url": "https://t.me/kievinfo_kyiv/108846",
       "publishedAt": "2026-11-25T19:54:39+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-f80f5c015fc9",
-      "title": "😳",
-      "text": "😳 500 грн коштуватиме проїзд тунелем під Києвом – і це в одну сторону, – голова Спілки споживачів комунальних послуг Олег Попенко. 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108843",
-      "publishedAt": "2026-11-25T19:06:42+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-32d29670f208",
-      "title": "ПЗДЦ",
-      "text": "ПЗДЦ 😱 🤯 момент влучання Герань-5 в Малині Здається, чоловік який проходив повз навіть не замітив 😳 Стежити за обстановкою на Житомирщині можна тут - https://t.me/+JcrDtGY76AZiZTIy ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108839",
-      "publishedAt": "2026-11-25T18:32:44+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-81773d0e9527",
-      "title": "Відбій",
-      "text": "Відбій",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34377",
-      "publishedAt": "2026-11-25T18:31:11+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-a4cc85f04122",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108838",
-      "publishedAt": "2026-11-25T18:30:45+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-4a1cf0e6232a",
-      "title": "Так і кружляє біля Борисполя",
-      "text": "Так і кружляє біля Борисполя",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34376",
-      "publishedAt": "2026-11-25T18:16:11+00:00",
-      "importance": "normal"
     }
   ]
 }

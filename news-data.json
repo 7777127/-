@@ -1,9 +1,109 @@
 {
   "ok": true,
-  "fetchedAt": "2026-11-28T16:40:07.690140+00:00",
+  "fetchedAt": "2026-11-28T17:28:07.888467+00:00",
   "retentionDays": 3,
-  "count": 392,
+  "count": 395,
   "items": [
+    {
+      "id": "kyivnebo-8d1b5cc96529",
+      "title": "Ваші пару гривень, можуть врятувати комусь життя.  Долучіться, будь ласка, до збору на перехоплювачі реактивних",
+      "text": "Ваші пару гривень, можуть врятувати комусь життя. Долучіться, будь ласка, до збору на перехоплювачі реактивних 👇 https://send.monobank.ua/jar/8mYjydzumw",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34552",
+      "publishedAt": "2026-11-28T17:20:26+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivinfo-a764165f7ec6",
+      "title": "❗️",
+      "text": "❗️ Відтепер ЗМІ заборонено публікувати кадри руйнувань критичної інфраструктури та ходу будівництва захисних споруд, — указ Зеленського ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109136",
+      "publishedAt": "2026-11-28T17:12:40+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-3213329f9a5b",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109135",
+      "publishedAt": "2026-11-28T17:10:30+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-85fb571a735d",
+      "title": "Зняли ціль",
+      "text": "Зняли ціль 💥 ✈️ але там новий вже летить…",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109134",
+      "publishedAt": "2026-11-28T17:07:51+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-1c4c35b7106f",
+      "title": "Крюківщина",
+      "text": "Крюківщина",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109133",
+      "publishedAt": "2026-11-28T17:04:18+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-8625f1fa5ad0",
+      "title": "Маневрує в передмісті. Наразі на Васильків",
+      "text": "Маневрує в передмісті. Наразі на Васильків",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109132",
+      "publishedAt": "2026-11-28T17:02:41+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-a66e831fdfde",
+      "title": "Реактивний БпЛА курсом на Чабани/Київ з півдня.",
+      "text": "Реактивний БпЛА курсом на Чабани/Київ з півдня.",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109131",
+      "publishedAt": "2026-11-28T16:55:04+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-e1620d15108c",
+      "title": "Слабенько йдемо, хто ще не закинув, прошу долучитися до збору на перехоплення реактивних   https://send.monobank.ua/jar/...",
+      "text": "Слабенько йдемо, хто ще не закинув, прошу долучитися до збору на перехоплення реактивних https://send.monobank.ua/jar/8mYjydzumw",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34551",
+      "publishedAt": "2026-11-28T16:51:03+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-5f719532f709",
+      "title": "Сам Київ наразі без загроз",
+      "text": "Сам Київ наразі без загроз",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34550",
+      "publishedAt": "2026-11-28T16:49:34+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-53255001fa4b",
+      "title": "Глеваха, Васильків",
+      "text": "Глеваха, Васильків",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34549",
+      "publishedAt": "2026-11-28T16:46:25+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-8fd15bf64537",
       "title": "✈️",
@@ -3852,76 +3952,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/108827",
       "publishedAt": "2026-11-25T17:38:16+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-9d430526fc7c",
-      "title": "❄️",
-      "text": "❄️ Справжня зимова казка накрила сьогодні центр столиці, — місцеві жителі. 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108821",
-      "publishedAt": "2026-11-25T17:15:36+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-a61748b4eff6",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108820",
-      "publishedAt": "2026-11-25T17:10:35+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-6250f9325a83",
-      "title": "💥",
-      "text": "💥 Все. Київщина - дорозвідка по БпЛА ✈️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108819",
-      "publishedAt": "2026-11-25T17:07:11+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-d93911b7eb0e",
-      "title": "Київ наразі без загроз",
-      "text": "Київ наразі без загроз",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34364",
-      "publishedAt": "2026-11-25T17:06:30+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-d066b188b9b7",
-      "title": "Реактивний біля Жукина",
-      "text": "Реактивний біля Жукина",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34363",
-      "publishedAt": "2026-11-25T17:04:15+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-383883e07fd0",
-      "title": "1х реактивний повз Димер намагатиметься прориватися до нас.",
-      "text": "1х реактивний повз Димер намагатиметься прориватися до нас.",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108818",
-      "publishedAt": "2026-11-25T17:03:21+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-1a51bebdf8e8",
-      "title": "🟡",
-      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108817",
-      "publishedAt": "2026-11-25T17:02:57+00:00",
       "importance": "red"
     }
   ]

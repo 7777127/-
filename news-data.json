@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "fetchedAt": "2026-11-29T02:16:34.241450+00:00",
+  "fetchedAt": "2026-11-29T03:11:31.040536+00:00",
   "retentionDays": 3,
-  "count": 313,
+  "count": 312,
   "items": [
     {
       "id": "kyivinfo-ea7bad575b2d",
@@ -3122,16 +3122,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/108881",
       "publishedAt": "2026-11-26T03:19:25+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-c134b47d43a6",
-      "title": "🟡",
-      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Загроза по реактивному з Чернігівщини Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108880",
-      "publishedAt": "2026-11-26T02:17:02+00:00",
       "importance": "red"
     }
   ]

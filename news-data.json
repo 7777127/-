@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-11-29T12:12:53.284806+00:00",
+  "fetchedAt": "2026-11-29T13:12:18.385050+00:00",
   "retentionDays": 3,
-  "count": 314,
+  "count": 310,
   "items": [
+    {
+      "id": "kyivnebo-8a870e21cbc8",
+      "title": "Треба сьогодні закрити збір на перехоплювачі для реактивних  Закиньте, хто скільки може",
+      "text": "Треба сьогодні закрити збір на перехоплювачі для реактивних Закиньте, хто скільки може 🙏 https://send.monobank.ua/jar/8mYjydzumw",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34557",
+      "publishedAt": "2026-11-29T12:42:53+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivnebo-be709ce25657",
       "title": "Треба сьогодні закрити збір на перехоплювачі для реактивних  Закиньте, хто скільки може",
@@ -3092,56 +3102,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/108914",
       "publishedAt": "2026-11-26T13:46:48+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-42552cce7337",
-      "title": "🔴",
-      "text": "🔴 ВЖЕ завтра у всіх ТРЦ 😁 ➡️ ти знаєш кому то надіслати. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108913",
-      "publishedAt": "2026-11-26T13:09:50+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-1b74cb6d419b",
-      "title": "Очікуємо на відбої",
-      "text": "Очікуємо на відбої",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34411",
-      "publishedAt": "2026-11-26T12:46:33+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-a6dd9fbb131d",
-      "title": "Наче все",
-      "text": "Наче все",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34410",
-      "publishedAt": "2026-11-26T12:45:48+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-2824cd5dd925",
-      "title": "Реактивний на Бровари",
-      "text": "Реактивний на Бровари",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34409",
-      "publishedAt": "2026-11-26T12:43:34+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-333b49ab36fe",
-      "title": "‼️",
-      "text": "‼️ Більше не буде туалетного паперу, рушників та серветок «Сніжна Панда» — компанія припиняє роботу в Україні через російські масовані атаки Росія атакувала підприємство вже 5 разів — останній удар знищив повністю все обладнання , воно не підлягає ремонту. Через закриття компанії не буде й брендів: «Ніжний дотик», «Zoo Zoo», «Helper» та «Helper Professional». ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108906",
-      "publishedAt": "2026-11-26T12:35:34+00:00",
       "importance": "red"
     }
   ]

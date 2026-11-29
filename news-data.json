@@ -1,9 +1,59 @@
 {
   "ok": true,
-  "fetchedAt": "2026-11-29T04:10:38.453505+00:00",
+  "fetchedAt": "2026-11-29T05:17:27.420160+00:00",
   "retentionDays": 3,
-  "count": 312,
+  "count": 311,
   "items": [
+    {
+      "id": "kyivinfo-6b84080d0599",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109163",
+      "publishedAt": "2026-11-29T05:13:09+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-7f625eab311e",
+      "title": "✈️",
+      "text": "✈️ реактивний БпЛА повз Козин на Васильків - Фастів ✈️ ✈️ Детальний рух ШАХЕДІВ описується на нашому спеціалізованому каналі – @kievinform_ua1 @kievinform_ua1 @kievinform_ua1 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109162",
+      "publishedAt": "2026-11-29T04:36:17+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-8c5f60b01dab",
+      "title": "реактив в бік Броварів",
+      "text": "реактив в бік Броварів",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109161",
+      "publishedAt": "2026-11-29T04:33:10+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-d823a64b57a1",
+      "title": "реактив в бік Броварів",
+      "text": "реактив в бік Броварів",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109160",
+      "publishedAt": "2026-11-29T04:28:20+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-5d1eeacba0d3",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109159",
+      "publishedAt": "2026-11-29T04:27:40+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-dec5a13f3ea6",
       "title": "🟡",
@@ -3062,66 +3112,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/108896",
       "publishedAt": "2026-11-26T05:39:29+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-63774f4cd2fe",
-      "title": "7 постраждалих внаслідок нічної атаки на",
-      "text": "7 постраждалих внаслідок нічної атаки на Київ, – ДСНС. Уночі ворог атакував Деснянський район столиці. За однією з адрес унаслідок влучання виникли пожежі та сталися руйнування в нежитлових будівлях. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108887",
-      "publishedAt": "2026-11-26T05:11:08+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-5944396ede84",
-      "title": "Димер/Вишгород-увага 1x наразі йде високо",
-      "text": "Димер/Вишгород-увага 1x наразі йде високо 🇺🇦 : маневрує в області",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108886",
-      "publishedAt": "2026-11-26T05:08:02+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-ad881d709950",
-      "title": "РБПЛА 600 метрів, йде у бік Вишгорода",
-      "text": "РБПЛА 600 метрів, йде у бік Вишгорода",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108885",
-      "publishedAt": "2026-11-26T05:00:41+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-31f6a1cf7836",
-      "title": "РБПЛА 600 метрів, йде у бік Вишгорода",
-      "text": "РБПЛА 600 метрів, йде у бік Вишгорода",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108884",
-      "publishedAt": "2026-11-26T04:55:58+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-c6def89609cd",
-      "title": "🟡",
-      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108883",
-      "publishedAt": "2026-11-26T04:55:27+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-ec09adb71598",
-      "title": "🟡",
-      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108882",
-      "publishedAt": "2026-11-26T04:37:00+00:00",
       "importance": "red"
     }
   ]

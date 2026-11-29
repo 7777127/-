@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-11-29T09:29:05.516605+00:00",
+  "fetchedAt": "2026-11-29T10:27:49.718552+00:00",
   "retentionDays": 3,
   "count": 313,
   "items": [
+    {
+      "id": "kyivnebo-053def81c1f2",
+      "title": "Треба сьогодні закрити збір на перехоплювачі для реактивних",
+      "text": "Треба сьогодні закрити збір на перехоплювачі для реактивних Закиньте, хто скільки може 🙏 https://send.monobank.ua/jar/8mYjydzumw",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34555",
+      "publishedAt": "2026-11-29T10:09:04+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-4781746e232f",
       "title": "📆",
@@ -3122,16 +3132,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/108903",
       "publishedAt": "2026-11-26T10:28:03+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-d509c23a3471",
-      "title": "☠️",
-      "text": "☠️ На Фастівщині в Мотовиловке збили людину потягом ㅤ 👉🏽 Надіслати матеріал 👉🏽 ПІДПИСАТИСЬ ⤵️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108902",
-      "publishedAt": "2026-11-26T09:42:55+00:00",
       "importance": "normal"
     }
   ]

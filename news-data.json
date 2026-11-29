@@ -1,9 +1,29 @@
 {
   "ok": true,
-  "fetchedAt": "2026-11-29T16:34:44.112895+00:00",
+  "fetchedAt": "2026-11-29T17:25:35.404556+00:00",
   "retentionDays": 3,
-  "count": 295,
+  "count": 297,
   "items": [
+    {
+      "id": "kyivnebo-b3354826b92f",
+      "title": "Треба сьогодні закрити збір на перехоплювачі для реактивних  Закиньте, хто скільки може",
+      "text": "Треба сьогодні закрити збір на перехоплювачі для реактивних Закиньте, хто скільки може 🙏 https://send.monobank.ua/jar/8mYjydzumw",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34560",
+      "publishedAt": "2026-11-29T16:53:34+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-f7b5bdf8ab94",
+      "title": "#",
+      "text": "# нампишуть 🤯 БІЙКА на пішохідному з озброєним чоловіком на Борщагівці Калібрів квадрат 😌 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109182",
+      "publishedAt": "2026-11-29T16:48:48+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-55d76a8f135f",
       "title": "🔴",

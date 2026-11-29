@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-11-29T08:35:19.183441+00:00",
+  "fetchedAt": "2026-11-29T09:29:05.516605+00:00",
   "retentionDays": 3,
-  "count": 312,
+  "count": 313,
   "items": [
+    {
+      "id": "kyivinfo-4781746e232f",
+      "title": "📆",
+      "text": "📆 Сьогодні святкують День воздухана 💨 Ти знаєш, кого привітати 😎 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109171",
+      "publishedAt": "2026-11-29T09:26:10+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-d2c567c566fd",
       "title": "🥹",

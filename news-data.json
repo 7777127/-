@@ -1,9 +1,29 @@
 {
   "ok": true,
-  "fetchedAt": "2026-11-29T06:16:29.307785+00:00",
+  "fetchedAt": "2026-11-29T07:38:41.457988+00:00",
   "retentionDays": 3,
-  "count": 311,
+  "count": 312,
   "items": [
+    {
+      "id": "kyivinfo-c18773bdb2b7",
+      "title": "🤩",
+      "text": "🤩 🎄 Ялинка в «Ретровілі» – з акцентами британської класики: Паддінгтоном і телефонною будкою. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109167",
+      "publishedAt": "2026-11-29T06:32:44+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-82add5fd2563",
+      "title": "💡",
+      "text": "💡 Для Київщини оновлено г рафік відключення світла на сьогодні 🔜 Підписатись @kyivsvitlo_dtek",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109166",
+      "publishedAt": "2026-11-29T06:21:56+00:00",
+      "importance": "orange"
+    },
     {
       "id": "kyivinfo-fd6b26d74276",
       "title": "✅",
@@ -3103,16 +3123,6 @@
       "url": "https://t.me/kievinfo_kyiv/108901",
       "publishedAt": "2026-11-26T08:23:21+00:00",
       "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-41fa7bd790c2",
-      "title": "❗️",
-      "text": "❗️ Моменти удару по Києву. Протягом ночі уважно до повідомлень. Може бути повторно 🚀 🥊 Кличко: Четверо постраждалих у Києві внаслідок атаки ворога. Двох медики госпіталізували. Наразі обидва поранених — у тяжкому стані. Двом іншим постраждалим надали допомогу…",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108899",
-      "publishedAt": "2026-11-26T07:22:01+00:00",
-      "importance": "red"
     }
   ]
 }

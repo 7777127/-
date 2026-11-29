@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "fetchedAt": "2026-11-29T01:04:09.203918+00:00",
+  "fetchedAt": "2026-11-29T02:16:34.241450+00:00",
   "retentionDays": 3,
-  "count": 316,
+  "count": 313,
   "items": [
     {
       "id": "kyivinfo-ea7bad575b2d",
@@ -3132,36 +3132,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/108880",
       "publishedAt": "2026-11-26T02:17:02+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-11a2a03edf3f",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108879",
-      "publishedAt": "2026-11-26T02:02:14+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-66d62978657e",
-      "title": "🟡",
-      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Загроза по БпЛА Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108878",
-      "publishedAt": "2026-11-26T01:50:05+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-a23f52cdc19f",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108877",
-      "publishedAt": "2026-11-26T01:07:53+00:00",
       "importance": "red"
     }
   ]

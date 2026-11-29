@@ -1,9 +1,29 @@
 {
   "ok": true,
-  "fetchedAt": "2026-11-29T05:17:27.420160+00:00",
+  "fetchedAt": "2026-11-29T06:16:29.307785+00:00",
   "retentionDays": 3,
   "count": 311,
   "items": [
+    {
+      "id": "kyivinfo-fd6b26d74276",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109165",
+      "publishedAt": "2026-11-29T06:15:05+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-5188b9f1b2c3",
+      "title": "🟡",
+      "text": "🟡 Жовтий рівень тривоги • Бориспільський район (Київська обл.) • Броварський район (Київська обл.) Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109164",
+      "publishedAt": "2026-11-29T06:04:00+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-6b84080d0599",
       "title": "✅",
@@ -3092,26 +3112,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/108899",
       "publishedAt": "2026-11-26T07:22:01+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-538f2143f185",
-      "title": "🤯",
-      "text": "🤯 На Дарницькому вокзалі людина впала у проміжок між платформою та вагоном потяга. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108897",
-      "publishedAt": "2026-11-26T05:55:38+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-3960d6d66101",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108896",
-      "publishedAt": "2026-11-26T05:39:29+00:00",
       "importance": "red"
     }
   ]

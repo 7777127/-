@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "fetchedAt": "2026-11-29T22:25:27.897028+00:00",
+  "fetchedAt": "2026-11-29T23:13:42.525880+00:00",
   "retentionDays": 3,
-  "count": 289,
+  "count": 285,
   "items": [
     {
       "id": "kyivinfo-1ebed2aa55f2",
@@ -2852,46 +2852,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/108950",
       "publishedAt": "2026-11-27T00:31:35+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-91f3ceaf985b",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108949",
-      "publishedAt": "2026-11-26T23:07:51+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-78a4b2349f53",
-      "title": "Реактивний БпЛА курсом на Іванків",
-      "text": "Реактивний БпЛА курсом на Іванків",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108948",
-      "publishedAt": "2026-11-26T23:05:51+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-6db4eabede91",
-      "title": "Реактивний БпЛА курсом на Іванків",
-      "text": "Реактивний БпЛА курсом на Іванків",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108947",
-      "publishedAt": "2026-11-26T23:03:59+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-c8ed34551acd",
-      "title": "🟡",
-      "text": "🟡 Броварський/Вишгородський район — повітряна тривога, жовтий рівень Загроза по реактивних БпЛА Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108946",
-      "publishedAt": "2026-11-26T22:56:24+00:00",
       "importance": "red"
     }
   ]

@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-11-29T14:17:28.277966+00:00",
+  "fetchedAt": "2026-11-29T15:06:41.399215+00:00",
   "retentionDays": 3,
-  "count": 296,
+  "count": 295,
   "items": [
+    {
+      "id": "kyivinfo-c699b24cea67",
+      "title": "🔴",
+      "text": "🔴 Єрмак три дні вмовляв мене очолити Мінкульт або Київську ОВА, але я відмовився: Зеленський пропонував ці посади, - Гордон 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109178",
+      "publishedAt": "2026-11-29T14:32:58+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivnebo-7326a182b821",
       "title": "Треба сьогодні закрити збір на перехоплювачі для реактивних  Закиньте, хто скільки може",
@@ -2942,26 +2952,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/108930",
       "publishedAt": "2026-11-26T15:22:56+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-0f8b14e48bc8",
-      "title": "#нампишуть",
-      "text": "#нампишуть 😰 Останній рБПЛА впав на буднки в Погребах. На місці пожежа ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108928",
-      "publishedAt": "2026-11-26T14:23:12+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-ba4146c95b68",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108927",
-      "publishedAt": "2026-11-26T14:20:27+00:00",
       "importance": "red"
     }
   ]

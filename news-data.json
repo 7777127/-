@@ -1,9 +1,29 @@
 {
   "ok": true,
-  "fetchedAt": "2026-11-29T13:12:18.385050+00:00",
+  "fetchedAt": "2026-11-29T14:17:28.277966+00:00",
   "retentionDays": 3,
-  "count": 310,
+  "count": 296,
   "items": [
+    {
+      "id": "kyivnebo-7326a182b821",
+      "title": "Треба сьогодні закрити збір на перехоплювачі для реактивних  Закиньте, хто скільки може",
+      "text": "Треба сьогодні закрити збір на перехоплювачі для реактивних Закиньте, хто скільки може 🙏 https://send.monobank.ua/jar/8mYjydzumw",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34558",
+      "publishedAt": "2026-11-29T14:07:38+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-88c923260d04",
+      "title": "❗️",
+      "text": "❗️ Розвідка повідомила про підготовку росії нових ударів по Україні , — Зеленський. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109177",
+      "publishedAt": "2026-11-29T13:29:47+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivnebo-8a870e21cbc8",
       "title": "Треба сьогодні закрити збір на перехоплювачі для реактивних  Закиньте, хто скільки може",
@@ -2942,166 +2962,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/108927",
       "publishedAt": "2026-11-26T14:20:27+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-ff0d9a186015",
-      "title": "Очікуємо на відбої",
-      "text": "Очікуємо на відбої",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34418",
-      "publishedAt": "2026-11-26T14:12:46+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-da94e3424ecc",
-      "title": "Більше не летить",
-      "text": "Більше не летить",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34417",
-      "publishedAt": "2026-11-26T14:11:57+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-7e8686ca9159",
-      "title": "Вибух",
-      "text": "Вибух 💥 район Тец-6. Дорозвідка ✈️ 👀 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108926",
-      "publishedAt": "2026-11-26T14:10:50+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-c1c96f58a4b7",
-      "title": "✈️",
-      "text": "✈️ ❗️ Йде на правий берег, поки курс Оболонь",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108925",
-      "publishedAt": "2026-11-26T14:09:53+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-785a7eacaa3b",
-      "title": "На Оболонь",
-      "text": "На Оболонь",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34416",
-      "publishedAt": "2026-11-26T14:09:11+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-1922de5ff0c3",
-      "title": "Погреби, Троя, Тец-6 новий",
-      "text": "Погреби, Троя, Тец-6 новий ✈️ ❗️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108924",
-      "publishedAt": "2026-11-26T14:08:36+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-ab1083b8678d",
-      "title": "😱",
-      "text": "😱 ВИБУХ в багатоповерхівці на Драгоманова, нема пів стіни. Це не приліт, ймовірно газ чи детонація чогось ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108923",
-      "publishedAt": "2026-11-26T14:07:55+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-dd175c3b1028",
-      "title": "ТЕЦ-6, Троєщина",
-      "text": "ТЕЦ-6, Троєщина",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34415",
-      "publishedAt": "2026-11-26T14:07:46+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-7601a18433c9",
-      "title": "Підлітає до Броварів",
-      "text": "Підлітає до Броварів",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34414",
-      "publishedAt": "2026-11-26T14:07:05+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-412bfed1261c",
-      "title": "Біля Києва наразі чисто, з Чернігівщини ще парочка летить",
-      "text": "Біля Києва наразі чисто, з Чернігівщини ще парочка летить",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34413",
-      "publishedAt": "2026-11-26T13:58:52+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-e3614dcdc450",
-      "title": "😱",
-      "text": "😱 ВИБУХ в багатоповерхівці на Драгоманова, нема пів стіни. Це не приліт, ймовірно газ чи детонація чогось ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108918",
-      "publishedAt": "2026-11-26T13:55:57+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-dcc9db3311d1",
-      "title": "Вишневе - Білогородка ВИБУХИ",
-      "text": "Вишневе - Білогородка ВИБУХИ 💥",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108917",
-      "publishedAt": "2026-11-26T13:51:23+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-7766c17c8746",
-      "title": "Вишневе - Білогородка ВИБУХИ",
-      "text": "Вишневе - Білогородка ВИБУХИ 💥",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108916",
-      "publishedAt": "2026-11-26T13:50:32+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-d43bbb2371c5",
-      "title": "Хотів, Віта-Поштова",
-      "text": "Хотів, Віта-Поштова ✈️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108915",
-      "publishedAt": "2026-11-26T13:48:18+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-281f332cd67a",
-      "title": "Реактивний на Чабани, Хотів",
-      "text": "Реактивний на Чабани, Хотів",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34412",
-      "publishedAt": "2026-11-26T13:48:00+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-968013794ca8",
-      "title": "🟡",
-      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень) 1х рБПЛА Калинівка - Васильків 1х РБПЛА Іванків",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108914",
-      "publishedAt": "2026-11-26T13:46:48+00:00",
       "importance": "red"
     }
   ]

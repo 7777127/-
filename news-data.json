@@ -1,9 +1,79 @@
 {
   "ok": true,
-  "fetchedAt": "2026-11-30T03:40:27.551703+00:00",
+  "fetchedAt": "2026-11-30T04:53:48.053317+00:00",
   "retentionDays": 3,
-  "count": 281,
+  "count": 287,
   "items": [
+    {
+      "id": "kyivinfo-db7b8a55b93e",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109235",
+      "publishedAt": "2026-11-30T04:49:55+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-5e6a25b031ce",
+      "title": "🟡",
+      "text": "🟡 Жовтий рівень тривоги • Бориспільський район (Київська обл.) • Броварський район (Київська обл.) • Вишгородський район (Київська обл.) Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109234",
+      "publishedAt": "2026-11-30T04:40:52+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-e13525ce3bfd",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109233",
+      "publishedAt": "2026-11-30T04:06:04+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-1deb0fbf77ea",
+      "title": "Київщина:  Реактивний БпЛА курсом на Кагарлик  Реактивний БпЛА курсом на Згурівку Реактивний БпЛА курсом на Чорнобиль",
+      "text": "Київщина: Реактивний БпЛА курсом на Кагарлик Реактивний БпЛА курсом на Згурівку Реактивний БпЛА курсом на Чорнобиль",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109232",
+      "publishedAt": "2026-11-30T04:01:59+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-8a1088b8714c",
+      "title": "⚡️",
+      "text": "⚡️ графіки відключень на Київщині. О 05:43 ДТЕК скоригував розклад погодинних відключень на сьогодні. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109231",
+      "publishedAt": "2026-11-30T03:52:27+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-429d4f10fb2d",
+      "title": "Київщина:",
+      "text": "Київщина: Реактивний БпЛА курсом на Кагарлик Реактивний БпЛА курсом на Згурівку Реактивний БпЛА курсом на Чорнобиль",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109230",
+      "publishedAt": "2026-11-30T03:49:34+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-0b04a6c483c8",
+      "title": "Реактивний БпЛА курсом на Переяслав",
+      "text": "Реактивний БпЛА курсом на Переяслав",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109229",
+      "publishedAt": "2026-11-30T03:43:44+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-fb23f04f01bf",
       "title": "1х реактивний на Згурівку",
@@ -2802,16 +2872,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/108965",
       "publishedAt": "2026-11-27T05:00:19+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-5d307b69fb14",
-      "title": "🟡",
-      "text": "🟡 Вишгородський район (Київська обл.) Жовтий рівень тривоги. Прямуйте в укриття! Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/108964",
-      "publishedAt": "2026-11-27T04:41:37+00:00",
       "importance": "red"
     }
   ]

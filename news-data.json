@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-11-30T23:29:03.937676+00:00",
+  "fetchedAt": "2026-12-01T00:26:10.424597+00:00",
   "retentionDays": 3,
-  "count": 317,
+  "count": 311,
   "items": [
+    {
+      "id": "kyivinfo-ec8cd969036a",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109294",
+      "publishedAt": "2026-11-30T23:36:18+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-4051eba8c441",
       "title": "1х реактивний в напрямку Василькова",
@@ -3103,76 +3113,6 @@
       "url": "https://t.me/kievinfo_kyiv/109012",
       "publishedAt": "2026-11-28T01:49:19+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-e8b5c0b5c3d4",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109011",
-      "publishedAt": "2026-11-27T23:43:32+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-a7d1b0312a75",
-      "title": "Реактивний БпЛА курсом на Вишгород",
-      "text": "Реактивний БпЛА курсом на Вишгород",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109010",
-      "publishedAt": "2026-11-27T23:40:08+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-5bbf173aaf85",
-      "title": "Реактивний БпЛА курсом на Вишгород",
-      "text": "Реактивний БпЛА курсом на Вишгород",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109009",
-      "publishedAt": "2026-11-27T23:39:28+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-86adf44b7dbe",
-      "title": "Очікуємо на відбої",
-      "text": "Очікуємо на відбої",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34446",
-      "publishedAt": "2026-11-27T23:38:49+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-7e5f1c8c4c02",
-      "title": "Все, більше не летить",
-      "text": "Все, більше не летить",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34445",
-      "publishedAt": "2026-11-27T23:38:37+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-1670d795316e",
-      "title": "Зробив коло через Чернігівщину і знову йде до Вишгорода",
-      "text": "Зробив коло через Чернігівщину і знову йде до Вишгорода",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34444",
-      "publishedAt": "2026-11-27T23:34:24+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-2c2caccf324e",
-      "title": "✈️",
-      "text": "✈️ Реактивний курсом на Сувид",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109008",
-      "publishedAt": "2026-11-27T23:29:44+00:00",
-      "importance": "normal"
     }
   ]
 }

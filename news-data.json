@@ -1,9 +1,349 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-01T02:32:51.111884+00:00",
+  "fetchedAt": "2026-12-01T04:36:39.127827+00:00",
   "retentionDays": 3,
-  "count": 345,
+  "count": 377,
   "items": [
+    {
+      "id": "kyivinfo-91115f84f94e",
+      "title": "Знову ВИБУХ",
+      "text": "Знову ВИБУХ 💥 є влучання 💥",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109341",
+      "publishedAt": "2026-12-01T04:32:24+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-5c9be12895dc",
+      "title": "Все, впав",
+      "text": "Все, впав",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34624",
+      "publishedAt": "2026-12-01T04:30:46+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-a23ddb81b576",
+      "title": "Знову ВИБУХ",
+      "text": "Знову ВИБУХ 💥 є влучання 💥",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109340",
+      "publishedAt": "2026-12-01T04:29:57+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-e6932e407ae0",
+      "title": "Реактивний центр",
+      "text": "Реактивний центр",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34623",
+      "publishedAt": "2026-12-01T04:29:26+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-f3ae1472bd29",
+      "title": "Новий в сторону Печерську",
+      "text": "Новий в сторону Печерську",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109339",
+      "publishedAt": "2026-12-01T04:24:49+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-66bb5cdf3bd3",
+      "title": "Наразі так + 1х в районі Славутича",
+      "text": "Наразі так + 1х в районі Славутича",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109338",
+      "publishedAt": "2026-12-01T04:22:22+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-11ae31ab5330",
+      "title": "Теремки, Осокорки",
+      "text": "Теремки, Осокорки ⚠️ 🚀",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109337",
+      "publishedAt": "2026-12-01T04:17:36+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-6fa4a344501a",
+      "title": "Реактивний БпЛА курсом на Биківня",
+      "text": "Реактивний БпЛА курсом на Биківня Реактивний БпЛА курсом на Васильків Реактивний БпЛА курсом на Бровари",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109336",
+      "publishedAt": "2026-12-01T04:14:48+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-461dee4c03fc",
+      "title": "Реактивний БпЛА курсом на Бровари",
+      "text": "Реактивний БпЛА курсом на Бровари Реактивний БпЛА курсом на Фастів Реактивний БпЛА курсом на Жукин",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109335",
+      "publishedAt": "2026-12-01T04:10:41+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-1c74b181924b",
+      "title": "✈️",
+      "text": "✈️ ⚠️ Київщина: Реактивний БпЛА курсом на Київ Реактивний БпЛА курсом на Васильків",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109334",
+      "publishedAt": "2026-12-01T04:07:00+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-41fffa77b507",
+      "title": "2х Реактивні БпЛА курсом на Васильків",
+      "text": "2х Реактивні БпЛА курсом на Васильків",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109333",
+      "publishedAt": "2026-12-01T04:02:16+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-775e92c4e41a",
+      "title": "❗️",
+      "text": "❗️ Реактив повз Димер в напрямку Києва",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109332",
+      "publishedAt": "2026-12-01T03:58:13+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-59c4986efd78",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень) Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109331",
+      "publishedAt": "2026-12-01T03:57:26+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-56e1caffef1f",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ в Києві",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109330",
+      "publishedAt": "2026-12-01T03:48:12+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-ad01a38cf53a",
+      "title": "Все, більше не летить",
+      "text": "Все, більше не летить",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34622",
+      "publishedAt": "2026-12-01T03:40:22+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-11c511c760b0",
+      "title": "Вибух",
+      "text": "Вибух 💥 Чисто на зараз ✈️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109329",
+      "publishedAt": "2026-12-01T03:40:15+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-048cdc3664bc",
+      "title": "Гатне зниження",
+      "text": "Гатне зниження ⚠️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109328",
+      "publishedAt": "2026-12-01T03:39:58+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-4430b21a8f8a",
+      "title": "Реактивний БпЛА на Вишневе",
+      "text": "Реактивний БпЛА на Вишневе",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109327",
+      "publishedAt": "2026-12-01T03:39:11+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-4c0c1d150ec0",
+      "title": "Вишневе",
+      "text": "Вишневе",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34621",
+      "publishedAt": "2026-12-01T03:39:01+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-64c8977089a8",
+      "title": "Борщагівки",
+      "text": "Борщагівки",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34620",
+      "publishedAt": "2026-12-01T03:38:07+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-419fd67f3613",
+      "title": "Реактивний БпЛА курсом на Відрадний",
+      "text": "Реактивний БпЛА курсом на Відрадний ✈️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109326",
+      "publishedAt": "2026-12-01T03:37:55+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-1d1418f54c38",
+      "title": "Шулявка",
+      "text": "Шулявка",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34619",
+      "publishedAt": "2026-12-01T03:37:27+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-a641a8850f86",
+      "title": "Почайна, Куренівка",
+      "text": "Почайна, Куренівка",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34618",
+      "publishedAt": "2026-12-01T03:36:46+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-c7df75e8bc04",
+      "title": "Реактивний БпЛА курсом на Оболонь",
+      "text": "Реактивний БпЛА курсом на Оболонь",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109325",
+      "publishedAt": "2026-12-01T03:35:57+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-4487f8775351",
+      "title": "Реактивний на Оболонь",
+      "text": "Реактивний на Оболонь",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34617",
+      "publishedAt": "2026-12-01T03:35:31+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-76afd0e7d438",
+      "title": "❗️",
+      "text": "❗️ реактив на Бровари/Київ. Уважно",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109324",
+      "publishedAt": "2026-12-01T03:34:22+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-b9a60a3c1d4d",
+      "title": "❗️",
+      "text": "❗️ За попередньою інформацією, У Солом'янському районі уламки впали на відкритій території - КМВА ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109323",
+      "publishedAt": "2026-12-01T03:29:14+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-836374e2211a",
+      "title": "❗️",
+      "text": "❗️ реактив на Бровари/Київ. Уважно",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109322",
+      "publishedAt": "2026-12-01T03:27:16+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-9b07c3589a3f",
+      "title": "Візуально нічого не фіксується",
+      "text": "Візуально нічого не фіксується",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34616",
+      "publishedAt": "2026-12-01T02:59:46+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-4b4c52100e3e",
+      "title": "Більше не летить",
+      "text": "Більше не летить",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34615",
+      "publishedAt": "2026-12-01T02:55:38+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-91a47338bd95",
+      "title": "Вишгород, ще один",
+      "text": "Вишгород, ще один",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34614",
+      "publishedAt": "2026-12-01T02:54:38+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-8d3642d13fbb",
+      "title": "Все, біля Києва чисто",
+      "text": "Все, біля Києва чисто",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34613",
+      "publishedAt": "2026-12-01T02:34:51+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-b1bbd95a92f0",
+      "title": "Чабани",
+      "text": "Чабани",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34612",
+      "publishedAt": "2026-12-01T02:34:15+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-28d77b17fe8d",
+      "title": "Ще один на Правому",
+      "text": "Ще один на Правому",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34611",
+      "publishedAt": "2026-12-01T02:33:27+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-8b6856012ad1",
       "title": "Реактивний БпЛА курсом на Вишгород",
@@ -3433,26 +3773,6 @@
       "url": "https://t.me/kievinfo_kyiv/109016",
       "publishedAt": "2026-11-28T04:37:32+00:00",
       "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-480d6152d804",
-      "title": "🟡",
-      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109015",
-      "publishedAt": "2026-11-28T04:36:31+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-22e96437344f",
-      "title": "🟡",
-      "text": "🟡 Вишгородський район (Київська обл.) Жовтий рівень тривоги. Прямуйте в укриття! Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109014",
-      "publishedAt": "2026-11-28T04:25:47+00:00",
-      "importance": "red"
     }
   ]
 }

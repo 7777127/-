@@ -1,9 +1,39 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-02T01:01:56.859024+00:00",
+  "fetchedAt": "2026-12-02T03:23:30.097823+00:00",
   "retentionDays": 3,
-  "count": 342,
+  "count": 344,
   "items": [
+    {
+      "id": "kyivinfo-c377a7f4eb7e",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109482",
+      "publishedAt": "2026-12-02T02:58:19+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-76d7b13761f2",
+      "title": "🟡",
+      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Загроза по БпЛА Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109481",
+      "publishedAt": "2026-12-02T01:40:56+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-cdf4d0d231f5",
+      "title": "🟢",
+      "text": "🟢 Відбій повітряної тривоги в Одеському районі!",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109480",
+      "publishedAt": "2026-12-02T01:02:18+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-045749705c48",
       "title": "✅",
@@ -3412,16 +3442,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/109159",
       "publishedAt": "2026-11-29T04:27:40+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-dec5a13f3ea6",
-      "title": "🟡",
-      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Загроза по БпЛА Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109158",
-      "publishedAt": "2026-11-29T03:12:38+00:00",
       "importance": "red"
     }
   ]

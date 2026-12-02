@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-02T03:23:30.097823+00:00",
+  "fetchedAt": "2026-12-02T05:36:43.652811+00:00",
   "retentionDays": 3,
-  "count": 344,
+  "count": 339,
   "items": [
     {
       "id": "kyivinfo-c377a7f4eb7e",
@@ -3392,56 +3392,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/109164",
       "publishedAt": "2026-11-29T06:04:00+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-6b84080d0599",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109163",
-      "publishedAt": "2026-11-29T05:13:09+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-7f625eab311e",
-      "title": "✈️",
-      "text": "✈️ реактивний БпЛА повз Козин на Васильків - Фастів ✈️ ✈️ Детальний рух ШАХЕДІВ описується на нашому спеціалізованому каналі – @kievinform_ua1 @kievinform_ua1 @kievinform_ua1 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109162",
-      "publishedAt": "2026-11-29T04:36:17+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-8c5f60b01dab",
-      "title": "реактив в бік Броварів",
-      "text": "реактив в бік Броварів",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109161",
-      "publishedAt": "2026-11-29T04:33:10+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-d823a64b57a1",
-      "title": "реактив в бік Броварів",
-      "text": "реактив в бік Броварів",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109160",
-      "publishedAt": "2026-11-29T04:28:20+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-5d1eeacba0d3",
-      "title": "🟡",
-      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109159",
-      "publishedAt": "2026-11-29T04:27:40+00:00",
       "importance": "red"
     }
   ]

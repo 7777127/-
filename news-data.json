@@ -1,9 +1,49 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-03T00:35:14.090638+00:00",
+  "fetchedAt": "2026-12-03T03:12:12.963149+00:00",
   "retentionDays": 3,
-  "count": 432,
+  "count": 420,
   "items": [
+    {
+      "id": "kyivinfo-fb85e154f120",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109675",
+      "publishedAt": "2026-12-03T01:41:56+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-4b1e69971cca",
+      "title": "🟡",
+      "text": "🟡 Бориспільський/Броварський район — повітряна тривога, жовтий рівень Загроза по БпЛА Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109674",
+      "publishedAt": "2026-12-03T01:31:00+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-d8ad32e9d532",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109673",
+      "publishedAt": "2026-12-03T01:15:12+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-d0d05455e874",
+      "title": "🟡",
+      "text": "🟡 02:54 Повітряна тривога в Вишгородському районі! Загроза по реактивних з Чернігівщини Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109672",
+      "publishedAt": "2026-12-03T00:54:26+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-98e6e4a2f84e",
       "title": "✅",
@@ -4162,166 +4202,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/109223",
       "publishedAt": "2026-11-30T03:17:27+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-f6f882ba6cea",
-      "title": "2х Реактивні БпЛА курсом на Красятичі",
-      "text": "2х Реактивні БпЛА курсом на Красятичі Реактивний БпЛА курсом на Яготин Реактивний БпЛА курсом на Кагарлик",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109222",
-      "publishedAt": "2026-11-30T03:11:12+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-ebc607c49d20",
-      "title": "Реактивний БпЛА курсом на Красятичі",
-      "text": "Реактивний БпЛА курсом на Красятичі",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109221",
-      "publishedAt": "2026-11-30T03:03:48+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-fd451c741e9c",
-      "title": "Не фіксується",
-      "text": "Не фіксується",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34565",
-      "publishedAt": "2026-11-30T01:39:11+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-8b50b3a80ccb",
-      "title": "Бровари /Київ уважно. На зараз без фіксації",
-      "text": "Бровари /Київ уважно. На зараз без фіксації ✈️ може бути низько",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109220",
-      "publishedAt": "2026-11-30T01:39:02+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-52a927e1212c",
-      "title": "🟡",
-      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109219",
-      "publishedAt": "2026-11-30T01:38:08+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-6505ce9d7734",
-      "title": "Реактивний біля Броварів",
-      "text": "Реактивний біля Броварів",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34564",
-      "publishedAt": "2026-11-30T01:37:57+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-ec0ab842efb1",
-      "title": "Реактивний БпЛА курсом на Бровари",
-      "text": "Реактивний БпЛА курсом на Бровари",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109218",
-      "publishedAt": "2026-11-30T01:37:41+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-6b7a136a7f39",
-      "title": "Реактивний БпЛА курсом на Наливайківку з Житомирщини",
-      "text": "Реактивний БпЛА курсом на Наливайківку з Житомирщини",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109217",
-      "publishedAt": "2026-11-30T01:31:36+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-253c3ce50500",
-      "title": "Реактивний БпЛА курсом на Наливайківку з Житомирщини",
-      "text": "Реактивний БпЛА курсом на Наливайківку з Житомирщини",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109216",
-      "publishedAt": "2026-11-30T01:27:42+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-8b88319a1c86",
-      "title": "❗️",
-      "text": "❗️ Реактивний БпЛА курсом на Бориспіль",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109215",
-      "publishedAt": "2026-11-30T01:19:41+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-fb3677f519b3",
-      "title": "Київщина:",
-      "text": "Київщина: Реактивний БпЛА курсом на Красятичі Реактивний БпЛА курсом на Березань",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109214",
-      "publishedAt": "2026-11-30T01:14:47+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-d8c744e44a3c",
-      "title": "1х Реактивний БпЛА курсом на Яготин",
-      "text": "1х Реактивний БпЛА курсом на Яготин",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109213",
-      "publishedAt": "2026-11-30T01:07:45+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-a71c0d0a88fa",
-      "title": "✈️",
-      "text": "✈️ реактивний БпЛА на Білу Церкву",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109212",
-      "publishedAt": "2026-11-30T01:02:46+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-0054da778416",
-      "title": "Реактивний БпЛА курсом на Обухів",
-      "text": "Реактивний БпЛА курсом на Обухів",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109211",
-      "publishedAt": "2026-11-30T00:57:30+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-22611267cf85",
-      "title": "Реактивний БпЛА курсом на Обухів",
-      "text": "Реактивний БпЛА курсом на Обухів",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109210",
-      "publishedAt": "2026-11-30T00:55:18+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-a9d35ce38059",
-      "title": "✈️",
-      "text": "✈️ реактивний БпЛА на Яготин",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109209",
-      "publishedAt": "2026-11-30T00:40:40+00:00",
       "importance": "red"
     }
   ]

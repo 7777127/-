@@ -1,9 +1,39 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-03T19:11:07.222304+00:00",
+  "fetchedAt": "2026-12-03T21:13:43.475319+00:00",
   "retentionDays": 3,
-  "count": 539,
+  "count": 538,
   "items": [
+    {
+      "id": "kyivinfo-a66a23511f72",
+      "title": "⛔️",
+      "text": "⛔️ ⛸️ На вулиці суцільний КАТОК: будьте обережні на дорогах/тротуарах. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109859",
+      "publishedAt": "2026-12-03T20:42:30+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-6743d914b38c",
+      "title": "#нампишуть",
+      "text": "#нампишуть 🙄 Станцію метро Контрактова площа трохи підтоплює ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109857",
+      "publishedAt": "2026-12-03T19:50:48+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivinfo-b845a870b21c",
+      "title": "Біла Церква в укриття",
+      "text": "Біла Церква в укриття",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109856",
+      "publishedAt": "2026-12-03T19:22:54+00:00",
+      "importance": "orange"
+    },
     {
       "id": "kyivinfo-093099802c39",
       "title": "😰",
@@ -5352,46 +5382,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/109272",
       "publishedAt": "2026-11-30T21:20:52+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-81e16cc4c130",
-      "title": "🟡",
-      "text": "🟡 Жовтий рівень тривоги • Білоцерківський район (Київська обл.) Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109271",
-      "publishedAt": "2026-11-30T21:13:28+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-7f1cde79da14",
-      "title": "В режимі ППО, поки все спокійно",
-      "text": "В режимі ППО, поки все спокійно",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34568",
-      "publishedAt": "2026-11-30T20:08:01+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-6fdfec050691",
-      "title": "Загроза балістики з Брянська",
-      "text": "Загроза балістики з Брянська",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34567",
-      "publishedAt": "2026-11-30T20:06:07+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-f292f7bf01b2",
-      "title": "👀",
-      "text": "👀 ❗️ З 15 грудня в Києві запустять безкоштовний транспорт: автобуси курсуватимуть навіть під час відключень світла , — Зеленський. Програма діятиме щонайменше до 15 квітня. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109268",
-      "publishedAt": "2026-11-30T19:57:01+00:00",
       "importance": "orange"
     }
   ]

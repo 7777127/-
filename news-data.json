@@ -1,9 +1,109 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-03T17:11:29.898654+00:00",
+  "fetchedAt": "2026-12-03T19:11:07.222304+00:00",
   "retentionDays": 3,
-  "count": 533,
+  "count": 539,
   "items": [
+    {
+      "id": "kyivinfo-093099802c39",
+      "title": "😰",
+      "text": "😰 ❗️ Ще кадри зруйнованого ТЦ Оазис у Києві ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109855",
+      "publishedAt": "2026-12-03T19:04:01+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-1a358766e175",
+      "title": "👀",
+      "text": "👀 Киянам завжди потрібно мати при собі документи, аптечку з бинтами, перекисом водню, бандажем і жгутом , — директор департаменту охорони здоров'я КМДА Мостепан 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109854",
+      "publishedAt": "2026-12-03T18:46:59+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-a95b58bf11f5",
+      "title": "❗️",
+      "text": "❗️ З кожним днем ситуація в Києві стає гіршою: кияни, завжди (!) носіть з собою документи, аптечку з бинтами, перекисом, бандажем і турнікетом , — Директорка департаменту охорони здоров’я КМДА Мостепан ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109850",
+      "publishedAt": "2026-12-03T18:20:39+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-7443accdd725",
+      "title": "🔴",
+      "text": "🔴 Перші секунди після влучання в ТЦ Оазис ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109840",
+      "publishedAt": "2026-12-03T17:45:23+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-57b1a0f2cbdf",
+      "title": "Має бути відбій",
+      "text": "Має бути відбій",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34965",
+      "publishedAt": "2026-12-03T17:40:02+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-ec4dff63316a",
+      "title": "Відлітає, на третє коло пішов",
+      "text": "Відлітає, на третє коло пішов",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34964",
+      "publishedAt": "2026-12-03T17:31:04+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-3104f61c7a2b",
+      "title": "Зробив коло, повертається до Броварів",
+      "text": "Зробив коло, повертається до Броварів",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34963",
+      "publishedAt": "2026-12-03T17:28:52+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-76bd67ea9903",
+      "title": "Відлітає від Києва поки",
+      "text": "Відлітає від Києва поки",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34962",
+      "publishedAt": "2026-12-03T17:22:45+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-1f9fa1b56534",
+      "title": "Бровари",
+      "text": "Бровари",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34961",
+      "publishedAt": "2026-12-03T17:21:59+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-0ca9dcaa96e1",
+      "title": "Реактивний на Вишгород",
+      "text": "Реактивний на Вишгород",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34960",
+      "publishedAt": "2026-12-03T17:20:40+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-3f3ef6ef2343",
       "title": "‼️",
@@ -5292,46 +5392,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/109268",
       "publishedAt": "2026-11-30T19:57:01+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-66c6c8ca6941",
-      "title": "🔴",
-      "text": "🔴 🍟 З 1 грудня McDonald’s працюватимуть під час повітряної тривоги (коли жовтий рівень ⏺ ) ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109266",
-      "publishedAt": "2026-11-30T18:37:12+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-755402dcd014",
-      "title": "‼️",
-      "text": "‼️ 💡 Екстрені відключення світла ввели у Києві, — ДТЕК.",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109265",
-      "publishedAt": "2026-11-30T18:33:20+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivnebo-4ab09e066015",
-      "title": "Є попередження про можливий балістичний обстріл Києва/агломерації цієї/наступної ночі",
-      "text": "Є попередження про можливий балістичний обстріл Києва/агломерації цієї/наступної ночі",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34566",
-      "publishedAt": "2026-11-30T18:25:50+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-a5eb49b2019a",
-      "title": "‼️",
-      "text": "‼️ 💡 Екстрені відключення світла ввели у Києві , — ДТЕК.",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109264",
-      "publishedAt": "2026-11-30T17:14:59+00:00",
       "importance": "orange"
     }
   ]

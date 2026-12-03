@@ -1,5 +1,5 @@
 const DTEK_DATA_URL =
-  "https://raw.githubusercontent.com/7777127/-/main/dtek-data.json";
+  "./dtek-data.json";
 
 
 function getDtekAddress() {

@@ -2734,6 +2734,53 @@ body.alert-safe .quick-status .quick-dot {
 
 
 
+/* DTEK schedule renderer — status colors */
+.dtek-interval-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  min-height:30px;
+  padding:7px 9px;
+  border-radius:9px;
+  font-size:10px;
+  font-weight:700;
+}
+.dtek-interval-time{font-variant-numeric:tabular-nums;font-weight:800;white-space:nowrap}
+.dtek-interval-status{font-weight:650}
+.dtek-cell-green{
+  background:rgba(34,197,94,.12);
+  border:1px solid rgba(34,197,94,.16);
+  color:#22c55e;
+}
+.dtek-cell-dark{
+  background:rgba(100,116,139,.18);
+  border:1px solid rgba(100,116,139,.22);
+  color:var(--text-soft);
+}
+.dtek-cell-yellow{
+  background:rgba(245,158,11,.18);
+  border:1px solid rgba(245,158,11,.25);
+  color:#f59e0b;
+}
+.dtek-cell-empty{
+  background:rgba(148,163,184,.07);
+  border:1px solid rgba(148,163,184,.12);
+  color:var(--muted);
+}
+.dtek-current-hour{box-shadow:0 0 0 2px rgba(37,99,235,.32) inset}
+.dtek-timeline-title{padding:2px 8px 6px;font-size:11px;font-weight:800}
+.dtek-timeline-labels{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:1px;padding:0 8px 4px;color:var(--muted);font-size:7px;font-weight:700;text-align:center}
+.dtek-timeline{display:grid;grid-template-columns:repeat(48,minmax(0,1fr));gap:1px;padding:0 8px 8px}
+.dtek-half-hour{min-width:0;height:18px;border-radius:3px;border:1px solid transparent}
+.dtek-empty-day{padding:14px 12px;text-align:center;color:var(--muted);font-size:11px}
+@media (max-width:560px){
+  .dtek-interval-row{font-size:9px}
+  .dtek-timeline-labels{font-size:6px}
+  .dtek-half-hour{height:16px}
+}
+
+
 /* DTEK visual polish — keeps the existing hourly schedule */
 .dtek-head{
   display:flex;

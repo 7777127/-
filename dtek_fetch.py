@@ -2,7 +2,7 @@ import asyncio
 import json
 from datetime import datetime, timezone, timedelta
 
-from curl_cffi.requests import AsyncSession
+import aiohttp
 from dtek_client import DtekClient
 from dtek_client.browser_auth import get_cleared_cookies
 from dtek_client.exceptions import DtekBlockedError
@@ -28,16 +28,15 @@ async def fetch_response_with_browser() -> object:
         user_agent=USER_AGENT,
     )
 
-    session = AsyncSession(
-        timeout=30.0,
+    session = aiohttp.ClientSession(
+        cookie_jar=aiohttp.CookieJar(),
         headers={
             "User-Agent": USER_AGENT,
             "Accept": "application/json, text/javascript, */*; q=0.01",
             "Accept-Language": "uk,en-US;q=0.9,en;q=0.8",
         },
-        cookies=cookies,
-        impersonate="chrome120",
     )
+    session.cookie_jar.update_cookies(cookies)
 
     try:
         async with DtekClient(

@@ -1,9 +1,39 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-04T10:27:19.964948+00:00",
+  "fetchedAt": "2026-12-04T11:28:53.175984+00:00",
   "retentionDays": 3,
-  "count": 377,
+  "count": 368,
   "items": [
+    {
+      "id": "kyivinfo-afb2f6facaae",
+      "title": "В районі Ставище - Брилівка РБПЛА",
+      "text": "В районі Ставище - Брилівка РБПЛА",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109895",
+      "publishedAt": "2026-12-04T11:20:45+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-af2b1335a374",
+      "title": "🟡",
+      "text": "🟡 Білоцерківський район (Київська обл.) Жовтий рівень тривоги. Прямуйте в укриття! Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109894",
+      "publishedAt": "2026-12-04T11:13:50+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-5342ba36ceb2",
+      "title": "👍",
+      "text": "👍 Рекордні 5,32 млрд грн запропоновано на утримання Ради у 2027 році — майже на 37% більше, ніж цьогоріч , — «Forbes». На зарплати помічникам кожного нардепа — 202 тис грн щомісяця . Голосування за держбюджет відбудеться — 9 грудня. 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109893",
+      "publishedAt": "2026-12-04T10:52:59+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-5c8d661c12b9",
       "title": "🔴",
@@ -3653,126 +3683,6 @@
       "url": "https://t.me/kievinfo_kyiv/109431",
       "publishedAt": "2026-12-01T12:11:28+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-9a510dd57a45",
-      "title": "🔴",
-      "text": "🔴 Момент прильоту з камери магазину у ЖК Яскравий в Києві",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109423",
-      "publishedAt": "2026-12-01T11:25:42+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-aac38c7edcfb",
-      "title": "💔",
-      "text": "💔 Київ Оболонь. «Сільпо» та інші магазини також постраждали разом з житловими будинками. ❗️ 32 постраждалих у столиці. Загинули внаслідок атаки ворога 4 людини, – Кличко ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109422",
-      "publishedAt": "2026-12-01T11:18:33+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-0d13f17cbbd6",
-      "title": "Якщо маєте бажання, можете подякувати за інформування ось тут: 5167803330548871",
-      "text": "Якщо маєте бажання, можете подякувати за інформування ось тут: 5167803330548871",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34712",
-      "publishedAt": "2026-12-01T11:15:11+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-8eab52bdbe92",
-      "title": "😱",
-      "text": "😱 Київ,наслідки удару по Оболоні, ЖК «Яскравий» Двоє загиблих та 11 поранених. 12:08 ✅ ВІДБІЙ ТРИВОГИ ✅ ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109413",
-      "publishedAt": "2026-12-01T11:08:27+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-2773dd13af55",
-      "title": "😰",
-      "text": "😰 ☠️ Кадри з жертвами сьогоднішнього удару по Києву ㅤ 👉🏽 Надіслати матеріал 👉🏽 ПІДПИСАТИСЬ ⤵️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109412",
-      "publishedAt": "2026-12-01T10:57:35+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-271805cb80d0",
-      "title": "Через Зазим’я рБПЛА в нашу сторону",
-      "text": "Через Зазим’я рБПЛА в нашу сторону",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109410",
-      "publishedAt": "2026-12-01T10:39:41+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-175af96624ac",
-      "title": "ВИБУХ",
-      "text": "ВИБУХ 💥 дорозвідка ✈️ ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109409",
-      "publishedAt": "2026-12-01T10:31:09+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-9252285d5f1c",
-      "title": "Північний міст!",
-      "text": "Північний міст!",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109408",
-      "publishedAt": "2026-12-01T10:30:59+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-62f043eb0a85",
-      "title": "Більше не летить",
-      "text": "Більше не летить",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34711",
-      "publishedAt": "2026-12-01T10:30:39+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-d14a9d578939",
-      "title": "Погреби, кружляє",
-      "text": "Погреби, кружляє",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34710",
-      "publishedAt": "2026-12-01T10:29:37+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-70373cff8cac",
-      "title": "Знижується рБпЛА курсом на Троєщину",
-      "text": "Знижується рБпЛА курсом на Троєщину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109407",
-      "publishedAt": "2026-12-01T10:29:17+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-7836c2cdec06",
-      "title": "Троєщина, Північний міст",
-      "text": "Троєщина, Північний міст",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34709",
-      "publishedAt": "2026-12-01T10:28:43+00:00",
-      "importance": "normal"
     }
   ]
 }

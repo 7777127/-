@@ -1,9 +1,29 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-04T05:33:22.391050+00:00",
+  "fetchedAt": "2026-12-04T06:36:18.656085+00:00",
   "retentionDays": 3,
-  "count": 422,
+  "count": 423,
   "items": [
+    {
+      "id": "kyivinfo-5b0b9d06e920",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109880",
+      "publishedAt": "2026-12-04T06:34:37+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-d47251b3cb12",
+      "title": "🟡",
+      "text": "🟡 Вишгородський район (Київська обл.) Жовтий рівень тривоги. Прямуйте в укриття! Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109879",
+      "publishedAt": "2026-12-04T06:15:09+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-0cec149761da",
       "title": "⚡️",
@@ -4213,16 +4233,6 @@
       "url": "https://t.me/kievinfo_kyiv/109367",
       "publishedAt": "2026-12-01T08:22:42+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-9f699a980330",
-      "title": "✈️",
-      "text": "✈️ В повітрі 5 Ту-160 з Далекого Сходу. Вихід на пускові рубежі в районі 8:30-9:30. Слідкуємо за можливими пусками, але з високою долею вірогідності то передислокація.",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109352",
-      "publishedAt": "2026-12-01T06:27:13+00:00",
-      "importance": "normal"
     }
   ]
 }

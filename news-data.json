@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-04T14:57:32.293923+00:00",
+  "fetchedAt": "2026-12-04T15:58:21.080249+00:00",
   "retentionDays": 3,
   "count": 336,
   "items": [
+    {
+      "id": "kyivinfo-e2229a56feef",
+      "title": "🤯",
+      "text": "🤯 Черга на транспорт на Дарниці ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109906",
+      "publishedAt": "2026-12-04T15:03:39+00:00",
+      "importance": "orange"
+    },
     {
       "id": "kyivinfo-f03007cba9de",
       "title": "🟡",
@@ -3352,16 +3362,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/109460",
       "publishedAt": "2026-12-01T16:00:37+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-6e41b22ce028",
-      "title": "❗️",
-      "text": "❗️ В Димері також знову ВЛУЧАННЯ 💥 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109458",
-      "publishedAt": "2026-12-01T15:44:04+00:00",
       "importance": "normal"
     }
   ]

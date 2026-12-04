@@ -1,9 +1,169 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-04T16:59:00.838186+00:00",
+  "fetchedAt": "2026-12-04T17:57:56.006297+00:00",
   "retentionDays": 3,
-  "count": 333,
+  "count": 348,
   "items": [
+    {
+      "id": "kyivinfo-5067bb900e9e",
+      "title": "Чисто. Дорозвідка",
+      "text": "Чисто. Дорозвідка ✈️ 👀 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109913",
+      "publishedAt": "2026-12-04T17:50:03+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-a111008d1721",
+      "title": "Більше не летить",
+      "text": "Більше не летить",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34982",
+      "publishedAt": "2026-12-04T17:49:29+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-00bf51e82d12",
+      "title": "Йде на центр Липки/Клов",
+      "text": "Йде на центр Липки/Клов",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109912",
+      "publishedAt": "2026-12-04T17:48:56+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-e37bf2ac1af3",
+      "title": "Лукʼянівка",
+      "text": "Лукʼянівка",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34981",
+      "publishedAt": "2026-12-04T17:48:44+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-0da3c0fc1bf3",
+      "title": "Поділ",
+      "text": "Поділ",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34980",
+      "publishedAt": "2026-12-04T17:48:21+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-596dc4fcf602",
+      "title": "Центр",
+      "text": "Центр",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34979",
+      "publishedAt": "2026-12-04T17:48:14+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-c25581af03d1",
+      "title": "Дарниця, Березняки, Лівобережний увага",
+      "text": "Дарниця, Березняки, Лівобережний увага",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109911",
+      "publishedAt": "2026-12-04T17:48:11+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-6415ccff0574",
+      "title": "Низько йде",
+      "text": "Низько йде",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34978",
+      "publishedAt": "2026-12-04T17:47:57+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-e1460c879d84",
+      "title": "Труханів",
+      "text": "Труханів",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34977",
+      "publishedAt": "2026-12-04T17:47:54+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-7d35836cdd03",
+      "title": "Березняки",
+      "text": "Березняки",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34976",
+      "publishedAt": "2026-12-04T17:47:18+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-5544c98e9942",
+      "title": "РБпЛА курсом на Дарницю, ДВРЗ",
+      "text": "РБпЛА курсом на Дарницю, ДВРЗ",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109910",
+      "publishedAt": "2026-12-04T17:47:11+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-893f7b8c2795",
+      "title": "Рембаза, Дарниця - уважно",
+      "text": "Рембаза, Дарниця - уважно",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34975",
+      "publishedAt": "2026-12-04T17:45:35+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-e35a29481fcf",
+      "title": "Йде Герань-5 курс Бориспіль",
+      "text": "Йде Герань-5 курс Бориспіль",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109909",
+      "publishedAt": "2026-12-04T17:44:08+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-a388ff33098c",
+      "title": "Реактивний біля Борисполя",
+      "text": "Реактивний біля Борисполя",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/34974",
+      "publishedAt": "2026-12-04T17:43:47+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-f00f9010c106",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109908",
+      "publishedAt": "2026-12-04T17:43:44+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-f9e65eba75b7",
+      "title": "👍",
+      "text": "👍 москва констатує підготовку НАТО до війни з рф, — МЗС росії 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109907",
+      "publishedAt": "2026-12-04T17:24:13+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-e2229a56feef",
       "title": "🤯",
@@ -3322,16 +3482,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/109471",
       "publishedAt": "2026-12-01T18:15:55+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-463febc157b4",
-      "title": "💧",
-      "text": "💧 Воду на лівому березі Києва повністю відновили , – КМДА. На Троєщині ще нормалізують тиск і заповнюють мережі. В Оболонському та Подільському районах водопостачання вже відповідає нормі. 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109470",
-      "publishedAt": "2026-12-01T17:48:10+00:00",
       "importance": "normal"
     }
   ]

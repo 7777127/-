@@ -1,9 +1,39 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-04T17:57:56.006297+00:00",
+  "fetchedAt": "2026-12-04T18:59:58.362823+00:00",
   "retentionDays": 3,
-  "count": 348,
+  "count": 350,
   "items": [
+    {
+      "id": "kyivinfo-af75e7a54b0a",
+      "title": "😱",
+      "text": "😱 ❗️ Момент падіння рБПЛА в Києві. ❗️ Попередньо, є постраждалі після падіння уламків у Шевченківському районі. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109916",
+      "publishedAt": "2026-12-04T18:50:52+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-d432a4eff706",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109915",
+      "publishedAt": "2026-12-04T18:44:15+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-e94ca9253527",
+      "title": "😱",
+      "text": "😱 ❗️ Момент падіння рБПЛА в Києві. ❗️ Попередньо, є постраждалі після падіння уламків у Шевченківському районі. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109914",
+      "publishedAt": "2026-12-04T18:06:50+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-5067bb900e9e",
       "title": "Чисто. Дорозвідка",
@@ -3473,16 +3503,6 @@
       "url": "https://t.me/kievinfo_kyiv/109472",
       "publishedAt": "2026-12-01T19:07:06+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-9ce48315389d",
-      "title": "🤯",
-      "text": "🤯 ПЗДЦ! Сьогодні доїхати на таксі 🚖 з правого на лівий берег вартувало ~5200 грн ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109471",
-      "publishedAt": "2026-12-01T18:15:55+00:00",
-      "importance": "normal"
     }
   ]
 }

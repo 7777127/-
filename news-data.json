@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-05T15:16:37.144052+00:00",
+  "fetchedAt": "2026-12-05T16:06:55.498150+00:00",
   "retentionDays": 3,
-  "count": 386,
+  "count": 376,
   "items": [
     {
       "id": "kyivinfo-e2cf26d6dce2",
@@ -3763,106 +3763,6 @@
       "url": "https://t.me/kievinfo_kyiv/109625",
       "publishedAt": "2026-12-02T16:19:37+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivnebo-23bd49224da6",
-      "title": "Має бути відбій",
-      "text": "Має бути відбій",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34854",
-      "publishedAt": "2026-12-02T15:58:15+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-5289fe114e8b",
-      "title": "Схоже все",
-      "text": "Схоже все",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34853",
-      "publishedAt": "2026-12-02T15:57:53+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-12211ecb8ba0",
-      "title": "Лукʼянівка",
-      "text": "Лукʼянівка",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34852",
-      "publishedAt": "2026-12-02T15:57:27+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-a625067206c7",
-      "title": "Куренівка",
-      "text": "Куренівка",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34851",
-      "publishedAt": "2026-12-02T15:56:42+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-bd21276814c1",
-      "title": "Оболонь",
-      "text": "Оболонь",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34850",
-      "publishedAt": "2026-12-02T15:56:34+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-da69d4944239",
-      "title": "Виноградар",
-      "text": "Виноградар",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34849",
-      "publishedAt": "2026-12-02T15:56:06+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-3bbf889c73b3",
-      "title": "Реактивний на Вишгород",
-      "text": "Реактивний на Вишгород",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34848",
-      "publishedAt": "2026-12-02T15:51:50+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-096038d7c393",
-      "title": "Відбій",
-      "text": "Відбій",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34847",
-      "publishedAt": "2026-12-02T15:31:13+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-a87db23dc881",
-      "title": "Все, біля Києва наразі чисто",
-      "text": "Все, біля Києва наразі чисто",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34846",
-      "publishedAt": "2026-12-02T15:28:39+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-900d94ea3013",
-      "title": "Ще один біля Козина",
-      "text": "Ще один біля Козина",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34845",
-      "publishedAt": "2026-12-02T15:26:55+00:00",
-      "importance": "normal"
     }
   ]
 }

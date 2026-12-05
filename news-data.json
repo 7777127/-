@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-05T13:42:44.312627+00:00",
+  "fetchedAt": "2026-12-05T14:30:27.647860+00:00",
   "retentionDays": 3,
-  "count": 422,
+  "count": 414,
   "items": [
     {
       "id": "kyivinfo-02dca31c5a39",
@@ -4142,86 +4142,6 @@
       "region": "kyiv",
       "url": "https://t.me/kyiv_nebo/34819",
       "publishedAt": "2026-12-02T14:36:25+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-4b56d7ef4acb",
-      "title": "😰",
-      "text": "😰 Фото з місця влучання ворожого дрона по маршрутці та автомобілях ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109584",
-      "publishedAt": "2026-12-02T14:26:47+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-19426f6adcb9",
-      "title": "Але відбою ще довго не буде, нові летять",
-      "text": "Але відбою ще довго не буде, нові летять",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34818",
-      "publishedAt": "2026-12-02T14:25:27+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-51b3f64b37df",
-      "title": "Київ поки чисто",
-      "text": "Київ поки чисто",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34817",
-      "publishedAt": "2026-12-02T14:25:13+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-a3620417a443",
-      "title": "Борщагівка",
-      "text": "Борщагівка ⚠️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109583",
-      "publishedAt": "2026-12-02T14:23:40+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-28f01302e7b5",
-      "title": "Наступний біля Троєщини",
-      "text": "Наступний біля Троєщини",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34816",
-      "publishedAt": "2026-12-02T14:21:20+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-4dd73aa51023",
-      "title": "Буча",
-      "text": "Буча",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34815",
-      "publishedAt": "2026-12-02T14:21:13+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-61e5ed1eef9a",
-      "title": "🔴",
-      "text": "🔴 🤯 ЖАХ! Горять автівки внаслідок ворожого прильоту на Золотих воротах ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109582",
-      "publishedAt": "2026-12-02T14:16:26+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-7e9343f9bd9f",
-      "title": "В Києві щойно було влучання біля бізнес-центру Леонардо на Золотих Воротах. В будівлі вибиті вікна та пожежа",
-      "text": "В Києві щойно було влучання біля бізнес-центру Леонардо на Золотих Воротах. В будівлі вибиті вікна та пожежа ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109581",
-      "publishedAt": "2026-12-02T14:10:11+00:00",
       "importance": "normal"
     }
   ]

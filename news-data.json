@@ -1,9 +1,29 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-05T19:30:18.403245+00:00",
+  "fetchedAt": "2026-12-05T20:22:55.529332+00:00",
   "retentionDays": 3,
   "count": 367,
   "items": [
+    {
+      "id": "kyivinfo-7ea304771c40",
+      "title": "🟡",
+      "text": "🟡 Жовтий рівень тривоги • Бориспільський район (Київська обл.) • Броварський район (Київська обл.) Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110053",
+      "publishedAt": "2026-12-05T20:18:56+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-7d630a9973c7",
+      "title": "✨",
+      "text": "✨ Київ активно готується до зимових свят.",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110046",
+      "publishedAt": "2026-12-05T19:49:31+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-4216706fe116",
       "title": "👀",
@@ -3653,26 +3673,6 @@
       "url": "https://t.me/kievinfo_kyiv/109668",
       "publishedAt": "2026-12-02T20:26:47+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-ed7865c60ffb",
-      "title": "🤯",
-      "text": "🤯 Момент ВЛУЧАННЯ Герань-5 🚀 по парковці біля Оперного театру Свої кадри наслідків удару надсилайте нам в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109666",
-      "publishedAt": "2026-12-02T19:54:40+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-d8d65aa05543",
-      "title": "🤯",
-      "text": "🤯 ❗️ Ворог вдарив по парковці біля Оперного театру: між Національною оперою та БЦ «Леонардо» на вулиці Богдана Хмельницького. p.s. хвора русня крутить реакції під постами 👇 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109665",
-      "publishedAt": "2026-12-02T19:30:41+00:00",
-      "importance": "normal"
     }
   ]
 }

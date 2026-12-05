@@ -1,9 +1,189 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-05T02:16:38.111995+00:00",
+  "fetchedAt": "2026-12-05T03:24:45.062933+00:00",
   "retentionDays": 3,
-  "count": 417,
+  "count": 434,
   "items": [
+    {
+      "id": "kyivinfo-c96f3ae12ba3",
+      "title": "Чисто на зараз",
+      "text": "Чисто на зараз ✈️ В укритті ⚠️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109990",
+      "publishedAt": "2026-12-05T03:08:54+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivnebo-f8a0b04f09cf",
+      "title": "Вже все поки",
+      "text": "Вже все поки",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35024",
+      "publishedAt": "2026-12-05T03:08:30+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-3da9ee3b49ea",
+      "title": "‼️",
+      "text": "‼️ Балістика на Київ/передмістя.",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109989",
+      "publishedAt": "2026-12-05T03:07:58+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-7a8cdd2bf742",
+      "title": "Так само як і попередні летять",
+      "text": "Так само як і попередні летять",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35023",
+      "publishedAt": "2026-12-05T03:07:42+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-f25dd68b218f",
+      "title": "‼️",
+      "text": "‼️ ЗАГРОЗА БАЛІСТИКИ з Брянська",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109988",
+      "publishedAt": "2026-12-05T03:07:13+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-fce6d2d14513",
+      "title": "Цілі",
+      "text": "Цілі",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35022",
+      "publishedAt": "2026-12-05T03:06:59+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-a7be8ef6203d",
+      "title": "‼️",
+      "text": "‼️ ЗАГРОЗА БАЛІСТИКИ з Брянська",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109987",
+      "publishedAt": "2026-12-05T03:05:14+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-c499c11080b9",
+      "title": "⚠️",
+      "text": "⚠️ ❗️ КИЇВ та ОБЛАСТЬ ТРИВОГА. В укриття!",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109986",
+      "publishedAt": "2026-12-05T03:04:40+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-17738abebc55",
+      "title": "Загроза балістики з Брянська",
+      "text": "Загроза балістики з Брянська",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35021",
+      "publishedAt": "2026-12-05T03:04:33+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-e907b8aaa508",
+      "title": "‼️",
+      "text": "‼️ ЗАГРОЗА БАЛІСТИКИ",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109985",
+      "publishedAt": "2026-12-05T03:04:19+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-f37e266d6c82",
+      "title": "У Дарницькому районі внаслідок ворожої атаки пошкоджено нежитлову будівлю - КМВА ㅤ Надсилайте новини в анонімний бот",
+      "text": "У Дарницькому районі внаслідок ворожої атаки пошкоджено нежитлову будівлю - КМВА ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109984",
+      "publishedAt": "2026-12-05T03:00:11+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivinfo-5084afc6cce9",
+      "title": "Київщина:",
+      "text": "Київщина: 2х Реактивні БпЛА курсом на Іванків Реактивний БпЛА курсом на Васильків",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109983",
+      "publishedAt": "2026-12-05T02:46:38+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-3a93a3767039",
+      "title": "Обухів уважно по реактивному",
+      "text": "Обухів уважно по реактивному ⚠️ ✈️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109982",
+      "publishedAt": "2026-12-05T02:42:39+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-18709844bbe3",
+      "title": "Гучно",
+      "text": "Гучно 💥 На зараз чисто ✈️ Залишаємост в укритті ⚠️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109981",
+      "publishedAt": "2026-12-05T02:41:56+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivnebo-b724c36acf56",
+      "title": "Відбій по балістиці",
+      "text": "Відбій по балістиці",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35020",
+      "publishedAt": "2026-12-05T02:40:42+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-d1b6b46ec8cf",
+      "title": "У Дарницькому районі внаслідок ворожої атаки пошкоджено нежитлову будівлю - КМВА",
+      "text": "У Дарницькому районі внаслідок ворожої атаки пошкоджено нежитлову будівлю - КМВА ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109980",
+      "publishedAt": "2026-12-05T02:40:39+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivinfo-babf75eb67e8",
+      "title": "Реактивний БпЛА курсом на Білу Церкву",
+      "text": "Реактивний БпЛА курсом на Білу Церкву Реактивний БпЛА курсом на Ржищів",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109979",
+      "publishedAt": "2026-12-05T02:36:06+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-46e5bd843453",
+      "title": "2х Реактивні БпЛА курсом на Переяслав",
+      "text": "2х Реактивні БпЛА курсом на Переяслав",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109978",
+      "publishedAt": "2026-12-05T02:29:01+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-1e14bb87c282",
       "title": "Реактивний БпЛА курсом на Страхолісся",
@@ -4163,16 +4343,6 @@
       "url": "https://t.me/kievinfo_kyiv/109487",
       "publishedAt": "2026-12-02T05:58:15+00:00",
       "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-c377a7f4eb7e",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109482",
-      "publishedAt": "2026-12-02T02:58:19+00:00",
-      "importance": "red"
     }
   ]
 }

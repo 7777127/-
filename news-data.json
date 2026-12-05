@@ -1,9 +1,159 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-05T06:26:15.620069+00:00",
+  "fetchedAt": "2026-12-05T07:46:27.153182+00:00",
   "retentionDays": 3,
-  "count": 441,
+  "count": 450,
   "items": [
+    {
+      "id": "kyivinfo-4489d8cb8229",
+      "title": "🕯️",
+      "text": "🕯️ 😭 Двоє загиблих та 17 поранених через атаки рф на Київ… У Дніпровському р-ні загинули двоє чоловіків, 55 та 62 років, серед поранених - 15-річний хлопець 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110009",
+      "publishedAt": "2026-12-05T07:36:41+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-98f606bbc4ce",
+      "title": "🟡",
+      "text": "🟡 Жовтий рівень тривоги • вся Київська область, окрім Києва Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110008",
+      "publishedAt": "2026-12-05T07:24:51+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-85915bb9c215",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110007",
+      "publishedAt": "2026-12-05T07:21:31+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-1ba46a66d3c5",
+      "title": "✈️",
+      "text": "✈️ Чисто Очікуємо відбій в столиці",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110006",
+      "publishedAt": "2026-12-05T07:18:15+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-bbbcd2d89f67",
+      "title": "ВИБУХ",
+      "text": "ВИБУХ 💥 курс Видубичі ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110005",
+      "publishedAt": "2026-12-05T07:15:30+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-adef026c5e8c",
+      "title": "ВИБУХ",
+      "text": "ВИБУХ 💥 курс Видубичі ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110004",
+      "publishedAt": "2026-12-05T07:13:34+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-35a6c1954c25",
+      "title": "❗️",
+      "text": "❗️ Контрактова 900 м.",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110003",
+      "publishedAt": "2026-12-05T07:12:45+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-1f79cdcbf633",
+      "title": "Реактивний на Димер, 800м",
+      "text": "Реактивний на Димер, 800м",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110002",
+      "publishedAt": "2026-12-05T07:10:24+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-f0bf58734dc2",
+      "title": "Реактивний на Димер, 800м",
+      "text": "Реактивний на Димер, 800м",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110001",
+      "publishedAt": "2026-12-05T07:05:25+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-a0fe91f31b40",
+      "title": "✈️",
+      "text": "✈️ Дорозвідка. Наразі ракет в повітряному просторі України більше немає. Знову руйнували мости в Каневі, Черкащина Ситуація з Черкащини 👉🏽 СТЕЖИТИ ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110000",
+      "publishedAt": "2026-12-05T06:49:26+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-638ad18d1931",
+      "title": "Ракет в повітрі більше немає, очікуємо на відбої",
+      "text": "Ракет в повітрі більше немає, очікуємо на відбої",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35029",
+      "publishedAt": "2026-12-05T06:46:43+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-4fec034f8909",
+      "title": "У нас наразі все спокійно",
+      "text": "У нас наразі все спокійно",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35028",
+      "publishedAt": "2026-12-05T06:32:59+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-90bb564d3c0b",
+      "title": "Крилаті і Циркони атакують Канів",
+      "text": "Крилаті і Циркони атакують Канів",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35027",
+      "publishedAt": "2026-12-05T06:30:41+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-dde150145e6e",
+      "title": "Балістика на Переяслав/Канів.",
+      "text": "Балістика на Переяслав/Канів.",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109999",
+      "publishedAt": "2026-12-05T06:30:23+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-009fe7d2d757",
+      "title": "Балістика на Переяслав/Канів.",
+      "text": "Балістика на Переяслав/Канів.",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109998",
+      "publishedAt": "2026-12-05T06:28:36+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-a12084976bda",
       "title": "✈️",
@@ -4353,66 +4503,6 @@
       "url": "https://t.me/kievinfo_kyiv/109500",
       "publishedAt": "2026-12-02T07:47:23+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-e4188c60f75d",
-      "title": "💡",
-      "text": "💡 70% Києва зараз без світла, — ДТЕК",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109499",
-      "publishedAt": "2026-12-02T07:31:14+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-277aca52da66",
-      "title": "💥",
-      "text": "💥 Вибух в Броварах. Дорозвідка ✈️ ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109498",
-      "publishedAt": "2026-12-02T07:03:25+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-0ee06a115672",
-      "title": "РБПЛА курс Бровари",
-      "text": "РБПЛА курс Бровари ✈️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109497",
-      "publishedAt": "2026-12-02T07:00:40+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-1719e7cb496f",
-      "title": "🟡",
-      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109496",
-      "publishedAt": "2026-12-02T07:00:17+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-e73a22ce0891",
-      "title": "⛔️",
-      "text": "⛔️ У Києві зупинено рух усього (!) наземного електротранспорту — все через складну ситуацію в енергосистемі. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109491",
-      "publishedAt": "2026-12-02T06:57:35+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-ebc31e63afe5",
-      "title": "❗️",
-      "text": "❗️ Екстрені відключення у Києві та області, – Укренерго. У цей період графіки погодинних відключень не діють. Повернення до планових обмежень відбудеться, щойно дозволить ситуація в енергосистемі. 💧 💡 Графіки та все про воду і світло у Києві та області тут…",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109489",
-      "publishedAt": "2026-12-02T06:34:36+00:00",
-      "importance": "orange"
     }
   ]
 }

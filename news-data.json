@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-05T12:29:14.451474+00:00",
+  "fetchedAt": "2026-12-05T13:42:44.312627+00:00",
   "retentionDays": 3,
-  "count": 424,
+  "count": 422,
   "items": [
+    {
+      "id": "kyivinfo-02dca31c5a39",
+      "title": "🚘",
+      "text": "🚘 Двоє загиблих, четверо травмованих: ДТП на трасі Київ — Чоп Аварія сталася на 53-му кілометрі траси в Бучанському районі. Mercedes-Benz Vito, за кермом якого був 22-річний чоловік, зіткнувся з вантажівкою Scania. Водій мікроавтобуса та його 28-річна пасажирка загинули на місці. Ще четверо пасажирів отримали травми: 29-річна жінка, 17-річна дівчина, дворічна дитина та немовля віком півтора місяця. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110034",
+      "publishedAt": "2026-12-05T12:57:13+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-a9ae3003a10d",
       "title": "🤬",
@@ -4212,36 +4222,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/109581",
       "publishedAt": "2026-12-02T14:10:11+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-e4d4d25ecdf9",
-      "title": "💥",
-      "text": "💥 💥 Вибух! Ще 1 на Дарницю",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109554",
-      "publishedAt": "2026-12-02T12:30:07+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-614d0abfef06",
-      "title": "1 мінус, 1 Дарниця",
-      "text": "1 мінус, 1 Дарниця",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34770",
-      "publishedAt": "2026-12-02T12:29:48+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-92cb1a21adea",
-      "title": "⚠️",
-      "text": "⚠️ ✈️ Поділ/Оболонь/Почайна",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109553",
-      "publishedAt": "2026-12-02T12:29:19+00:00",
       "importance": "normal"
     }
   ]

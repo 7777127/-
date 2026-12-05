@@ -1,9 +1,49 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-05T03:24:45.062933+00:00",
+  "fetchedAt": "2026-12-05T04:30:57.211009+00:00",
   "retentionDays": 3,
-  "count": 434,
+  "count": 438,
   "items": [
+    {
+      "id": "kyivinfo-2416f86d2bab",
+      "title": "🟡",
+      "text": "🟡 Рівень загрози змінено на жовтий",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109993",
+      "publishedAt": "2026-12-05T04:13:37+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-ec5c2c757c76",
+      "title": "‼️",
+      "text": "‼️ ЗАГРОЗА БАЛІСТИКИ з Брянська",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109992",
+      "publishedAt": "2026-12-05T03:54:07+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-a856faa857ce",
+      "title": "Попередньо, був пуск крилатих ракет бортами Ту-160",
+      "text": "Попередньо, був пуск крилатих ракет бортами Ту-160",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35025",
+      "publishedAt": "2026-12-05T03:36:23+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-757fa81b392f",
+      "title": "⚠️",
+      "text": "⚠️ ✈️ Відмічено пускові маневри стратегічними бомбардувальниками очікуємо на входження ракет в ППУ.",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/109991",
+      "publishedAt": "2026-12-05T03:31:50+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-c96f3ae12ba3",
       "title": "Чисто на зараз",

@@ -1,9 +1,79 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-06T03:37:25.577664+00:00",
+  "fetchedAt": "2026-12-06T04:43:02.621875+00:00",
   "retentionDays": 3,
-  "count": 369,
+  "count": 376,
   "items": [
+    {
+      "id": "kyivinfo-68f815997e34",
+      "title": "ВИБУХ",
+      "text": "ВИБУХ 💥 дорозвідка ✈️ 👀 У деяких читачів зникло світло 💡 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110070",
+      "publishedAt": "2026-12-06T04:37:59+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-40ba3774f7bd",
+      "title": "На Лісовий масив, Биківню, Дарницю",
+      "text": "На Лісовий масив, Биківню, Дарницю",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110069",
+      "publishedAt": "2026-12-06T04:37:14+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-ed15a6bcad5b",
+      "title": "Реактивний БпЛА з Чернігівщини (повз Козелець) у напрямку Київщини.",
+      "text": "Реактивний БпЛА з Чернігівщини (повз Козелець) у напрямку Київщини.",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110068",
+      "publishedAt": "2026-12-06T04:34:04+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-efc556a57e38",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110067",
+      "publishedAt": "2026-12-06T04:32:54+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-c7433adc9d4e",
+      "title": "Реактивний БпЛА з Чернігівщини (повз Козелець) у напрямку Київщини.",
+      "text": "Реактивний БпЛА з Чернігівщини (повз Козелець) у напрямку Київщини.",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110066",
+      "publishedAt": "2026-12-06T04:32:01+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-a551f9ed7761",
+      "title": "🟡",
+      "text": "🟡 Жовтий рівень тривоги • Бориспільський район (Київська обл.) • Броварський район (Київська обл.) Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110065",
+      "publishedAt": "2026-12-06T04:30:04+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-31a37621f3a0",
+      "title": "⚡️",
+      "text": "⚡️ зміни до графіків відключень для Київщини. О 06:07 ДТЕК оновив розклад погодинних знеструмлень для Київщини на сьогодні. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110064",
+      "publishedAt": "2026-12-06T04:15:22+00:00",
+      "importance": "orange"
+    },
     {
       "id": "kyivinfo-eead249795b2",
       "title": "✅",

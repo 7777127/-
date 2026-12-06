@@ -1,9 +1,179 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-06T18:22:46.178932+00:00",
+  "fetchedAt": "2026-12-06T19:25:28.609977+00:00",
   "retentionDays": 3,
-  "count": 337,
+  "count": 351,
   "items": [
+    {
+      "id": "kyivnebo-4365177313a2",
+      "title": "Відбій",
+      "text": "Відбій",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35090",
+      "publishedAt": "2026-12-06T19:12:17+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-e1dc1ae9b25e",
+      "title": "Сильна ПОЖЕЖА",
+      "text": "Сильна ПОЖЕЖА 💥 на Лісовій. Походу був приліт 👀 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110147",
+      "publishedAt": "2026-12-06T19:10:50+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-8ebb7187260b",
+      "title": "Більше не летить",
+      "text": "Більше не летить",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35089",
+      "publishedAt": "2026-12-06T19:10:11+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-a0099fe33079",
+      "title": "Петрівці, Вишгород",
+      "text": "Петрівці, Вишгород",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35088",
+      "publishedAt": "2026-12-06T19:08:47+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-82002ca5dbe8",
+      "title": "Без відбою, чекаємо наступний з Чернігівщини",
+      "text": "Без відбою, чекаємо наступний з Чернігівщини",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35087",
+      "publishedAt": "2026-12-06T18:58:22+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-69ec7d39ce08",
+      "title": "Мають дати відбій",
+      "text": "Мають дати відбій",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35086",
+      "publishedAt": "2026-12-06T18:50:01+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-832c1582cbc6",
+      "title": "Був вибух",
+      "text": "Був вибух 💥 Чисто над Києвом/областю",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110146",
+      "publishedAt": "2026-12-06T18:49:56+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-d8b1ac577c16",
+      "title": "Через Трою на ТЕЦ 6",
+      "text": "Через Трою на ТЕЦ 6",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110145",
+      "publishedAt": "2026-12-06T18:49:03+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-3d46f0e89504",
+      "title": "А, ні, долітався",
+      "text": "А, ні, долітався",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35085",
+      "publishedAt": "2026-12-06T18:49:03+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-dc0761bee75d",
+      "title": "Схоже буде кружляти північніше Троєщини",
+      "text": "Схоже буде кружляти північніше Троєщини",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35084",
+      "publishedAt": "2026-12-06T18:48:30+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-76345cd12e51",
+      "title": "Через Трою на ТЕЦ 6",
+      "text": "Через Трою на ТЕЦ 6",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110144",
+      "publishedAt": "2026-12-06T18:47:34+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-b40928425a72",
+      "title": "На Троєщину",
+      "text": "На Троєщину",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35083",
+      "publishedAt": "2026-12-06T18:46:48+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-263f7bacf558",
+      "title": "Новий РБПЛА Залетів у Київ, курс Виноградар",
+      "text": "Новий РБПЛА Залетів у Київ, курс Виноградар",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110143",
+      "publishedAt": "2026-12-06T18:46:01+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-25a59f68c1e7",
+      "title": "Мінський масив",
+      "text": "Мінський масив",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35082",
+      "publishedAt": "2026-12-06T18:45:45+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-eae879f06ea5",
+      "title": "Ще один до Оболоні",
+      "text": "Ще один до Оболоні",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35081",
+      "publishedAt": "2026-12-06T18:44:00+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-9e26487be8eb",
+      "title": "Більше не летить",
+      "text": "Більше не летить",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35080",
+      "publishedAt": "2026-12-06T18:40:20+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-a87d6ab7d895",
+      "title": "Троєщина, ТЕЦ-6 - підлітає",
+      "text": "Троєщина, ТЕЦ-6 - підлітає",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35079",
+      "publishedAt": "2026-12-06T18:38:41+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-4088bc34e615",
       "title": "В районі Лісової походу приліт, був вибух",
@@ -3343,36 +3513,6 @@
       "url": "https://t.me/kievinfo_kyiv/109857",
       "publishedAt": "2026-12-03T19:50:48+00:00",
       "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-b845a870b21c",
-      "title": "Біла Церква в укриття",
-      "text": "Біла Церква в укриття",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109856",
-      "publishedAt": "2026-12-03T19:22:54+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-093099802c39",
-      "title": "😰",
-      "text": "😰 ❗️ Ще кадри зруйнованого ТЦ Оазис у Києві ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109855",
-      "publishedAt": "2026-12-03T19:04:01+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-1a358766e175",
-      "title": "👀",
-      "text": "👀 Киянам завжди потрібно мати при собі документи, аптечку з бинтами, перекисом водню, бандажем і жгутом , — директор департаменту охорони здоров'я КМДА Мостепан 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109854",
-      "publishedAt": "2026-12-03T18:46:59+00:00",
-      "importance": "normal"
     }
   ]
 }

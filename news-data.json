@@ -1,9 +1,159 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-06T12:21:33.005595+00:00",
+  "fetchedAt": "2026-12-06T13:32:28.074126+00:00",
   "retentionDays": 3,
-  "count": 311,
+  "count": 317,
   "items": [
+    {
+      "id": "kyivnebo-12e91b62166b",
+      "title": "Димер",
+      "text": "Димер",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35047",
+      "publishedAt": "2026-12-06T13:28:07+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-ffa08067c4e3",
+      "title": "Лютіж, Петрівці",
+      "text": "Лютіж, Петрівці",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35046",
+      "publishedAt": "2026-12-06T13:27:09+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-0daa956c51c0",
+      "title": "Реактивний до Троєщини",
+      "text": "Реактивний до Троєщини",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35045",
+      "publishedAt": "2026-12-06T13:23:34+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-f0cd742e1d21",
+      "title": "🚀",
+      "text": "🚀 Ще рБПЛА на Велику Димерку/Бровари",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110106",
+      "publishedAt": "2026-12-06T13:20:43+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-e9e55a8e45b6",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110105",
+      "publishedAt": "2026-12-06T13:11:56+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-4557bd6d78a5",
+      "title": "Балістику зняли",
+      "text": "Балістику зняли . Дрон наразі полетів на Чернігівщину. Проте залетіли наступні",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110104",
+      "publishedAt": "2026-12-06T13:08:38+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-6370cecf1402",
+      "title": "По ракетній загрозі відбій",
+      "text": "По ракетній загрозі відбій",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35044",
+      "publishedAt": "2026-12-06T13:06:58+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-f7fa3036b731",
+      "title": "Завернув до Чернігівщини",
+      "text": "Завернув до Чернігівщини",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35043",
+      "publishedAt": "2026-12-06T13:05:17+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-dedaf642975d",
+      "title": "Реактивний до Троєщини",
+      "text": "Реактивний до Троєщини",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35042",
+      "publishedAt": "2026-12-06T13:04:19+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-642b54c3f8e8",
+      "title": "🚀",
+      "text": "🚀 Реактивний на Велику Димерку/Бровари",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110103",
+      "publishedAt": "2026-12-06T12:59:30+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-d24b044067ec",
+      "title": "✈️",
+      "text": "✈️ Не спостерігається, зникла на Чернігівщині в районі Ічні",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110102",
+      "publishedAt": "2026-12-06T12:57:14+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-212f13719da9",
+      "title": "Не фіксується, але поки уважно",
+      "text": "Не фіксується, але поки уважно",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35041",
+      "publishedAt": "2026-12-06T12:56:20+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-55c349a44e1b",
+      "title": "🚀",
+      "text": "🚀 🚨 Ракета далі повз Ічню на Прилуки",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110101",
+      "publishedAt": "2026-12-06T12:55:41+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-f0f128468318",
+      "title": "Ціль на Чернігівщині",
+      "text": "Ціль на Чернігівщині",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35040",
+      "publishedAt": "2026-12-06T12:55:30+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-8401d956972d",
+      "title": "🔴",
+      "text": "🔴 м. Київ — повітряна тривога, червоний рівень",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110100",
+      "publishedAt": "2026-12-06T12:54:52+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-e6c376efe180",
       "title": "🎄",
@@ -3023,96 +3173,6 @@
       "url": "https://t.me/kievinfo_kyiv/109816",
       "publishedAt": "2026-12-03T13:35:01+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-3079674791f4",
-      "title": "💥",
-      "text": "💥 💥 Вибух! Дорозвідка",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109815",
-      "publishedAt": "2026-12-03T13:26:07+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-ac9bb1ad5408",
-      "title": "⚠️",
-      "text": "⚠️ ✈️ Північний міст",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109814",
-      "publishedAt": "2026-12-03T13:17:43+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-c38ec52d1842",
-      "title": "⚠️",
-      "text": "⚠️ ✈️ 1 мінус ще 1 Троєщина",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109813",
-      "publishedAt": "2026-12-03T13:16:36+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-bc406e749a5d",
-      "title": "⚠️",
-      "text": "⚠️ ✈️ Лісовий масив! 2 реактива",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109812",
-      "publishedAt": "2026-12-03T13:15:08+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-9d12bbc86844",
-      "title": "⚠️",
-      "text": "⚠️ ✈️ Лісовий масив! 2 реактива",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109811",
-      "publishedAt": "2026-12-03T13:12:42+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-295964b0eafc",
-      "title": "❗️",
-      "text": "❗️ 🤯 Кадри наслідків влучання БпЛА по ТЦ в Оболонському районі Також за іншою адресою виникла пожежа та зафіксоване руйнування в нежитловій будівлі. Евакуювали вісьмох людей. У Шевченківському районі є влучання в недобудову – там горіло будівельне сміття та сталося часткове руйнування. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109799",
-      "publishedAt": "2026-12-03T12:35:37+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-2c88a8ae8cd2",
-      "title": "🟡",
-      "text": "🟡 Обухівський район — повітряна тривога, жовтий рівень Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109798",
-      "publishedAt": "2026-12-03T12:33:49+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-5c19557f7ee7",
-      "title": "Біля Києва наразі все чисто",
-      "text": "Біля Києва наразі все чисто",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34924",
-      "publishedAt": "2026-12-03T12:33:31+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-6a99e59861d7",
-      "title": "Петрівці, Вишгород ще один",
-      "text": "Петрівці, Вишгород ще один",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34923",
-      "publishedAt": "2026-12-03T12:27:38+00:00",
-      "importance": "normal"
     }
   ]
 }

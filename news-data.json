@@ -1,9 +1,199 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-06T15:14:53.963257+00:00",
+  "fetchedAt": "2026-12-06T16:04:46.644487+00:00",
   "retentionDays": 3,
-  "count": 303,
+  "count": 320,
   "items": [
+    {
+      "id": "kyivinfo-705e074de08a",
+      "title": "⏺",
+      "text": "⏺ ДВРЗ / Лісовий — уважно!",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110130",
+      "publishedAt": "2026-12-06T15:59:12+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-1d0197834822",
+      "title": "🤬",
+      "text": "🤬 ✈️ То походу на довго… новий на Бровари, ТЕЦ-6 + нові 2 на Чернігівщині та 2х на Полтавщині ✈️ ✈️ Детальний рух ШАХЕДІВ описується на нашому спеціалізованому каналі – @kievinform_ua1 @kievinform_ua1 @kievinform_ua1 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110129",
+      "publishedAt": "2026-12-06T15:56:59+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-485a53ee65d7",
+      "title": "Ще один туди ж",
+      "text": "Ще один туди ж",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35064",
+      "publishedAt": "2026-12-06T15:56:24+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-f0471539271d",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень) Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110128",
+      "publishedAt": "2026-12-06T15:56:02+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-decf086e53f2",
+      "title": "🔴",
+      "text": "🔴 В Гатному зграя пацюків та Миколай підіймають настрій місцевим жителям 🔞 Засняли щось цікаве, важливе, смішне чи трешове – надсилайте СЮДИ 👈 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110127",
+      "publishedAt": "2026-12-06T15:45:54+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-770cf70be037",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110126",
+      "publishedAt": "2026-12-06T15:44:27+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-68eaeca57320",
+      "title": "Біля Києва поки чисто",
+      "text": "Біля Києва поки чисто",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35063",
+      "publishedAt": "2026-12-06T15:41:03+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-3d125f2e6f1b",
+      "title": "🤬",
+      "text": "🤬 ✈️ То походу на довго… новий на Бровари, ТЕЦ-6 + нові 2 на Чернігівщині та 2х на Полтавщині ✈️ ✈️ Детальний рух ШАХЕДІВ описується на нашому спеціалізованому каналі – @kievinform_ua1 @kievinform_ua1 @kievinform_ua1 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110125",
+      "publishedAt": "2026-12-06T15:36:16+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-2b92bea2ab24",
+      "title": "Курс Вишгород/Хотянівка",
+      "text": "Курс Вишгород/Хотянівка",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110124",
+      "publishedAt": "2026-12-06T15:34:20+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-a0a60a07471f",
+      "title": "Робить коло, Троєщина уважно",
+      "text": "Робить коло, Троєщина уважно",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35062",
+      "publishedAt": "2026-12-06T15:29:06+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-767c5592089f",
+      "title": "Воскресенка",
+      "text": "Воскресенка 🚀",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110123",
+      "publishedAt": "2026-12-06T15:28:38+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-810905aa63a6",
+      "title": "Воскресенка",
+      "text": "Воскресенка 🚀",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110122",
+      "publishedAt": "2026-12-06T15:28:23+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-4a422e601517",
+      "title": "На Вишгород",
+      "text": "На Вишгород",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35061",
+      "publishedAt": "2026-12-06T15:28:02+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-6469f661e1cd",
+      "title": "Троєщина",
+      "text": "Троєщина",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35060",
+      "publishedAt": "2026-12-06T15:27:39+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-8e6b8b40de81",
+      "title": "Дарниця",
+      "text": "Дарниця",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35059",
+      "publishedAt": "2026-12-06T15:27:24+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-23c64c02b5e6",
+      "title": "В район ТЕЦ-6 новий рБПЛА підлітає",
+      "text": "В район ТЕЦ-6 новий рБПЛА підлітає",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110121",
+      "publishedAt": "2026-12-06T15:24:06+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-6ca7c80d2c59",
+      "title": "Троєщина, ТЕЦ-6, Бровари - все ще уважно",
+      "text": "Троєщина, ТЕЦ-6, Бровари - все ще уважно",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35058",
+      "publishedAt": "2026-12-06T15:23:51+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-ab67a4b82496",
+      "title": "Був вибух",
+      "text": "Був вибух 💥 наступний в районі Яготина ✈️ ✈️ Детальний рух ШАХЕДІВ описується на нашому спеціалізованому каналі – @kievinform_ua1 @kievinform_ua1 @kievinform_ua1 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110120",
+      "publishedAt": "2026-12-06T15:19:45+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-24471d989329",
+      "title": "Маневрує. Поки вилетів",
+      "text": "Маневрує. Поки вилетів назад на парк Залісся",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110119",
+      "publishedAt": "2026-12-06T15:17:10+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-e39578efb411",
       "title": "В район ТЕЦ-6 підлітає",
@@ -3013,26 +3203,6 @@
       "url": "https://t.me/kyiv_nebo/34960",
       "publishedAt": "2026-12-03T17:20:40+00:00",
       "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-3f3ef6ef2343",
-      "title": "‼️",
-      "text": "‼️ Голова Дарницької РДА Ковтунов попався на відкатах за відновлення після обстрілів НАБУ та САП викрили корупційну схему за участю голови Дарницької РДА Олександра Ковтунова та його спільника — заступника начальника управління будівництва та ЖКГ. Посадовці вимагали від підрядників 16–20% від вартості контрактів за укладення договорів та безперешкодне виконання робіт із відновлення інфраструктури після російських атак. 💰 Протягом осені детективи задокументували отримання понад 9,2 млн грн хабарів . Викрили посадовців під час передачі чергового траншу через посередника — 2 млн грн . 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109833",
-      "publishedAt": "2026-12-03T15:49:10+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-041a8ce1e16d",
-      "title": "❗️",
-      "text": "❗️ У Броварах через приліт горить приватний житловий будинок — силою удару вибито вікна в навколишніх багатоповерхівках! ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109832",
-      "publishedAt": "2026-12-03T15:38:38+00:00",
-      "importance": "red"
     }
   ]
 }

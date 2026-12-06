@@ -1,9 +1,79 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-06T04:43:02.621875+00:00",
+  "fetchedAt": "2026-12-06T05:41:19.834640+00:00",
   "retentionDays": 3,
-  "count": 376,
+  "count": 382,
   "items": [
+    {
+      "id": "kyivinfo-d53834aa3003",
+      "title": "❗️",
+      "text": "❗️ З Днем Збройних Сил України та святом Святого Миколая 🎅 . Вічна подяка та шана нашим захисникам! 🙏 🫂 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110077",
+      "publishedAt": "2026-12-06T05:34:03+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-5d1d77e3d3d6",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110076",
+      "publishedAt": "2026-12-06T05:29:02+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-33e1dcb1b828",
+      "title": "ВИБУХ",
+      "text": "ВИБУХ 💥 дорозвідка ✈️ знову по світлу.. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110075",
+      "publishedAt": "2026-12-06T05:20:32+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-ce222fc9a125",
+      "title": "Повтор, у бік Трої реактивний",
+      "text": "Повтор, у бік Трої реактивний 🚀",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110074",
+      "publishedAt": "2026-12-06T05:14:42+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-d2bd01728bf3",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень) Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110073",
+      "publishedAt": "2026-12-06T05:14:00+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-e3b8257bcd76",
+      "title": "ВИБУХ",
+      "text": "ВИБУХ 💥 дорозвідка ✈️ 👀 У деяких читачів зникло світло 💡 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110072",
+      "publishedAt": "2026-12-06T04:55:56+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-9186859e3908",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110071",
+      "publishedAt": "2026-12-06T04:53:41+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-68f815997e34",
       "title": "ВИБУХ",
@@ -3753,16 +3823,6 @@
       "url": "https://t.me/kievinfo_kyiv/109692",
       "publishedAt": "2026-12-03T06:38:59+00:00",
       "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-f3ba32a5397b",
-      "title": "✈️",
-      "text": "✈️ Детальний РАДАР по нашому регіону де літають ворожі цілі ✈️ 💥 🚀 Інформація від людей які бачать небо через систему Віраж ( хто в темі, той зрозуміє ) 💬 про угрози повідомлятимемо ще ДО офіційного оголошення тривог. ПІДПИСАТИСЬ 👉🏽 @kievinform_ua1 ПІДПИСАТИСЬ 👉🏽 @kievinform_ua1 ПІДПИСАТИСЬ 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109676",
-      "publishedAt": "2026-12-03T05:05:11+00:00",
-      "importance": "red"
     }
   ]
 }

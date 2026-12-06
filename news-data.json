@@ -1,9 +1,39 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-06T06:38:09.275075+00:00",
+  "fetchedAt": "2026-12-06T07:56:04.805939+00:00",
   "retentionDays": 3,
-  "count": 382,
+  "count": 364,
   "items": [
+    {
+      "id": "kyivinfo-1249a2f63319",
+      "title": "🟡",
+      "text": "🟡 Вишгородський район (Київська обл.) Жовтий рівень тривоги. Прямуйте в укриття! Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110080",
+      "publishedAt": "2026-12-06T07:51:58+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-f0e7832cb3fb",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110079",
+      "publishedAt": "2026-12-06T07:14:41+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-3d260a9b346a",
+      "title": "🟡",
+      "text": "🟡 Жовтий рівень тривоги • Броварський район (Київська обл.) Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110078",
+      "publishedAt": "2026-12-06T07:07:18+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-d53834aa3003",
       "title": "❗️",
@@ -3613,216 +3643,6 @@
       "url": "https://t.me/kievinfo_kyiv/109750",
       "publishedAt": "2026-12-03T09:05:03+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-59aa843f5b74",
-      "title": "🤬",
-      "text": "🤬 ❗️ Тривога може затягнутись: тривають масові пуски реактивних Герань-5 з трьох напрямків Будьте обережні протягом дня. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109713",
-      "publishedAt": "2026-12-03T07:45:08+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-ca496f6da8f7",
-      "title": "Увага! Новий курсом на Оболонський район/Нивки, буде атакувати!",
-      "text": "Увага! Новий курсом на Оболонський район/Нивки, буде атакувати!",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109712",
-      "publishedAt": "2026-12-03T07:44:36+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-38e2d6a12353",
-      "title": "Увага! Новий курсом на Оболонський район/Нивки, буде атакувати!",
-      "text": "Увага! Новий курсом на Оболонський район/Нивки, буде атакувати!",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109711",
-      "publishedAt": "2026-12-03T07:43:42+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-6e9bb12b8e16",
-      "title": "😱",
-      "text": "😱 ПРИЛІТ по ТЦ «Оазис», перші кадри з місця ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109710",
-      "publishedAt": "2026-12-03T07:25:01+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-7e6f9da79046",
-      "title": "Далі курс на Нивки, Коцюбинське",
-      "text": "Далі курс на Нивки, Коцюбинське",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109709",
-      "publishedAt": "2026-12-03T07:20:33+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-1239c96d8092",
-      "title": "Ⓜ️",
-      "text": "Ⓜ️ Станція метро «Героїв Дніпра» тимчасово зачинена після атаки РФ по ТЦ «Оазис» Рух поїздів синьою гілкою наразі здійснюється між станціями Мінська та Теремки. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109708",
-      "publishedAt": "2026-12-03T07:19:15+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-f13ef1390ea7",
-      "title": "Далі ДВРЗ, Центр",
-      "text": "Далі ДВРЗ, Центр",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109707",
-      "publishedAt": "2026-12-03T07:19:12+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-aeded93b0658",
-      "title": "😱",
-      "text": "😱 ПРИЛІТ по ТЦ «Оазис», перші кадри з місця ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109705",
-      "publishedAt": "2026-12-03T07:17:28+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-63bf03e989ee",
-      "title": "Новий Курс Княжичі/Дарниця",
-      "text": "Новий Курс Княжичі/Дарниця",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109704",
-      "publishedAt": "2026-12-03T07:16:56+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-14de0fa0e749",
-      "title": "Новий Курс Княжичі/Дарниця",
-      "text": "Новий Курс Княжичі/Дарниця",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109703",
-      "publishedAt": "2026-12-03T07:16:21+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-d8dd39822d5f",
-      "title": "❗️",
-      "text": "❗️ У Києві та області знову запровадили аварійні відключення світла 🔜 Підписатись @kyivsvitlo_dtek",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109702",
-      "publishedAt": "2026-12-03T07:12:32+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-9e3f624937b3",
-      "title": "Знову ВИБУХ",
-      "text": "Знову ВИБУХ 💥 дорозвідка ✈️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109701",
-      "publishedAt": "2026-12-03T07:07:18+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-dd9917352e77",
-      "title": "😱",
-      "text": "😱 ПРИЛІТ по ТЦ «Оазис», перші кадри з місця ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109700",
-      "publishedAt": "2026-12-03T07:02:27+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-ff6519677991",
-      "title": "🤯",
-      "text": "🤯 ❗️ ДУЖЕ низько наступний ✈️ повз Димер на столицю",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109699",
-      "publishedAt": "2026-12-03T07:01:35+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-164f483fb08f",
-      "title": "🟡",
-      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109698",
-      "publishedAt": "2026-12-03T07:01:00+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-a2390f6f7241",
-      "title": "😱",
-      "text": "😱 ПРИЛІТ по ТЦ «Оазис», перші кадри з місця ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109697",
-      "publishedAt": "2026-12-03T06:58:03+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-422d6fc2986f",
-      "title": "Стовп ДИМУ",
-      "text": "Стовп ДИМУ 💥 після вибуху у Києві. Ціль не фіксувалася, тому дали відбій ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109695",
-      "publishedAt": "2026-12-03T06:48:49+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-4bbc90a0521c",
-      "title": "Реактивний не фіксувався і вдарив по Оболоні",
-      "text": "Реактивний не фіксувався і вдарив по Оболоні",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34855",
-      "publishedAt": "2026-12-03T06:45:41+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-3b18873b4dd7",
-      "title": "У Києві ПРИЛІТ",
-      "text": "У Києві ПРИЛІТ 💥 Після відбою 🤬 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109694",
-      "publishedAt": "2026-12-03T06:42:28+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-ec9705da7bc9",
-      "title": "У Києві ПРИЛІТ",
-      "text": "У Києві ПРИЛІТ 💥 Після відбою 🤬 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109693",
-      "publishedAt": "2026-12-03T06:40:18+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-a0637da27608",
-      "title": "💡",
-      "text": "💡 ✅ Київ: повертаємось до графіків відключень. Екстрені відключення скасовані, – ДТЕК.",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109692",
-      "publishedAt": "2026-12-03T06:38:59+00:00",
-      "importance": "normal"
     }
   ]
 }

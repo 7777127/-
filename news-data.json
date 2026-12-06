@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-06T00:16:47.044679+00:00",
+  "fetchedAt": "2026-12-06T01:39:50.496478+00:00",
   "retentionDays": 3,
-  "count": 368,
+  "count": 364,
   "items": [
     {
       "id": "kyivinfo-381cb288b3d6",
@@ -3642,46 +3642,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/109675",
       "publishedAt": "2026-12-03T01:41:56+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-4b1e69971cca",
-      "title": "🟡",
-      "text": "🟡 Бориспільський/Броварський район — повітряна тривога, жовтий рівень Загроза по БпЛА Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109674",
-      "publishedAt": "2026-12-03T01:31:00+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-d8ad32e9d532",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109673",
-      "publishedAt": "2026-12-03T01:15:12+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-d0d05455e874",
-      "title": "🟡",
-      "text": "🟡 02:54 Повітряна тривога в Вишгородському районі! Загроза по реактивних з Чернігівщини Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109672",
-      "publishedAt": "2026-12-03T00:54:26+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-98e6e4a2f84e",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109671",
-      "publishedAt": "2026-12-03T00:22:23+00:00",
       "importance": "red"
     }
   ]

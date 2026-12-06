@@ -1,9 +1,169 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-06T17:36:40.243607+00:00",
+  "fetchedAt": "2026-12-06T18:22:46.178932+00:00",
   "retentionDays": 3,
-  "count": 324,
+  "count": 337,
   "items": [
+    {
+      "id": "kyivinfo-4088bc34e615",
+      "title": "В районі Лісової походу приліт, був вибух",
+      "text": "В районі Лісової походу приліт, був вибух 💥",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110142",
+      "publishedAt": "2026-12-06T18:21:02+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-38b5f89c2c66",
+      "title": "Біля Києва наразі нічого немає, але є потенційні, тому тривогу не знімають",
+      "text": "Біля Києва наразі нічого немає, але є потенційні, тому тривогу не знімають",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35078",
+      "publishedAt": "2026-12-06T18:17:40+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-d0dae1dccad7",
+      "title": "📦",
+      "text": "📦 Українці зможуть замовляти із Китаю товари за допомогою «Нової пошти»: компанія виходить на ринок країни, — «Forbes» 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110141",
+      "publishedAt": "2026-12-06T18:07:38+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-a668195780ca",
+      "title": "3 північніше Вишгорода",
+      "text": "3 північніше Вишгорода",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35077",
+      "publishedAt": "2026-12-06T17:55:47+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-e4147822a922",
+      "title": "✈️",
+      "text": "✈️ Вилітає з Києва на Дударків",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110140",
+      "publishedAt": "2026-12-06T17:52:06+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-370927ea8daf",
+      "title": "Бровари",
+      "text": "Бровари",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35076",
+      "publishedAt": "2026-12-06T17:51:09+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-7917d30a99c9",
+      "title": "⚠️",
+      "text": "⚠️ ✈️ Курс на ПОХ",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110139",
+      "publishedAt": "2026-12-06T17:50:32+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-dce7d60bdae3",
+      "title": "Рембаза",
+      "text": "Рембаза",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35075",
+      "publishedAt": "2026-12-06T17:50:29+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-0e7bdf308856",
+      "title": "Позняки",
+      "text": "Позняки",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35074",
+      "publishedAt": "2026-12-06T17:49:44+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-1add0a31fdc6",
+      "title": "На центр Києва зайшов рБПЛА",
+      "text": "На центр Києва зайшов рБПЛА",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110138",
+      "publishedAt": "2026-12-06T17:49:21+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-e8e61d0fc6f9",
+      "title": "Поділ",
+      "text": "Поділ",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35073",
+      "publishedAt": "2026-12-06T17:48:37+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-c3e83ab3bdd6",
+      "title": "Почайна",
+      "text": "Почайна",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35072",
+      "publishedAt": "2026-12-06T17:48:19+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-ee1964c76a44",
+      "title": "Мінський масив",
+      "text": "Мінський масив",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35071",
+      "publishedAt": "2026-12-06T17:47:52+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-ee97c0210441",
+      "title": "Вишгород",
+      "text": "Вишгород",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35070",
+      "publishedAt": "2026-12-06T17:47:02+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-36f35766ea77",
+      "title": "Біля Броварів",
+      "text": "Біля Броварів",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35069",
+      "publishedAt": "2026-12-06T17:38:58+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-5d9690a0933e",
+      "title": "Троєщина, ТЕЦ-6 - маневрує",
+      "text": "Троєщина, ТЕЦ-6 - маневрує",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35068",
+      "publishedAt": "2026-12-06T17:37:34+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivnebo-f63e18b7ecd0",
       "title": "Один кружляє біля Димерки, через нього досі не дали відбій",
@@ -3212,36 +3372,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/109854",
       "publishedAt": "2026-12-03T18:46:59+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-a95b58bf11f5",
-      "title": "❗️",
-      "text": "❗️ З кожним днем ситуація в Києві стає гіршою: кияни, завжди (!) носіть з собою документи, аптечку з бинтами, перекисом, бандажем і турнікетом , — Директорка департаменту охорони здоров’я КМДА Мостепан ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109850",
-      "publishedAt": "2026-12-03T18:20:39+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-7443accdd725",
-      "title": "🔴",
-      "text": "🔴 Перші секунди після влучання в ТЦ Оазис ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109840",
-      "publishedAt": "2026-12-03T17:45:23+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-57b1a0f2cbdf",
-      "title": "Має бути відбій",
-      "text": "Має бути відбій",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34965",
-      "publishedAt": "2026-12-03T17:40:02+00:00",
       "importance": "normal"
     }
   ]

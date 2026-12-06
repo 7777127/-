@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-05T23:28:41.097798+00:00",
+  "fetchedAt": "2026-12-06T00:16:47.044679+00:00",
   "retentionDays": 3,
   "count": 368,
   "items": [
+    {
+      "id": "kyivinfo-381cb288b3d6",
+      "title": "⚡️",
+      "text": "⚡️ зміни до графіків відключень для Київщини. О 01:27 ДТЕК оновив розклад погодинних знеструмлень для Київщини на сьогодні. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110057",
+      "publishedAt": "2026-12-05T23:30:43+00:00",
+      "importance": "orange"
+    },
     {
       "id": "kyivinfo-1107d6e500fd",
       "title": "✅",
@@ -3672,16 +3682,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/109671",
       "publishedAt": "2026-12-03T00:22:23+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-9f619aa5044c",
-      "title": "🟡",
-      "text": "🟡 Броварський район — повітряна тривога, жовтий рівень Загроза по БпЛА Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109670",
-      "publishedAt": "2026-12-03T00:14:47+00:00",
       "importance": "red"
     }
   ]

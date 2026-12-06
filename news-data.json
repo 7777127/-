@@ -1,9 +1,99 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-06T08:43:21.372022+00:00",
+  "fetchedAt": "2026-12-06T09:37:15.420593+00:00",
   "retentionDays": 3,
-  "count": 370,
+  "count": 374,
   "items": [
+    {
+      "id": "kyivinfo-47b0e4d1fe71",
+      "title": "⛔️",
+      "text": "⛔️ На Оболоні виникли перебої зі світлом, водою та теплом через ворожий удар по інфраструктурі столиці, але фахівці вже працюють над відновленням. 💧 💡 Г рафіки та все про воду і світло у Києві та області тут @kyivsvitlo_dtek ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110091",
+      "publishedAt": "2026-12-06T09:36:15+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-5f9abbfe994a",
+      "title": "🙏",
+      "text": "🙏 Друзі, нам потрібно ще 14800 голосів, у кого є преміум tg, проголосуйте, будь ласка , за наш канал https://t.me/boost/kievinfo_kyiv Підтримайте канал, щоб ми добавили більше нових реакцій на пости 🥊 🥊",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110089",
+      "publishedAt": "2026-12-06T09:09:55+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-ff92d7df0e9b",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110088",
+      "publishedAt": "2026-12-06T09:01:57+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-1aada00a90d1",
+      "title": "Ще один до Троєщини, ТЕЦ-6",
+      "text": "Ще один до Троєщини, ТЕЦ-6",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110087",
+      "publishedAt": "2026-12-06T08:50:56+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-0bd97059ea09",
+      "title": "Буде відбій",
+      "text": "Буде відбій",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35039",
+      "publishedAt": "2026-12-06T08:50:36+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-cbcf3da365e2",
+      "title": "Більше не летить",
+      "text": "Більше не летить",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35038",
+      "publishedAt": "2026-12-06T08:50:24+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-864b2097fd31",
+      "title": "Ще один до Троєщини, ТЕЦ-6",
+      "text": "Ще один до Троєщини, ТЕЦ-6",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110086",
+      "publishedAt": "2026-12-06T08:49:12+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-fcce7fe80b57",
+      "title": "Ще один до Троєщини",
+      "text": "Ще один до Троєщини",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35037",
+      "publishedAt": "2026-12-06T08:48:44+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-f6f6ca20ec55",
+      "title": "Знову курс Тец-6, Троя",
+      "text": "Знову курс Тец-6, Троя ❗️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110085",
+      "publishedAt": "2026-12-06T08:43:00+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivnebo-2ac7afc7a449",
       "title": "Більше не летить",
@@ -3653,56 +3743,6 @@
       "url": "https://t.me/kievinfo_kyiv/109755",
       "publishedAt": "2026-12-03T09:37:41+00:00",
       "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-02041b4e3e83",
-      "title": "Теремки",
-      "text": "Теремки",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109754",
-      "publishedAt": "2026-12-03T09:35:53+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-bae56aa844e1",
-      "title": "Герань-5 на Чабани",
-      "text": "Герань-5 на Чабани",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109753",
-      "publishedAt": "2026-12-03T09:32:58+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-6a28eabfaa97",
-      "title": "🟡",
-      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень) Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109752",
-      "publishedAt": "2026-12-03T09:31:34+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-65b8e37bee84",
-      "title": "Моторошні кадри з Оазису, куди сьогодні вранці прийшлось влучання ㅤ Надсилайте новини в анонімний бот",
-      "text": "Моторошні кадри з Оазису, куди сьогодні вранці прийшлось влучання ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109751",
-      "publishedAt": "2026-12-03T09:08:15+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-6b4741e3fdb0",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109750",
-      "publishedAt": "2026-12-03T09:05:03+00:00",
-      "importance": "red"
     }
   ]
 }

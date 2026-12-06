@@ -1,9 +1,39 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-06T16:54:53.300733+00:00",
+  "fetchedAt": "2026-12-06T17:36:40.243607+00:00",
   "retentionDays": 3,
-  "count": 326,
+  "count": 324,
   "items": [
+    {
+      "id": "kyivnebo-f63e18b7ecd0",
+      "title": "Один кружляє біля Димерки, через нього досі не дали відбій",
+      "text": "Один кружляє біля Димерки, через нього досі не дали відбій",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35067",
+      "publishedAt": "2026-12-06T17:19:24+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-c09baf22cadc",
+      "title": "Знову БпЛА на ТЕЦ-6 / Троєщину!",
+      "text": "Знову БпЛА на ТЕЦ-6 / Троєщину!",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110137",
+      "publishedAt": "2026-12-06T17:17:32+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-1d97bcd73d24",
+      "title": "Знову БпЛА на ТЕЦ-6 / Троєщину!",
+      "text": "Знову БпЛА на ТЕЦ-6 / Троєщину!",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110136",
+      "publishedAt": "2026-12-06T17:16:30+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-dc165293d670",
       "title": "❗️",
@@ -3212,56 +3242,6 @@
       "region": "kyiv",
       "url": "https://t.me/kyiv_nebo/34965",
       "publishedAt": "2026-12-03T17:40:02+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-ec4dff63316a",
-      "title": "Відлітає, на третє коло пішов",
-      "text": "Відлітає, на третє коло пішов",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34964",
-      "publishedAt": "2026-12-03T17:31:04+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-3104f61c7a2b",
-      "title": "Зробив коло, повертається до Броварів",
-      "text": "Зробив коло, повертається до Броварів",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34963",
-      "publishedAt": "2026-12-03T17:28:52+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-76bd67ea9903",
-      "title": "Відлітає від Києва поки",
-      "text": "Відлітає від Києва поки",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34962",
-      "publishedAt": "2026-12-03T17:22:45+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-1f9fa1b56534",
-      "title": "Бровари",
-      "text": "Бровари",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34961",
-      "publishedAt": "2026-12-03T17:21:59+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-0ca9dcaa96e1",
-      "title": "Реактивний на Вишгород",
-      "text": "Реактивний на Вишгород",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34960",
-      "publishedAt": "2026-12-03T17:20:40+00:00",
       "importance": "normal"
     }
   ]

@@ -1,9 +1,69 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-06T07:56:04.805939+00:00",
+  "fetchedAt": "2026-12-06T08:43:21.372022+00:00",
   "retentionDays": 3,
-  "count": 364,
+  "count": 370,
   "items": [
+    {
+      "id": "kyivnebo-2ac7afc7a449",
+      "title": "Більше не летить",
+      "text": "Більше не летить",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35036",
+      "publishedAt": "2026-12-06T08:41:50+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-094ec851e4d6",
+      "title": "Знову курс Тец-6, Троя",
+      "text": "Знову курс Тец-6, Троя ❗️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110084",
+      "publishedAt": "2026-12-06T08:38:01+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-23714d3cb22f",
+      "title": "Реактивний до Броварів, Троєщини",
+      "text": "Реактивний до Броварів, Троєщини",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35035",
+      "publishedAt": "2026-12-06T08:37:35+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-a47bcc7b3f34",
+      "title": "Реактивний на Бровари",
+      "text": "Реактивний на Бровари",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110083",
+      "publishedAt": "2026-12-06T08:37:13+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-c28b4b26d733",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110082",
+      "publishedAt": "2026-12-06T08:36:45+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-41cd6dbc2ffe",
+      "title": "З 15 грудня в Україні розпочнеться масове скасування броні від мобілізації",
+      "text": "З 15 грудня в Україні розпочнеться масове скасування броні від мобілізації , — прем’єр Корецький 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110081",
+      "publishedAt": "2026-12-06T08:12:39+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-1249a2f63319",
       "title": "🟡",

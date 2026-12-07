@@ -1,9 +1,39 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-07T22:47:53.349233+00:00",
+  "fetchedAt": "2026-12-07T23:43:33.076474+00:00",
   "retentionDays": 3,
   "count": 313,
   "items": [
+    {
+      "id": "kyivinfo-4790f5388860",
+      "title": "реактивний БпЛА на Переяслав",
+      "text": "реактивний БпЛА на Переяслав",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110216",
+      "publishedAt": "2026-12-07T23:42:29+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-b5db509dd923",
+      "title": "2х реактивних на Згурівку",
+      "text": "2х реактивних на Згурівку ✈️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110215",
+      "publishedAt": "2026-12-07T23:36:24+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-28f1b78ad371",
+      "title": "🟡",
+      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Загроза по рБаЛА Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110214",
+      "publishedAt": "2026-12-07T23:03:58+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-ef04ff397cf7",
       "title": "❗️",
@@ -3102,36 +3132,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/109961",
       "publishedAt": "2026-12-04T23:47:27+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-96bc54c46550",
-      "title": "Реактивний БпЛА курсом на Пісківку",
-      "text": "Реактивний БпЛА курсом на Пісківку",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109960",
-      "publishedAt": "2026-12-04T23:25:17+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-fc73136e874f",
-      "title": "Реактивний БпЛА курсом на Красятичі",
-      "text": "Реактивний БпЛА курсом на Красятичі За ним ще один ✈️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109959",
-      "publishedAt": "2026-12-04T23:20:38+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-bc405c98ec96",
-      "title": "🟡",
-      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Загроза по БпЛА Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109958",
-      "publishedAt": "2026-12-04T23:14:07+00:00",
       "importance": "red"
     }
   ]

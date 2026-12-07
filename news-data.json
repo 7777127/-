@@ -1,9 +1,49 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-07T12:41:13.563168+00:00",
+  "fetchedAt": "2026-12-07T14:05:16.619852+00:00",
   "retentionDays": 3,
-  "count": 364,
+  "count": 368,
   "items": [
+    {
+      "id": "kyivnebo-ae232fb00ed9",
+      "title": "Більше не летить",
+      "text": "Більше не летить",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35107",
+      "publishedAt": "2026-12-07T14:04:55+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-bcf10a4420ec",
+      "title": "Русанівські сади",
+      "text": "Русанівські сади",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35106",
+      "publishedAt": "2026-12-07T14:03:47+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-050be2b2802d",
+      "title": "Реактивний біля Борисполя",
+      "text": "Реактивний біля Борисполя",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35105",
+      "publishedAt": "2026-12-07T13:57:13+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-f22da6269fd4",
+      "title": "2х шт курс Біла Церква",
+      "text": "2х шт курс Біла Церква",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110198",
+      "publishedAt": "2026-12-07T13:26:29+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-a50920a3973b",
       "title": "❗️",

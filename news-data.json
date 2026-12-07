@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-07T19:57:47.684568+00:00",
+  "fetchedAt": "2026-12-07T20:52:22.013966+00:00",
   "retentionDays": 3,
-  "count": 326,
+  "count": 318,
   "items": [
+    {
+      "id": "kyivinfo-ef04ff397cf7",
+      "title": "❗️",
+      "text": "❗️ росія в рази посилить ракетні та дронові атаки по Україні найближчими місяцями, — Reuters з посиланням на розвідку Франції. 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110213",
+      "publishedAt": "2026-12-07T19:57:02+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-5214fdce7d88",
       "title": "✅",
@@ -3172,96 +3182,6 @@
       "region": "kyiv",
       "url": "https://t.me/kyiv_nebo/35003",
       "publishedAt": "2026-12-04T21:24:03+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-48a3ced8b7da",
-      "title": "😱",
-      "text": "😱 ❗️ Наслідки удару по ресторану Арка у Києві ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109940",
-      "publishedAt": "2026-12-04T20:19:46+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-d1dd6b4b70ca",
-      "title": "Відбій",
-      "text": "Відбій",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35002",
-      "publishedAt": "2026-12-04T20:18:24+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-a68361aaa0e0",
-      "title": "Ні, не на ту кнопку натиснули…",
-      "text": "Ні, не на ту кнопку натиснули…",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35001",
-      "publishedAt": "2026-12-04T20:18:22+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-a917750d4a59",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109939",
-      "publishedAt": "2026-12-04T20:18:13+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-610a337fcec3",
-      "title": "Повторно загроза по балістиці",
-      "text": "Повторно загроза по балістиці",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35000",
-      "publishedAt": "2026-12-04T20:17:39+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-c841968706e5",
-      "title": "Мають дати повний відбій",
-      "text": "Мають дати повний відбій",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34999",
-      "publishedAt": "2026-12-04T20:15:23+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-9ce7641b4809",
-      "title": "❗️",
-      "text": "❗️ Перша жертва балістичного удару! Під завалами одного з пошкоджених приватних будинків виявили тіло загиблого — повідомляє мер. 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109938",
-      "publishedAt": "2026-12-04T20:08:56+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-f0eb3fbc3903",
-      "title": "Відбій по балістиці",
-      "text": "Відбій по балістиці",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34998",
-      "publishedAt": "2026-12-04T19:58:33+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-741b84214fdc",
-      "title": "Цього разу в режимі ППО, все спокійно поки",
-      "text": "Цього разу в режимі ППО, все спокійно поки",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/34997",
-      "publishedAt": "2026-12-04T19:58:25+00:00",
       "importance": "normal"
     }
   ]

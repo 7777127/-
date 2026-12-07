@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-06T23:28:21.049894+00:00",
+  "fetchedAt": "2026-12-07T00:18:12.951180+00:00",
   "retentionDays": 3,
-  "count": 361,
+  "count": 358,
   "items": [
+    {
+      "id": "kyivinfo-25f65af8a7e9",
+      "title": "🟡",
+      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Загроза по реактивних з Чернігівщини Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110157",
+      "publishedAt": "2026-12-07T00:09:03+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-61ffac91e7a4",
       "title": "⚠️",
@@ -3572,46 +3582,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/109864",
       "publishedAt": "2026-12-04T00:32:11+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-ae8177069796",
-      "title": "Реактивний БпЛА курсом на Кожанку",
-      "text": "Реактивний БпЛА курсом на Кожанку",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109863",
-      "publishedAt": "2026-12-04T00:09:25+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-6642bae0bfb1",
-      "title": "Реактивний БпЛА курсом на Кожанку",
-      "text": "Реактивний БпЛА курсом на Кожанку",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109862",
-      "publishedAt": "2026-12-04T00:06:18+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-824931ea47c2",
-      "title": "Реактив на Білу Церкву. Низько може йти",
-      "text": "Реактив на Білу Церкву. Низько може йти",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109861",
-      "publishedAt": "2026-12-03T23:53:51+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-b05b60ce83a7",
-      "title": "🟡",
-      "text": "🟡 Вишгородський/Броварський/Бориспільський район — повітряна тривога, жовтий рівень Загроза по БпЛА Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109860",
-      "publishedAt": "2026-12-03T23:39:13+00:00",
       "importance": "red"
     }
   ]

@@ -1,9 +1,16 @@
 {
-  "name": "Моя безпека",
-  "short_name": "Безпека",
+  "name": "KYIV безпека",
+  "short_name": "KYIV безпека",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#1976d2",
-  "icons": []
+  "theme_color": "#2e7d32",
+  "icons": [
+    {
+      "src": "icons/icon-512.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
 }

@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>KYIV безпека</title>
 <link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-512.jpg">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIINfQ3jJ5w5b6k8M5Yw2b0z8p2b1b6g8vM=" crossorigin=""/>
 <meta name="theme-color" content="#2e7d32">
 
@@ -142,7 +143,7 @@ body {
 
   border-radius: 19px;
 
-  font-size: 34px;
+  font-size: 0;
 
   box-shadow:
     0 10px 25px
@@ -151,6 +152,15 @@ body {
   transition:
     transform 0.25s ease,
     box-shadow 0.25s ease;
+}
+
+
+.app-icon img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: inherit;
 }
 
 .app-icon:hover {
@@ -1041,7 +1051,7 @@ body.dark
 
     border-radius: 18px;
 
-    font-size: 32px;
+    font-size: 0;
   }
 
   .header h1 {

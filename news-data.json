@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-07T02:46:09.136549+00:00",
+  "fetchedAt": "2026-12-07T03:49:25.461996+00:00",
   "retentionDays": 3,
-  "count": 340,
+  "count": 341,
   "items": [
+    {
+      "id": "kyivinfo-22f7c4caa006",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110161",
+      "publishedAt": "2026-12-07T03:45:09+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-ec3c9c819292",
       "title": "🟡",

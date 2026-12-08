@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-08T02:02:05.951549+00:00",
+  "fetchedAt": "2026-12-08T02:58:45.710443+00:00",
   "retentionDays": 3,
-  "count": 293,
+  "count": 285,
   "items": [
+    {
+      "id": "kyivinfo-19adc8302944",
+      "title": "Реактивний БпЛА курсом на Пісківку",
+      "text": "Реактивний БпЛА курсом на Пісківку",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110227",
+      "publishedAt": "2026-12-08T02:36:06+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-fae98ca7bb83",
       "title": "Реактивний БпЛА курсом на Богуслав",
@@ -2843,96 +2853,6 @@
       "url": "https://t.me/kievinfo_kyiv/109984",
       "publishedAt": "2026-12-05T03:00:11+00:00",
       "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-5084afc6cce9",
-      "title": "Київщина:",
-      "text": "Київщина: 2х Реактивні БпЛА курсом на Іванків Реактивний БпЛА курсом на Васильків",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109983",
-      "publishedAt": "2026-12-05T02:46:38+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-3a93a3767039",
-      "title": "Обухів уважно по реактивному",
-      "text": "Обухів уважно по реактивному ⚠️ ✈️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109982",
-      "publishedAt": "2026-12-05T02:42:39+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-18709844bbe3",
-      "title": "Гучно",
-      "text": "Гучно 💥 На зараз чисто ✈️ Залишаємост в укритті ⚠️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109981",
-      "publishedAt": "2026-12-05T02:41:56+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivnebo-b724c36acf56",
-      "title": "Відбій по балістиці",
-      "text": "Відбій по балістиці",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35020",
-      "publishedAt": "2026-12-05T02:40:42+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-d1b6b46ec8cf",
-      "title": "У Дарницькому районі внаслідок ворожої атаки пошкоджено нежитлову будівлю - КМВА",
-      "text": "У Дарницькому районі внаслідок ворожої атаки пошкоджено нежитлову будівлю - КМВА ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109980",
-      "publishedAt": "2026-12-05T02:40:39+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-babf75eb67e8",
-      "title": "Реактивний БпЛА курсом на Білу Церкву",
-      "text": "Реактивний БпЛА курсом на Білу Церкву Реактивний БпЛА курсом на Ржищів",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109979",
-      "publishedAt": "2026-12-05T02:36:06+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-46e5bd843453",
-      "title": "2х Реактивні БпЛА курсом на Переяслав",
-      "text": "2х Реактивні БпЛА курсом на Переяслав",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109978",
-      "publishedAt": "2026-12-05T02:29:01+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-1e14bb87c282",
-      "title": "Реактивний БпЛА курсом на Страхолісся",
-      "text": "Реактивний БпЛА курсом на Страхолісся",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109977",
-      "publishedAt": "2026-12-05T02:11:56+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-706b5c1463d0",
-      "title": "Реактивний БпЛА курсом на Страхолісся",
-      "text": "Реактивний БпЛА курсом на Страхолісся",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109976",
-      "publishedAt": "2026-12-05T02:08:28+00:00",
-      "importance": "red"
     }
   ]
 }

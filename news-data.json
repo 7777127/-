@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-08T02:58:45.710443+00:00",
+  "fetchedAt": "2026-12-08T04:00:29.787789+00:00",
   "retentionDays": 3,
-  "count": 285,
+  "count": 272,
   "items": [
+    {
+      "id": "kyivinfo-bdaf5ec3fc69",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110228",
+      "publishedAt": "2026-12-08T03:16:09+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-19adc8302944",
       "title": "Реактивний БпЛА курсом на Пісківку",
@@ -2713,146 +2723,6 @@
       "url": "https://t.me/kievinfo_kyiv/109993",
       "publishedAt": "2026-12-05T04:13:37+00:00",
       "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-ec5c2c757c76",
-      "title": "‼️",
-      "text": "‼️ ЗАГРОЗА БАЛІСТИКИ з Брянська",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109992",
-      "publishedAt": "2026-12-05T03:54:07+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-a856faa857ce",
-      "title": "Попередньо, був пуск крилатих ракет бортами Ту-160",
-      "text": "Попередньо, був пуск крилатих ракет бортами Ту-160",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35025",
-      "publishedAt": "2026-12-05T03:36:23+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-757fa81b392f",
-      "title": "⚠️",
-      "text": "⚠️ ✈️ Відмічено пускові маневри стратегічними бомбардувальниками очікуємо на входження ракет в ППУ.",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109991",
-      "publishedAt": "2026-12-05T03:31:50+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-c96f3ae12ba3",
-      "title": "Чисто на зараз",
-      "text": "Чисто на зараз ✈️ В укритті ⚠️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109990",
-      "publishedAt": "2026-12-05T03:08:54+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivnebo-f8a0b04f09cf",
-      "title": "Вже все поки",
-      "text": "Вже все поки",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35024",
-      "publishedAt": "2026-12-05T03:08:30+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-3da9ee3b49ea",
-      "title": "‼️",
-      "text": "‼️ Балістика на Київ/передмістя.",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109989",
-      "publishedAt": "2026-12-05T03:07:58+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-7a8cdd2bf742",
-      "title": "Так само як і попередні летять",
-      "text": "Так само як і попередні летять",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35023",
-      "publishedAt": "2026-12-05T03:07:42+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-f25dd68b218f",
-      "title": "‼️",
-      "text": "‼️ ЗАГРОЗА БАЛІСТИКИ з Брянська",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109988",
-      "publishedAt": "2026-12-05T03:07:13+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-fce6d2d14513",
-      "title": "Цілі",
-      "text": "Цілі",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35022",
-      "publishedAt": "2026-12-05T03:06:59+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-a7be8ef6203d",
-      "title": "‼️",
-      "text": "‼️ ЗАГРОЗА БАЛІСТИКИ з Брянська",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109987",
-      "publishedAt": "2026-12-05T03:05:14+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-c499c11080b9",
-      "title": "⚠️",
-      "text": "⚠️ ❗️ КИЇВ та ОБЛАСТЬ ТРИВОГА. В укриття!",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109986",
-      "publishedAt": "2026-12-05T03:04:40+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-17738abebc55",
-      "title": "Загроза балістики з Брянська",
-      "text": "Загроза балістики з Брянська",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35021",
-      "publishedAt": "2026-12-05T03:04:33+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-e907b8aaa508",
-      "title": "‼️",
-      "text": "‼️ ЗАГРОЗА БАЛІСТИКИ",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109985",
-      "publishedAt": "2026-12-05T03:04:19+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-f37e266d6c82",
-      "title": "У Дарницькому районі внаслідок ворожої атаки пошкоджено нежитлову будівлю - КМВА ㅤ Надсилайте новини в анонімний бот",
-      "text": "У Дарницькому районі внаслідок ворожої атаки пошкоджено нежитлову будівлю - КМВА ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109984",
-      "publishedAt": "2026-12-05T03:00:11+00:00",
-      "importance": "orange"
     }
   ]
 }

@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-08T11:50:07.320829+00:00",
+  "fetchedAt": "2026-12-08T12:54:38.214783+00:00",
   "retentionDays": 3,
-  "count": 252,
+  "count": 245,
   "items": [
+    {
+      "id": "kyivinfo-5d0ebd009f2a",
+      "title": "🍁",
+      "text": "🍁 🍁 🍁 , хто вже встиг проїхатися різдвяним поїздом метро? 🚇 🎄 ￼ Я - ❤️ Віталік - 🥊 Ще не встиг (-ла) - 👎 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110248",
+      "publishedAt": "2026-12-08T12:09:50+00:00",
+      "importance": "orange"
+    },
     {
       "id": "kyivinfo-b52de4ddfa32",
       "title": "👨‍⚖️",
@@ -2442,86 +2452,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/110034",
       "publishedAt": "2026-12-05T12:57:13+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-a9ae3003a10d",
-      "title": "🤬",
-      "text": "🤬 російські виродки вдарили по людях з українськими прапорами, які фотографувалися біля головної ялинки Запоріжжя Ситуація з Запоріжжя 👉🏽 СТЕЖИТИ 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110033",
-      "publishedAt": "2026-12-05T12:05:34+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-79ca12b4ef8c",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110032",
-      "publishedAt": "2026-12-05T12:04:57+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-8ce2c299fc17",
-      "title": "Київ наразі без загроз",
-      "text": "Київ наразі без загроз",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35034",
-      "publishedAt": "2026-12-05T11:57:02+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-0a9b7b4f4415",
-      "title": "Летить до Макарова, Наливайківки",
-      "text": "Летить до Макарова, Наливайківки",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35033",
-      "publishedAt": "2026-12-05T11:56:57+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-72139e8e757d",
-      "title": "✈️",
-      "text": "✈️ ✈️ Йде курсом на Макарів / Наливайківка",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110031",
-      "publishedAt": "2026-12-05T11:55:42+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-618fb78cc38a",
-      "title": "Реактивний до Гостомеля",
-      "text": "Реактивний до Гостомеля",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110030",
-      "publishedAt": "2026-12-05T11:51:44+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-a00c128a062b",
-      "title": "🟡",
-      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110029",
-      "publishedAt": "2026-12-05T11:51:00+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-6ee129553860",
-      "title": "Реактивний до Гостомеля",
-      "text": "Реактивний до Гостомеля",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35032",
-      "publishedAt": "2026-12-05T11:50:40+00:00",
       "importance": "normal"
     }
   ]

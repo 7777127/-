@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-08T16:30:07.973585+00:00",
+  "fetchedAt": "2026-12-08T17:31:05.112699+00:00",
   "retentionDays": 3,
-  "count": 253,
+  "count": 254,
   "items": [
+    {
+      "id": "kyivinfo-5ad264c2da30",
+      "title": "🔴",
+      "text": "🔴 Казкова атмосфера зараз у столиці 🎄 ❄️ 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110268",
+      "publishedAt": "2026-12-08T16:46:28+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-2c6aac965db3",
       "title": "🤯",

@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-08T05:07:48.483388+00:00",
+  "fetchedAt": "2026-12-08T06:08:20.661076+00:00",
   "retentionDays": 3,
-  "count": 269,
+  "count": 267,
   "items": [
+    {
+      "id": "kyivinfo-b83a3cd0eb5a",
+      "title": "👀",
+      "text": "👀 Ранкове принімалово в Броварах ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110230",
+      "publishedAt": "2026-12-08T06:05:07+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-bdaf5ec3fc69",
       "title": "✅",
@@ -2662,36 +2672,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/109998",
       "publishedAt": "2026-12-05T06:28:36+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-a12084976bda",
-      "title": "✈️",
-      "text": "✈️ 🚀 Наразі всі ракети на Полтавщині, Дніпропетровщині, Кіровоградщині. На звʼязку 🫡",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109997",
-      "publishedAt": "2026-12-05T06:04:42+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-67afbc48003a",
-      "title": "У повітрі під 15 ракет, летять на Кіровоградщину",
-      "text": "У повітрі під 15 ракет, летять на Кіровоградщину",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35026",
-      "publishedAt": "2026-12-05T05:53:15+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-b69de681da53",
-      "title": "Перші крилаті РАКЕТИ НА район Полтави, Кременчука, ~15 штук зараз",
-      "text": "Перші крилаті РАКЕТИ НА район Полтави, Кременчука, ~15 штук зараз",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109996",
-      "publishedAt": "2026-12-05T05:49:00+00:00",
       "importance": "red"
     }
   ]

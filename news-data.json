@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-08T08:46:23.822895+00:00",
+  "fetchedAt": "2026-12-08T09:54:15.772292+00:00",
   "retentionDays": 3,
-  "count": 254,
+  "count": 251,
   "items": [
+    {
+      "id": "kyivinfo-29545461ed8b",
+      "title": "🔴",
+      "text": "🔴 «Ми дійсно використовуємо лідерів інших країн як частину системи ППО України. Це правда. Саме тому я запрошую вас в Україну. Вибачте», — Зеленський 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110243",
+      "publishedAt": "2026-12-08T09:38:09+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-7bf26aef6167",
       "title": "❗️",
@@ -2502,46 +2512,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/110026",
       "publishedAt": "2026-12-05T10:22:19+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-5a8290f67b3b",
-      "title": "Буданов в АТБ",
-      "text": "Буданов в АТБ 👀 Канєшно піднабрав трішки 😂 🔞 Засняли щось цікаве, важливе, смішне чи трешове – надсилайте СЮДИ 👈 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110024",
-      "publishedAt": "2026-12-05T09:20:51+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-26727ec4eaab",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110023",
-      "publishedAt": "2026-12-05T09:09:28+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-0c86e3a01c2c",
-      "title": "Вже не фіксується",
-      "text": "Вже не фіксується",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35031",
-      "publishedAt": "2026-12-05T08:51:14+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-9d5c99da9e40",
-      "title": "Реактивний на Дарницю",
-      "text": "Реактивний на Дарницю",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35030",
-      "publishedAt": "2026-12-05T08:50:41+00:00",
       "importance": "normal"
     }
   ]

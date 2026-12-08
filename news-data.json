@@ -1,9 +1,39 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-08T22:23:54.996395+00:00",
+  "fetchedAt": "2026-12-08T23:27:27.235992+00:00",
   "retentionDays": 3,
-  "count": 272,
+  "count": 274,
   "items": [
+    {
+      "id": "kyivinfo-4f9da6aa4857",
+      "title": "❗️",
+      "text": "❗️ 2х реактивних на Переяслав",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110292",
+      "publishedAt": "2026-12-08T23:11:23+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-e2447957b50f",
+      "title": "1х Реактивний БпЛА на Чорнобиль",
+      "text": "1х Реактивний БпЛА на Чорнобиль 1х Реактивний БпЛА на Красятичі",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110291",
+      "publishedAt": "2026-12-08T22:41:28+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-d18f20d0faa0",
+      "title": "Реактивний БпЛА курсом на Іванків.",
+      "text": "Реактивний БпЛА курсом на Іванків.",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110290",
+      "publishedAt": "2026-12-08T22:27:08+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-21faaf541b80",
       "title": "Реактивний БпЛА курсом на Іванків.",
@@ -2713,16 +2743,6 @@
       "url": "https://t.me/kievinfo_kyiv/110057",
       "publishedAt": "2026-12-05T23:30:43+00:00",
       "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-1107d6e500fd",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110056",
-      "publishedAt": "2026-12-05T22:42:13+00:00",
-      "importance": "red"
     }
   ]
 }

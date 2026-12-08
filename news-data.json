@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-08T04:00:29.787789+00:00",
+  "fetchedAt": "2026-12-08T05:07:48.483388+00:00",
   "retentionDays": 3,
-  "count": 272,
+  "count": 269,
   "items": [
     {
       "id": "kyivinfo-bdaf5ec3fc69",
@@ -2693,36 +2693,6 @@
       "url": "https://t.me/kievinfo_kyiv/109996",
       "publishedAt": "2026-12-05T05:49:00+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-0fd9e76f4fc4",
-      "title": "🔴",
-      "text": "🔴 🔴 🔴 ⚠️ Загроза балістики 🚀 через активність ОТРК 💥 ворога В укриття! ➡️ Попередьте рідних! 📢 Відправляйте друзям, багато хто не знає де переглянути інформацію про загрози! ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109995",
-      "publishedAt": "2026-12-05T04:43:14+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-52a26e890a7d",
-      "title": "‼️",
-      "text": "‼️ 🚀 Пуски ракет здійснювались у декілька хвиль. Підлітний час у разі руху до цих міст: Київ - 7:10 Рівне - 7:25 Львів - 7:30 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109994",
-      "publishedAt": "2026-12-05T04:34:15+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-2416f86d2bab",
-      "title": "🟡",
-      "text": "🟡 Рівень загрози змінено на жовтий",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/109993",
-      "publishedAt": "2026-12-05T04:13:37+00:00",
-      "importance": "normal"
     }
   ]
 }

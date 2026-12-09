@@ -1,9 +1,29 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-09T21:31:53.058540+00:00",
+  "fetchedAt": "2026-12-09T22:41:40.996427+00:00",
   "retentionDays": 3,
-  "count": 195,
+  "count": 196,
   "items": [
+    {
+      "id": "kyivinfo-a7bbda2d41f5",
+      "title": "🟡",
+      "text": "🟡 Вишгородський/ Броварський/Бориспільський район — повітряна тривога, жовтий рівень Загроза по реактивних з Чернігівщини Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110363",
+      "publishedAt": "2026-12-09T22:32:35+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-362a61e2eba5",
+      "title": "👀",
+      "text": "👀 Бусифікація на Контрактовій ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110362",
+      "publishedAt": "2026-12-09T21:32:02+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-657524cd16d8",
       "title": "Дууууже атмосферно-різдвяний поїзд метро Kit Kat",
@@ -1942,16 +1962,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/110157",
       "publishedAt": "2026-12-07T00:09:03+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-61ffac91e7a4",
-      "title": "⚠️",
-      "text": "⚠️ рф може найближчими днями атакувати реактивними БпЛА та балістичними ракетами ТЕЦ-4 і ТЕЦ-5 у Києві, підстанції «Наливайківка» та у Вишгороді, а також автомобільно-залізничний міст у Черкасах ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110156",
-      "publishedAt": "2026-12-06T21:38:11+00:00",
       "importance": "red"
     }
   ]

@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-09T07:57:21.016898+00:00",
+  "fetchedAt": "2026-12-09T09:50:53.968303+00:00",
   "retentionDays": 3,
-  "count": 269,
+  "count": 255,
   "items": [
+    {
+      "id": "kyivinfo-984b5e62fbd1",
+      "title": "💥",
+      "text": "💥 💥 Під атакою передмістя Броварів/околиці Києва ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110316",
+      "publishedAt": "2026-12-09T08:12:10+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-ad8a7e3a50d4",
       "title": "🤬",
@@ -2542,156 +2552,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/110092",
       "publishedAt": "2026-12-06T10:12:38+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-47b0e4d1fe71",
-      "title": "⛔️",
-      "text": "⛔️ На Оболоні виникли перебої зі світлом, водою та теплом через ворожий удар по інфраструктурі столиці, але фахівці вже працюють над відновленням. 💧 💡 Г рафіки та все про воду і світло у Києві та області тут @kyivsvitlo_dtek ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110091",
-      "publishedAt": "2026-12-06T09:36:15+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-5f9abbfe994a",
-      "title": "🙏",
-      "text": "🙏 Друзі, нам потрібно ще 14800 голосів, у кого є преміум tg, проголосуйте, будь ласка , за наш канал https://t.me/boost/kievinfo_kyiv Підтримайте канал, щоб ми добавили більше нових реакцій на пости 🥊 🥊",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110089",
-      "publishedAt": "2026-12-06T09:09:55+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-ff92d7df0e9b",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110088",
-      "publishedAt": "2026-12-06T09:01:57+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-1aada00a90d1",
-      "title": "Ще один до Троєщини, ТЕЦ-6",
-      "text": "Ще один до Троєщини, ТЕЦ-6",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110087",
-      "publishedAt": "2026-12-06T08:50:56+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-0bd97059ea09",
-      "title": "Буде відбій",
-      "text": "Буде відбій",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35039",
-      "publishedAt": "2026-12-06T08:50:36+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-cbcf3da365e2",
-      "title": "Більше не летить",
-      "text": "Більше не летить",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35038",
-      "publishedAt": "2026-12-06T08:50:24+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-864b2097fd31",
-      "title": "Ще один до Троєщини, ТЕЦ-6",
-      "text": "Ще один до Троєщини, ТЕЦ-6",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110086",
-      "publishedAt": "2026-12-06T08:49:12+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-fcce7fe80b57",
-      "title": "Ще один до Троєщини",
-      "text": "Ще один до Троєщини",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35037",
-      "publishedAt": "2026-12-06T08:48:44+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-f6f6ca20ec55",
-      "title": "Знову курс Тец-6, Троя",
-      "text": "Знову курс Тец-6, Троя ❗️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110085",
-      "publishedAt": "2026-12-06T08:43:00+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-2ac7afc7a449",
-      "title": "Більше не летить",
-      "text": "Більше не летить",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35036",
-      "publishedAt": "2026-12-06T08:41:50+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-094ec851e4d6",
-      "title": "Знову курс Тец-6, Троя",
-      "text": "Знову курс Тец-6, Троя ❗️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110084",
-      "publishedAt": "2026-12-06T08:38:01+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-23714d3cb22f",
-      "title": "Реактивний до Броварів, Троєщини",
-      "text": "Реактивний до Броварів, Троєщини",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35035",
-      "publishedAt": "2026-12-06T08:37:35+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-a47bcc7b3f34",
-      "title": "Реактивний на Бровари",
-      "text": "Реактивний на Бровари",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110083",
-      "publishedAt": "2026-12-06T08:37:13+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-c28b4b26d733",
-      "title": "🟡",
-      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110082",
-      "publishedAt": "2026-12-06T08:36:45+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-41cd6dbc2ffe",
-      "title": "З 15 грудня в Україні розпочнеться масове скасування броні від мобілізації",
-      "text": "З 15 грудня в Україні розпочнеться масове скасування броні від мобілізації , — прем’єр Корецький 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110081",
-      "publishedAt": "2026-12-06T08:12:39+00:00",
       "importance": "normal"
     }
   ]

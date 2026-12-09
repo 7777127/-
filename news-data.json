@@ -1,9 +1,69 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-08T23:27:27.235992+00:00",
+  "fetchedAt": "2026-12-09T00:27:50.231691+00:00",
   "retentionDays": 3,
-  "count": 274,
+  "count": 279,
   "items": [
+    {
+      "id": "kyivinfo-f60343561a84",
+      "title": "Київщина: Реактивний БпЛА курсом на Страхолісся з Чернігівщини  Реактивний БпЛА підлітає до Пісківки",
+      "text": "Київщина: Реактивний БпЛА курсом на Страхолісся з Чернігівщини Реактивний БпЛА підлітає до Пісківки",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110298",
+      "publishedAt": "2026-12-09T00:21:05+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-090b10d127f7",
+      "title": "Київщина:",
+      "text": "Київщина: Реактивний БпЛА курсом на Страхолісся з Чернігівщини Реактивний БпЛА підлітає до Пісківки",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110297",
+      "publishedAt": "2026-12-09T00:10:04+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-79b980ea6932",
+      "title": "2х Реактивні БпЛА курсом на Красятичі",
+      "text": "2х Реактивні БпЛА курсом на Красятичі",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110296",
+      "publishedAt": "2026-12-09T00:02:31+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-6085caff34dc",
+      "title": "❗️",
+      "text": "❗️ Реактивний БпЛА курсом на Димер",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110295",
+      "publishedAt": "2026-12-08T23:50:32+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-16f8939beba4",
+      "title": "✈️",
+      "text": "✈️ До 5х нових з Чернігівщини на Київщину. Дальше ймовірно на захід",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110294",
+      "publishedAt": "2026-12-08T23:40:21+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-a6ebb5696093",
+      "title": "❗️",
+      "text": "❗️ 2х реактивних на Переяслав",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110293",
+      "publishedAt": "2026-12-08T23:29:58+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-4f9da6aa4857",
       "title": "❗️",
@@ -2733,16 +2793,6 @@
       "url": "https://t.me/kievinfo_kyiv/110058",
       "publishedAt": "2026-12-06T01:44:29+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-381cb288b3d6",
-      "title": "⚡️",
-      "text": "⚡️ зміни до графіків відключень для Київщини. О 01:27 ДТЕК оновив розклад погодинних знеструмлень для Київщини на сьогодні. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110057",
-      "publishedAt": "2026-12-05T23:30:43+00:00",
-      "importance": "orange"
     }
   ]
 }

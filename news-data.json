@@ -1,13 +1,23 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-09T16:40:00.451350+00:00",
+  "fetchedAt": "2026-12-09T18:02:28.105219+00:00",
   "retentionDays": 3,
-  "count": 237,
+  "count": 222,
   "items": [
     {
+      "id": "kyivinfo-77c2a6b865d8",
+      "title": "🤯",
+      "text": "🤯 ❗️ Щойно рф вдарила по центру Чернігова: пошкоджено торговий центр навпроти McDonald’s, — місцеві ЗМІ . Ситуація з Чернігівщини 👉🏽 ТУТ 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110348",
+      "publishedAt": "2026-12-09T17:00:33+00:00",
+      "importance": "orange"
+    },
+    {
       "id": "kyivnebo-afd3f3ed7fa1",
-      "title": "Якщо маєте бажання, можете подякувати за інформування та попередження ось тут: 5355280221836347",
-      "text": "Якщо маєте бажання, можете подякувати за інформування та попередження ось тут: 5355280221836347",
+      "title": "Якщо маєте бажання, можете подякувати за інформування та попередження ось тут: 4400005556546791",
+      "text": "Якщо маєте бажання, можете подякувати за інформування та попередження ось тут: 4400005556546791",
       "source": "Київ Небо",
       "region": "kyiv",
       "url": "https://t.me/kyiv_nebo/35162",
@@ -26,8 +36,8 @@
     },
     {
       "id": "kyivnebo-0237f81b522c",
-      "title": "Якщо маєте бажання, можете подякувати за інформування та попередження ось тут: 5355280221836347",
-      "text": "Якщо маєте бажання, можете подякувати за інформування та попередження ось тут: 5355280221836347",
+      "title": "Якщо маєте бажання, можете подякувати за інформування та попередження ось тут: 4400005556546791",
+      "text": "Якщо маєте бажання, можете подякувати за інформування та попередження ось тут: 4400005556546791",
       "source": "Київ Небо",
       "region": "kyiv",
       "url": "https://t.me/kyiv_nebo/35161",
@@ -67,7 +77,7 @@
     {
       "id": "kyivnebo-7713d659392b",
       "title": "Якщо маєте бажання, можете подякувати за інформування та попередження ось тут:",
-      "text": "Якщо маєте бажання, можете подякувати за інформування та попередження ось тут: 5355280221836347",
+      "text": "Якщо маєте бажання, можете подякувати за інформування та попередження ось тут: 4400005556546791",
       "source": "Київ Небо",
       "region": "kyiv",
       "url": "https://t.me/kyiv_nebo/35160",
@@ -2213,166 +2223,6 @@
       "url": "https://t.me/kievinfo_kyiv/110141",
       "publishedAt": "2026-12-06T18:07:38+00:00",
       "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-a668195780ca",
-      "title": "3 північніше Вишгорода",
-      "text": "3 північніше Вишгорода",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35077",
-      "publishedAt": "2026-12-06T17:55:47+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-e4147822a922",
-      "title": "✈️",
-      "text": "✈️ Вилітає з Києва на Дударків",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110140",
-      "publishedAt": "2026-12-06T17:52:06+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-370927ea8daf",
-      "title": "Бровари",
-      "text": "Бровари",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35076",
-      "publishedAt": "2026-12-06T17:51:09+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-7917d30a99c9",
-      "title": "⚠️",
-      "text": "⚠️ ✈️ Курс на ПОХ",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110139",
-      "publishedAt": "2026-12-06T17:50:32+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-dce7d60bdae3",
-      "title": "Рембаза",
-      "text": "Рембаза",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35075",
-      "publishedAt": "2026-12-06T17:50:29+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-0e7bdf308856",
-      "title": "Позняки",
-      "text": "Позняки",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35074",
-      "publishedAt": "2026-12-06T17:49:44+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-1add0a31fdc6",
-      "title": "На центр Києва зайшов рБПЛА",
-      "text": "На центр Києва зайшов рБПЛА",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110138",
-      "publishedAt": "2026-12-06T17:49:21+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-e8e61d0fc6f9",
-      "title": "Поділ",
-      "text": "Поділ",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35073",
-      "publishedAt": "2026-12-06T17:48:37+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-c3e83ab3bdd6",
-      "title": "Почайна",
-      "text": "Почайна",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35072",
-      "publishedAt": "2026-12-06T17:48:19+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-ee1964c76a44",
-      "title": "Мінський масив",
-      "text": "Мінський масив",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35071",
-      "publishedAt": "2026-12-06T17:47:52+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-ee97c0210441",
-      "title": "Вишгород",
-      "text": "Вишгород",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35070",
-      "publishedAt": "2026-12-06T17:47:02+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-36f35766ea77",
-      "title": "Біля Броварів",
-      "text": "Біля Броварів",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35069",
-      "publishedAt": "2026-12-06T17:38:58+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-5d9690a0933e",
-      "title": "Троєщина, ТЕЦ-6 - маневрує",
-      "text": "Троєщина, ТЕЦ-6 - маневрує",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35068",
-      "publishedAt": "2026-12-06T17:37:34+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-f63e18b7ecd0",
-      "title": "Один кружляє біля Димерки, через нього досі не дали відбій",
-      "text": "Один кружляє біля Димерки, через нього досі не дали відбій",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35067",
-      "publishedAt": "2026-12-06T17:19:24+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-c09baf22cadc",
-      "title": "Знову БпЛА на ТЕЦ-6 / Троєщину!",
-      "text": "Знову БпЛА на ТЕЦ-6 / Троєщину!",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110137",
-      "publishedAt": "2026-12-06T17:17:32+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-1d97bcd73d24",
-      "title": "Знову БпЛА на ТЕЦ-6 / Троєщину!",
-      "text": "Знову БпЛА на ТЕЦ-6 / Троєщину!",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110136",
-      "publishedAt": "2026-12-06T17:16:30+00:00",
-      "importance": "red"
     }
   ]
 }

@@ -1,9 +1,69 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-09T04:27:48.519359+00:00",
+  "fetchedAt": "2026-12-09T06:09:04.136838+00:00",
   "retentionDays": 3,
-  "count": 278,
+  "count": 271,
   "items": [
+    {
+      "id": "kyivinfo-d95b52edb645",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110312",
+      "publishedAt": "2026-12-09T06:07:30+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-9d1de0654e65",
+      "title": "⚠️",
+      "text": "⚠️ Київ трохи ЗАСНІЖИЛО ❄️ Дороги чистять, але на Берестейськомк проспекті ( Святошино ) Фура перегородила виїзд 😕 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110309",
+      "publishedAt": "2026-12-09T05:17:33+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-d01108e3ca9a",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110308",
+      "publishedAt": "2026-12-09T04:51:13+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-eac252145e93",
+      "title": "1х рБПЛА на Козин, Заспа",
+      "text": "1х рБПЛА на Козин, Заспа",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110307",
+      "publishedAt": "2026-12-09T04:43:53+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-7e068c0f0e97",
+      "title": "1х рБПЛА на Козин, Заспа",
+      "text": "1х рБПЛА на Козин, Заспа",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110306",
+      "publishedAt": "2026-12-09T04:42:13+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-e547c1aaf396",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110305",
+      "publishedAt": "2026-12-09T04:41:07+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-21b8f921b16e",
       "title": "реактивні БпЛА повз Славутич курсом на Київщину.",
@@ -2652,136 +2712,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/110078",
       "publishedAt": "2026-12-06T07:07:18+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-d53834aa3003",
-      "title": "❗️",
-      "text": "❗️ З Днем Збройних Сил України та святом Святого Миколая 🎅 . Вічна подяка та шана нашим захисникам! 🙏 🫂 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110077",
-      "publishedAt": "2026-12-06T05:34:03+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-5d1d77e3d3d6",
-      "title": "⛔️",
-      "text": "⛔️ У Деснянському районі тимчасово зупинили рух електротранспорту через відсутність напруги в енергосистемі, — Київпастранс",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110076",
-      "publishedAt": "2026-12-06T05:29:02+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-33e1dcb1b828",
-      "title": "ВИБУХ",
-      "text": "ВИБУХ 💥 дорозвідка ✈️ знову по світлу.. 07:29 ✅ ВІДБІЙ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110075",
-      "publishedAt": "2026-12-06T05:20:32+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-ce222fc9a125",
-      "title": "Повтор, у бік Трої реактивний",
-      "text": "Повтор, у бік Трої реактивний 🚀",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110074",
-      "publishedAt": "2026-12-06T05:14:42+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-d2bd01728bf3",
-      "title": "🟡",
-      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень) Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110073",
-      "publishedAt": "2026-12-06T05:14:00+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-e3b8257bcd76",
-      "title": "ВИБУХ",
-      "text": "ВИБУХ 💥 дорозвідка ✈️ 👀 У деяких читачів зникло світло 💡 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110072",
-      "publishedAt": "2026-12-06T04:55:56+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-9186859e3908",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110071",
-      "publishedAt": "2026-12-06T04:53:41+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-68f815997e34",
-      "title": "ВИБУХ",
-      "text": "ВИБУХ 💥 дорозвідка ✈️ 👀 У деяких читачів зникло світло 💡 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110070",
-      "publishedAt": "2026-12-06T04:37:59+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-40ba3774f7bd",
-      "title": "На Лісовий масив, Биківню, Дарницю",
-      "text": "На Лісовий масив, Биківню, Дарницю",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110069",
-      "publishedAt": "2026-12-06T04:37:14+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-ed15a6bcad5b",
-      "title": "Реактивний БпЛА з Чернігівщини (повз Козелець) у напрямку Київщини.",
-      "text": "Реактивний БпЛА з Чернігівщини (повз Козелець) у напрямку Київщини.",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110068",
-      "publishedAt": "2026-12-06T04:34:04+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-efc556a57e38",
-      "title": "🟡",
-      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110067",
-      "publishedAt": "2026-12-06T04:32:54+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-c7433adc9d4e",
-      "title": "Реактивний БпЛА з Чернігівщини (повз Козелець) у напрямку Київщини.",
-      "text": "Реактивний БпЛА з Чернігівщини (повз Козелець) у напрямку Київщини.",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110066",
-      "publishedAt": "2026-12-06T04:32:01+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-a551f9ed7761",
-      "title": "🟡",
-      "text": "🟡 Жовтий рівень тривоги • Бориспільський район (Київська обл.) • Броварський район (Київська обл.) Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110065",
-      "publishedAt": "2026-12-06T04:30:04+00:00",
       "importance": "red"
     }
   ]

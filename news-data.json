@@ -1,9 +1,39 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-09T00:27:50.231691+00:00",
+  "fetchedAt": "2026-12-09T01:53:58.835267+00:00",
   "retentionDays": 3,
-  "count": 279,
+  "count": 280,
   "items": [
+    {
+      "id": "kyivinfo-937adda75024",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110301",
+      "publishedAt": "2026-12-09T01:36:48+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-9d5683ed5ff3",
+      "title": "🟡",
+      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Загроза по реактивних з Чернігівщини Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110300",
+      "publishedAt": "2026-12-09T01:09:04+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-9fda9ebb257a",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110299",
+      "publishedAt": "2026-12-09T00:57:46+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-f60343561a84",
       "title": "Київщина: Реактивний БпЛА курсом на Страхолісся з Чернігівщини  Реактивний БпЛА підлітає до Пісківки",
@@ -2772,26 +2802,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/110060",
       "publishedAt": "2026-12-06T01:54:52+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-139bca527f76",
-      "title": "❗️",
-      "text": "❗️ Реактивний БпЛА повз Димер курсом на Київ/Вишгород",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110059",
-      "publishedAt": "2026-12-06T01:53:53+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-032b94b93fc8",
-      "title": "🟡",
-      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Загроза по реактивних з Чернігівщини Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110058",
-      "publishedAt": "2026-12-06T01:44:29+00:00",
       "importance": "red"
     }
   ]

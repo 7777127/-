@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-09T20:22:17.806202+00:00",
+  "fetchedAt": "2026-12-09T21:31:53.058540+00:00",
   "retentionDays": 3,
-  "count": 194,
+  "count": 195,
   "items": [
+    {
+      "id": "kyivinfo-657524cd16d8",
+      "title": "Дууууже атмосферно-різдвяний поїзд метро Kit Kat",
+      "text": "Дууууже атмосферно-різдвяний поїзд метро Kit Kat 🍫 🚉 🎄 🎉 🎅 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110354",
+      "publishedAt": "2026-12-09T20:23:35+00:00",
+      "importance": "orange"
+    },
     {
       "id": "kyivinfo-206013d4e04b",
       "title": "🤯",
@@ -322,6 +332,26 @@
       "region": "kyiv",
       "url": "https://t.me/kyiv_nebo/35142",
       "publishedAt": "2026-12-09T13:28:52+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-8dc281d83363",
+      "title": "Виноградар",
+      "text": "Виноградар",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35141",
+      "publishedAt": "2026-12-09T13:28:43+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-42cc38c097c6",
+      "title": "Правий берег знову уважно",
+      "text": "Правий берег знову уважно",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35140",
+      "publishedAt": "2026-12-09T13:27:40+00:00",
       "importance": "normal"
     },
     {
@@ -1923,26 +1953,6 @@
       "url": "https://t.me/kievinfo_kyiv/110156",
       "publishedAt": "2026-12-06T21:38:11+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-fd1e99e4366a",
-      "title": "Кількість скарг на ТЦК зменшилася на 29%, робота триває,",
-      "text": "Кількість скарг на ТЦК зменшилася на 29%, робота триває, — Драпатий 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110155",
-      "publishedAt": "2026-12-06T21:07:46+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-60713552821c",
-      "title": "🎄",
-      "text": "🎄 Легендарна різдвяна фура Coca-Cola з’явилася на ВДНГ. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110154",
-      "publishedAt": "2026-12-06T20:30:24+00:00",
-      "importance": "normal"
     }
   ]
 }

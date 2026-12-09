@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-09T11:29:52.229000+00:00",
+  "fetchedAt": "2026-12-09T13:00:31.010029+00:00",
   "retentionDays": 3,
-  "count": 263,
+  "count": 256,
   "items": [
     {
       "id": "kyivinfo-ab3804d35f46",
@@ -2563,76 +2563,6 @@
       "url": "https://t.me/kyiv_nebo/35042",
       "publishedAt": "2026-12-06T13:04:19+00:00",
       "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-642b54c3f8e8",
-      "title": "🚀",
-      "text": "🚀 Реактивний на Велику Димерку/Бровари",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110103",
-      "publishedAt": "2026-12-06T12:59:30+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-d24b044067ec",
-      "title": "✈️",
-      "text": "✈️ Не спостерігається, зникла на Чернігівщині в районі Ічні",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110102",
-      "publishedAt": "2026-12-06T12:57:14+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-212f13719da9",
-      "title": "Не фіксується, але поки уважно",
-      "text": "Не фіксується, але поки уважно",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35041",
-      "publishedAt": "2026-12-06T12:56:20+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-55c349a44e1b",
-      "title": "🚀",
-      "text": "🚀 🚨 Ракета далі повз Ічню на Прилуки",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110101",
-      "publishedAt": "2026-12-06T12:55:41+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-f0f128468318",
-      "title": "Ціль на Чернігівщині",
-      "text": "Ціль на Чернігівщині",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35040",
-      "publishedAt": "2026-12-06T12:55:30+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-8401d956972d",
-      "title": "🔴",
-      "text": "🔴 м. Київ — повітряна тривога, червоний рівень",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110100",
-      "publishedAt": "2026-12-06T12:54:52+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-e6c376efe180",
-      "title": "🎄",
-      "text": "🎄 🤯 ОГО: ялинка заввишки 1,5 метра в Києві коштує 5000 гривень — такі ціни на святкові дерева цьогоріч За 2-метрове деревце потрібно буде віддати вже 6000 грн. Або за цю ж суму можна купити приблизно: ▪️ 38 Біг Маків; ▪️ 100 літрів пива; ▪️ 20 кг мандаринів і ще залишаться гроші; ▪️ 25 шаурм; ▪️ 50 пачок пельменів. Усі тільки й думають, як витягнути з нас гроші 😐 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110096",
-      "publishedAt": "2026-12-06T11:41:14+00:00",
-      "importance": "orange"
     }
   ]
 }

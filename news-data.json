@@ -1,9 +1,129 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-10T08:34:05.422579+00:00",
+  "fetchedAt": "2026-12-10T10:27:32.887847+00:00",
   "retentionDays": 3,
-  "count": 215,
+  "count": 220,
   "items": [
+    {
+      "id": "kyivinfo-ff72d0c2e0f2",
+      "title": "🥊",
+      "text": "🥊 В Оболонському районі, внаслідок падіння БпЛА біля берега в воду, вибуховою хвилею пошкоджені вікна приміщення дитячої спортивної школи. Загоряння та постраждалих немає. Екстрені служби на місці. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110415",
+      "publishedAt": "2026-12-10T10:09:22+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-cbc7c07b3de6",
+      "title": "👀",
+      "text": "👀 У Києві чоловік представлявся помічником слідчого або працівником СБУ та таким чином видурив понад 5,3 млн грн у жителів столиці Безробітний з Сумщини в Інтернеті знайшов роботу кур’єром у Києві. Спільники давали йому адреси людей, до яких потрібно приїхати, представитись правоохоронцем та забрати гроші. Із людьми по телефону спілкувалися інші учасники схеми, які переконували віддати усі наявні вдома гроші «для перевірки на причетність до спонсорування країни-агресора». 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110414",
+      "publishedAt": "2026-12-10T09:43:42+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-cb93fe728821",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110413",
+      "publishedAt": "2026-12-10T09:27:55+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-45fc77298a6f",
+      "title": "Зночу фіксація… Далі на Липки/центр",
+      "text": "Зночу фіксація… Далі на Липки/центр",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110412",
+      "publishedAt": "2026-12-10T09:25:26+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-561285ba1c48",
+      "title": "Зночу фіксація… Далі на Липки/центр",
+      "text": "Зночу фіксація… Далі на Липки/центр",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110411",
+      "publishedAt": "2026-12-10T09:24:30+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-9d6c4c17d6a4",
+      "title": "Курс Почайна. ВИБУХИ",
+      "text": "Курс Почайна. ВИБУХИ 💥 в Києві.",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110410",
+      "publishedAt": "2026-12-10T09:23:32+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-1bccfb2ccfba",
+      "title": "Курс Почайна. ВИБУХИ",
+      "text": "Курс Почайна. ВИБУХИ 💥 в Києві.",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110409",
+      "publishedAt": "2026-12-10T09:22:53+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-fd9ea1cd4f54",
+      "title": "Вишгород знижується",
+      "text": "Вишгород знижується",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110408",
+      "publishedAt": "2026-12-10T09:21:38+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-718902a9400c",
+      "title": "Вишгород знижується",
+      "text": "Вишгород знижується",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110407",
+      "publishedAt": "2026-12-10T09:19:46+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-33f98ccb2220",
+      "title": "✈️",
+      "text": "✈️ 1х рБПЛА курс на Бровари/Троєщину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110406",
+      "publishedAt": "2026-12-10T09:15:36+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-83d4381bad8d",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110405",
+      "publishedAt": "2026-12-10T09:14:35+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-0b78253bb90c",
+      "title": "🤯",
+      "text": "🤯 ❗️ Трамвай ЗНІС легковушку біля ринку «Юність» у Києві. Зупинилися трамваї в обох напрямках через ДТП, є постраждалі, одна людина – без свідомості. Затримка руху трамваїв може тривати понад дві години. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110404",
+      "publishedAt": "2026-12-10T08:55:48+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-9adc27f414aa",
       "title": "❗️",
@@ -2082,76 +2202,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/110185",
       "publishedAt": "2026-12-07T10:35:01+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-fa6d1b74bb5c",
-      "title": "Київ наразі без загроз",
-      "text": "Київ наразі без загроз",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35097",
-      "publishedAt": "2026-12-07T09:13:29+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-fb078bc804e0",
-      "title": "Реактивний до Білої Церкви",
-      "text": "Реактивний до Білої Церкви",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35096",
-      "publishedAt": "2026-12-07T09:13:19+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-a30a8143bdaf",
-      "title": "Наразі курс повз Бородянку в сторону Макарова - Наливайківки",
-      "text": "Наразі курс повз Бородянку в сторону Макарова - Наливайківки ✈️ ✈️ Детальний рух ШАХЕДІВ описується на нашому спеціалізованому каналі – @kievinform_ua1 @kievinform_ua1 @kievinform_ua1 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110183",
-      "publishedAt": "2026-12-07T09:03:44+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-b9778ca0a343",
-      "title": "🚀",
-      "text": "🚀 Герань-5 курсом на Київ повз Димер",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110182",
-      "publishedAt": "2026-12-07T09:01:33+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-c5b3db0b9e0b",
-      "title": "🟡",
-      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110181",
-      "publishedAt": "2026-12-07T09:00:50+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-724a7375543b",
-      "title": "🤯",
-      "text": "🤯 ПОТОП на Вишгородській ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110178",
-      "publishedAt": "2026-12-07T08:39:14+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-8f7fa6555d3d",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110177",
-      "publishedAt": "2026-12-07T08:34:41+00:00",
       "importance": "red"
     }
   ]

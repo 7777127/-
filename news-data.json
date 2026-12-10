@@ -1,9 +1,329 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-10T20:06:46.183358+00:00",
+  "fetchedAt": "2026-12-10T21:24:24.625598+00:00",
   "retentionDays": 3,
-  "count": 245,
+  "count": 277,
   "items": [
+    {
+      "id": "kyivinfo-ecfed04102f7",
+      "title": "❗️",
+      "text": "❗️ Зліт 3-х бортів Ту-22М3 з ае. Оленья ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110463",
+      "publishedAt": "2026-12-10T21:20:31+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-a3181f1fe47c",
+      "title": "🔴",
+      "text": "🔴 🔴 🔴 ❗️ БАЛІСТИКА НА КИЇВ 🚀 в укриття! ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110462",
+      "publishedAt": "2026-12-10T21:03:33+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-0889cb694fcc",
+      "title": "Без фіксації цілей станом на зараз",
+      "text": "Без фіксації цілей станом на зараз",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35221",
+      "publishedAt": "2026-12-10T21:03:06+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-85b4c5b2e8cf",
+      "title": "🔴",
+      "text": "🔴 🔴 🔴 ❗️ БАЛІСТИКА НА КИЇВ 🚀 в укриття! ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110461",
+      "publishedAt": "2026-12-10T21:01:03+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-ada8b5ef8407",
+      "title": "Загроза балістики з Брянська",
+      "text": "Загроза балістики з Брянська",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35220",
+      "publishedAt": "2026-12-10T20:59:52+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-dcfc4fe0a5ca",
+      "title": "🔴",
+      "text": "🔴 🔴 🔴 ⚠️ Загроза балістики 🚀 через активність ОТРК 💥 ворога В укриття! ➡️ Попередьте рідних! 📢 Відправляйте друзям, багато хто не знає де переглянути інформацію про загрози! ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110460",
+      "publishedAt": "2026-12-10T20:59:02+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-ff8434d464e2",
+      "title": "⚠️",
+      "text": "⚠️ ❗️ УВАГА! ПОВІТРЯНА ТРИВОГА! Всі в УКРИТТЯ! Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110459",
+      "publishedAt": "2026-12-10T20:58:46+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-b69bbbd33b57",
+      "title": "❗️",
+      "text": "❗️ Інфраструктуру метрополітену (!) пошкоджено через ворожу атаку на столицю У зв’язку з цим рух поїздів між станціями «Славутич» – «Червоний хутір» тимчасово призупинений. Загалом через всі ці наслідки ударів, готуйтеся, що завтра буде суцільний колапс! ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110458",
+      "publishedAt": "2026-12-10T20:52:04+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-ee6f604e5610",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110457",
+      "publishedAt": "2026-12-10T20:44:29+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-6e629c5bd11e",
+      "title": "❗️",
+      "text": "❗️ Зліт 3-х бортів Ту-22М3 з ае. Оленья ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110456",
+      "publishedAt": "2026-12-10T20:42:40+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-0ae3b150bc87",
+      "title": "Там у повітрі 3 борти Ту-22м3, виліт може бути бойовий",
+      "text": "Там у повітрі 3 борти Ту-22м3, виліт може бути бойовий",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35219",
+      "publishedAt": "2026-12-10T20:42:00+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-a6367620e4f7",
+      "title": "Має бути відбій",
+      "text": "Має бути відбій",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35218",
+      "publishedAt": "2026-12-10T20:39:16+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-4536d93b8920",
+      "title": "Більше не фіксується",
+      "text": "Більше не фіксується",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35217",
+      "publishedAt": "2026-12-10T20:38:07+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-e8471ec49016",
+      "title": "Ходосівка",
+      "text": "Ходосівка",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35216",
+      "publishedAt": "2026-12-10T20:37:03+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-6182513f6e15",
+      "title": "✈️",
+      "text": "✈️ ❗️ Бортничі/ Гнідин. Йде наднизько.",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110455",
+      "publishedAt": "2026-12-10T20:35:43+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-bc7485ccce2c",
+      "title": "✈️",
+      "text": "✈️ ❗️ По Дніпру на Нижні Сади",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110454",
+      "publishedAt": "2026-12-10T20:34:56+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-2768d4bc43c0",
+      "title": "На Гнідин",
+      "text": "На Гнідин",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35215",
+      "publishedAt": "2026-12-10T20:34:42+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-e717c6486fc6",
+      "title": "Нижні Сади",
+      "text": "Нижні Сади",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35214",
+      "publishedAt": "2026-12-10T20:34:02+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-3e590ee80e2d",
+      "title": "Пирогів",
+      "text": "Пирогів",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35213",
+      "publishedAt": "2026-12-10T20:33:37+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-290b8e61df7b",
+      "title": "❗️",
+      "text": "❗️ Реактивний БпЛА курсом на Троєщину 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110453",
+      "publishedAt": "2026-12-10T20:33:10+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-98d3910db05d",
+      "title": "Голосіїв",
+      "text": "Голосіїв",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35212",
+      "publishedAt": "2026-12-10T20:33:09+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-aa90494990b8",
+      "title": "Деміївка",
+      "text": "Деміївка",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35211",
+      "publishedAt": "2026-12-10T20:33:04+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-a0323e851efc",
+      "title": "Центр",
+      "text": "Центр",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35210",
+      "publishedAt": "2026-12-10T20:32:30+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-ce519b6ce532",
+      "title": "Мости - уважно",
+      "text": "Мости - уважно",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35209",
+      "publishedAt": "2026-12-10T20:32:25+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-ab16f1ac09b6",
+      "title": "❗️",
+      "text": "❗️ Реактивний БпЛА курсом на Троєщину 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110452",
+      "publishedAt": "2026-12-10T20:32:17+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-80f2544b5d3c",
+      "title": "Північний міст",
+      "text": "Північний міст",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35208",
+      "publishedAt": "2026-12-10T20:32:02+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-688cb6f63f7c",
+      "title": "Воскресенка",
+      "text": "Воскресенка",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35207",
+      "publishedAt": "2026-12-10T20:31:45+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-3701f6188482",
+      "title": "На Троєщину",
+      "text": "На Троєщину",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35206",
+      "publishedAt": "2026-12-10T20:30:44+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-79c06065b0c9",
+      "title": "Вишгород",
+      "text": "Вишгород",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35205",
+      "publishedAt": "2026-12-10T20:30:33+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-15580f435a93",
+      "title": "Осещина",
+      "text": "Осещина",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35204",
+      "publishedAt": "2026-12-10T20:30:25+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-00745682bed5",
+      "title": "Реактивний на Вишгород",
+      "text": "Реактивний на Вишгород",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35203",
+      "publishedAt": "2026-12-10T20:28:22+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-541892ec70af",
+      "title": "⚡️",
+      "text": "⚡️ Із 15 грудня планують запровадити безкоштовний проїзд у громадському транспорті. Відповідний указ підписав Зеленський Пільга поширюватиметься на Дніпропетровську, Донецьку, Запорізьку, Київську, Миколаївську, Одеську, Сумську, Харківську, Херсонську та Чернігівську області, а також Київ і Черкаси. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110451",
+      "publishedAt": "2026-12-10T20:18:27+00:00",
+      "importance": "orange"
+    },
     {
       "id": "kyivnebo-2d5bb81a2451",
       "title": "Київ без загроз",

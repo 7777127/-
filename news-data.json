@@ -1,9 +1,69 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-10T04:27:55.655009+00:00",
+  "fetchedAt": "2026-12-10T06:17:26.091118+00:00",
   "retentionDays": 3,
-  "count": 220,
+  "count": 224,
   "items": [
+    {
+      "id": "kyivinfo-09beaba3245c",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110395",
+      "publishedAt": "2026-12-10T06:04:16+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-be250c16d791",
+      "title": "шахед в районі Димера",
+      "text": "шахед в районі Димера",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110394",
+      "publishedAt": "2026-12-10T06:02:44+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-38baa5566202",
+      "title": "шахед в районі Димера",
+      "text": "шахед в районі Димера",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110393",
+      "publishedAt": "2026-12-10T05:55:56+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-fce38d6bbedb",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110392",
+      "publishedAt": "2026-12-10T05:55:20+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-e0cb1bb117c5",
+      "title": "💥",
+      "text": "💥 У Києві ліквідували наслідки нічної атаки РФ. У Дарницькому районі сталася пожежа на проїжджій частині, яку вже загасили. Пошкоджено 4 приватні будинки, 2 автомобілі та гараж. За попередніми даними, постраждалих немає. Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110385",
+      "publishedAt": "2026-12-10T05:54:41+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivinfo-6b509dabe8c7",
+      "title": "🟡",
+      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110384",
+      "publishedAt": "2026-12-10T05:42:26+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-a58ca1346f8c",
       "title": "✅",
@@ -2183,26 +2243,6 @@
       "url": "https://t.me/kievinfo_kyiv/110165",
       "publishedAt": "2026-12-07T06:23:08+00:00",
       "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-086b883e3a6a",
-      "title": "🟡",
-      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110164",
-      "publishedAt": "2026-12-07T06:07:59+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-b69e2ef93b06",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110163",
-      "publishedAt": "2026-12-07T04:49:01+00:00",
-      "importance": "red"
     }
   ]
 }

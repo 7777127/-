@@ -1,9 +1,189 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-09T23:43:15.421003+00:00",
+  "fetchedAt": "2026-12-10T00:52:10.645742+00:00",
   "retentionDays": 3,
-  "count": 199,
+  "count": 215,
   "items": [
+    {
+      "id": "kyivinfo-38af09a8fadd",
+      "title": "Реактив з Черкащини",
+      "text": "Реактив з Черкащини ✈️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110376",
+      "publishedAt": "2026-12-10T00:47:46+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-8211cc80056b",
+      "title": "🟡",
+      "text": "🟡 Білоцерківський район — повітряна тривога, жовтий рівень Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110375",
+      "publishedAt": "2026-12-10T00:47:13+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-0a8a14f82da6",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ в Києві",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110374",
+      "publishedAt": "2026-12-10T00:35:46+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-731e028d4be1",
+      "title": "Реактивний БпЛА курсом на ТЕЦ-5",
+      "text": "Реактивний БпЛА курсом на ТЕЦ-5",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110373",
+      "publishedAt": "2026-12-10T00:34:05+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-b7d402a04f29",
+      "title": "Очікуємо на відбій",
+      "text": "Очікуємо на відбій",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35170",
+      "publishedAt": "2026-12-10T00:34:04+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-53aa4f578395",
+      "title": "Більше не летить",
+      "text": "Більше не летить",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35169",
+      "publishedAt": "2026-12-10T00:33:53+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-c586014f7960",
+      "title": "Реактивний БпЛА курсом на ТЕЦ-5",
+      "text": "Реактивний БпЛА курсом на ТЕЦ-5",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110372",
+      "publishedAt": "2026-12-10T00:33:29+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-06b506b7760c",
+      "title": "ТЕЦ-5",
+      "text": "ТЕЦ-5",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35168",
+      "publishedAt": "2026-12-10T00:33:20+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-b5e87cc818db",
+      "title": "На Видубичі",
+      "text": "На Видубичі",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35167",
+      "publishedAt": "2026-12-10T00:32:11+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-c85dfef5ae9c",
+      "title": "✈️",
+      "text": "✈️ Реактив в напрямку Борисполя/Києва. Уважно",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110371",
+      "publishedAt": "2026-12-10T00:31:43+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-35b94c105b56",
+      "title": "Йде низько",
+      "text": "Йде низько",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35166",
+      "publishedAt": "2026-12-10T00:31:27+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-a6ec206edde6",
+      "title": "Осокорки",
+      "text": "Осокорки",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35165",
+      "publishedAt": "2026-12-10T00:31:23+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-fbc45dbd6338",
+      "title": "На Гнідин, Бортничі",
+      "text": "На Гнідин, Бортничі",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35164",
+      "publishedAt": "2026-12-10T00:30:40+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-c7d4ffe8f84f",
+      "title": "Реактивний біля Борисполя",
+      "text": "Реактивний біля Борисполя",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35163",
+      "publishedAt": "2026-12-10T00:30:04+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-5b4098119d97",
+      "title": "❗️",
+      "text": "❗️ Бориспіль уважно по реактивному",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110370",
+      "publishedAt": "2026-12-10T00:29:47+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-c8191c2fddf1",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110369",
+      "publishedAt": "2026-12-10T00:29:25+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-f9c91246fb22",
+      "title": "❗️",
+      "text": "❗️ Бориспіль уважно по реактивному",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110368",
+      "publishedAt": "2026-12-10T00:27:59+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-d3c53ee8d6ae",
+      "title": "⚡️",
+      "text": "⚡️ зміни до графіків відключень для Київщини о 02:00 , – ДТЕК. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110367",
+      "publishedAt": "2026-12-10T00:04:26+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-a065baf897a3",
       "title": "Біла Церква уважно",
@@ -1973,26 +2153,6 @@
       "url": "https://t.me/kievinfo_kyiv/110159",
       "publishedAt": "2026-12-07T01:07:12+00:00",
       "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-ad774996834a",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110158",
-      "publishedAt": "2026-12-07T00:25:44+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-25f65af8a7e9",
-      "title": "🟡",
-      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Загроза по реактивних з Чернігівщини Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110157",
-      "publishedAt": "2026-12-07T00:09:03+00:00",
-      "importance": "red"
     }
   ]
 }

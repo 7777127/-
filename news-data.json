@@ -1,13 +1,93 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-10T00:52:10.645742+00:00",
+  "fetchedAt": "2026-12-10T02:43:07.317671+00:00",
   "retentionDays": 3,
-  "count": 215,
+  "count": 221,
   "items": [
+    {
+      "id": "kyivnebo-08f1baaec85d",
+      "title": "Більше не летить",
+      "text": "Більше не летить",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35172",
+      "publishedAt": "2026-12-10T02:00:44+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-6c8b0aff0b2d",
+      "title": "Реактив на Бровари/Київ",
+      "text": "Реактив на Бровари/Київ ✈️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110382",
+      "publishedAt": "2026-12-10T02:00:28+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-5c8cff40ee3f",
+      "title": "Реактивний на Бровари",
+      "text": "Реактивний на Бровари",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35171",
+      "publishedAt": "2026-12-10T01:56:44+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-90953ee7f911",
+      "title": "Реактив на Бровари/Київ",
+      "text": "Реактив на Бровари/Київ ✈️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110381",
+      "publishedAt": "2026-12-10T01:51:11+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-91a0f16f5799",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110380",
+      "publishedAt": "2026-12-10T01:50:44+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-f5314da6a227",
+      "title": "❗️",
+      "text": "❗️ У Дарницькому районі внаслідок падіння уламків пошкоджено приватні житлові будинки та автомобілі - КМВА Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110379",
+      "publishedAt": "2026-12-10T01:22:53+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivinfo-2ece13c8e535",
+      "title": "⚡️",
+      "text": "⚡️ зміни до графіків відключень для Київщини о 03:09 , – ДТЕК. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110378",
+      "publishedAt": "2026-12-10T01:19:00+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-79b896ca5909",
+      "title": "⚡️",
+      "text": "⚡️ зміни до графіків відключень для Київщини о 02:00, – ДТЕК. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110377",
+      "publishedAt": "2026-12-10T00:58:59+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-38af09a8fadd",
       "title": "Реактив з Черкащини",
-      "text": "Реактив з Черкащини ✈️",
+      "text": "Реактив з Черкащини ✈️ Upd: полетів на захід 📡",
       "source": "Київ ІНФО",
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/110376",
@@ -2133,26 +2213,6 @@
       "url": "https://t.me/kievinfo_kyiv/110161",
       "publishedAt": "2026-12-07T03:45:09+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-ec3c9c819292",
-      "title": "🟡",
-      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Загроза по БпЛА Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110160",
-      "publishedAt": "2026-12-07T02:26:33+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-759a9cb7f687",
-      "title": "⚡️",
-      "text": "⚡️ Оновлені ГПВ на сьогодні для Київщини станом на 03:01, – ДТЕК. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110159",
-      "publishedAt": "2026-12-07T01:07:12+00:00",
-      "importance": "normal"
     }
   ]
 }

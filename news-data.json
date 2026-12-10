@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-10T13:52:55.177799+00:00",
+  "fetchedAt": "2026-12-10T15:30:53.697922+00:00",
   "retentionDays": 3,
-  "count": 203,
+  "count": 199,
   "items": [
+    {
+      "id": "kyivinfo-922e128b04ec",
+      "title": "❗️",
+      "text": "❗️ На 6% планує підвищити тарифи на водопостачання та водовідведення «Київводоканал» , – РБК-Україна Спочатку компанія пропонувала збільшити тарифи на 27%, але після зауважень міської влади скоригувала свої плани. 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110425",
+      "publishedAt": "2026-12-10T14:48:08+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-168aaef2d340",
       "title": "📱",
@@ -1983,56 +1993,6 @@
       "url": "https://t.me/kievinfo_kyiv/110201",
       "publishedAt": "2026-12-07T15:51:37+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-766c4474bdca",
-      "title": "⚠️",
-      "text": "⚠️ На південь області летять рБПЛА атакувати район Білої Церкви. Уважно там! 16:00 ✈️ Київ. Загроза застосування БПЛА. Перейдіть в укриття! Там ціль на Бровари 16:14 ✅ Відбій",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110200",
-      "publishedAt": "2026-12-07T14:25:35+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-42c9d4e26cec",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110199",
-      "publishedAt": "2026-12-07T14:14:59+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-ae232fb00ed9",
-      "title": "Більше не летить",
-      "text": "Більше не летить",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35107",
-      "publishedAt": "2026-12-07T14:04:55+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-bcf10a4420ec",
-      "title": "Русанівські сади",
-      "text": "Русанівські сади",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35106",
-      "publishedAt": "2026-12-07T14:03:47+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-050be2b2802d",
-      "title": "Реактивний біля Борисполя",
-      "text": "Реактивний біля Борисполя",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35105",
-      "publishedAt": "2026-12-07T13:57:13+00:00",
-      "importance": "normal"
     }
   ]
 }

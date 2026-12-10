@@ -1,9 +1,29 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-10T06:17:26.091118+00:00",
+  "fetchedAt": "2026-12-10T08:34:05.422579+00:00",
   "retentionDays": 3,
-  "count": 224,
+  "count": 215,
   "items": [
+    {
+      "id": "kyivinfo-9adc27f414aa",
+      "title": "❗️",
+      "text": "❗️ Без опалення та гарячої води залишилися жителі Солом’янськомого району: для всіх, кого це стосується дають орієнтовний термін відновлення послуг – на ранок 11 грудня 2026 року. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110402",
+      "publishedAt": "2026-12-10T08:27:25+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivinfo-19102c8f6bc9",
+      "title": "💥",
+      "text": "💥 У Києві ліквідували наслідки нічної атаки РФ. У Дарницькому районі сталася пожежа на проїжджій частині, яку вже загасили. Пошкоджено 4 приватні будинки, 2 автомобілі та гараж. За попередніми даними, постраждалих немає. Надсилайте новини в анонімний бот…",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110398",
+      "publishedAt": "2026-12-10T07:54:44+00:00",
+      "importance": "orange"
+    },
     {
       "id": "kyivinfo-09beaba3245c",
       "title": "✅",
@@ -2133,116 +2153,6 @@
       "url": "https://t.me/kievinfo_kyiv/110177",
       "publishedAt": "2026-12-07T08:34:41+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-3042bf796b3b",
-      "title": "ВИБУХ район Дарниці. Дорозвідка",
-      "text": "ВИБУХ район Дарниці. Дорозвідка ✈️ ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110176",
-      "publishedAt": "2026-12-07T08:27:35+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-b647c78e2406",
-      "title": "⚠️",
-      "text": "⚠️ Реактивний БпЛА на Київ з півночі, Троя, ТЕЦ-6",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110175",
-      "publishedAt": "2026-12-07T08:22:22+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-4a606bc79e69",
-      "title": "🟡",
-      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110174",
-      "publishedAt": "2026-12-07T08:21:14+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-4b980f0bc508",
-      "title": "🎅",
-      "text": "🎅 Оболонь. Біля одного з дитячих садочків помітили Святого Миколая. ㅤ 📩 Засняли або побачили щось цікаве чи важливе – одразу надсилайте нам в бот, опублікуємо – @novosty_kiev_bot 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110172",
-      "publishedAt": "2026-12-07T08:08:50+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-aaf9cc6e53d1",
-      "title": "❗️",
-      "text": "❗️ Шалений РОЗПРОДАЖ брендової парфумерії від BEAUTY FREE BEAUTY FREE звільняє склади перед надходженням нової партії 2027 року — знижки до 90%! ❤️ Улюблені аромати від світових брендів тепер за приємно низькими цінами. Дозволь собі відчути себе по-новому! BeautyFree.com.ua #реклама",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110171",
-      "publishedAt": "2026-12-07T07:45:10+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-f4070d5ae1d8",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110170",
-      "publishedAt": "2026-12-07T07:42:04+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-b5c2e086b17c",
-      "title": "ВИБУХ",
-      "text": "ВИБУХ 💥 дорозвідка ✈️ 👀",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110169",
-      "publishedAt": "2026-12-07T07:31:02+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-c08d3c14914a",
-      "title": "Реактивний повз Новосілки на ТЕЦ-6",
-      "text": "Реактивний повз Новосілки на ТЕЦ-6",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110168",
-      "publishedAt": "2026-12-07T07:28:37+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-1e043b5c45da",
-      "title": "🟡",
-      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110167",
-      "publishedAt": "2026-12-07T07:27:40+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-d25953c763ed",
-      "title": "На Теремках когось ЗАПАКУВАЛИ",
-      "text": "На Теремках когось ЗАПАКУВАЛИ 👀 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110166",
-      "publishedAt": "2026-12-07T07:02:02+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-24cc2c5f6f90",
-      "title": "💡",
-      "text": "💡 ❗️ Знеструмлені частково Броварський та Бучанський райони через аварію в мережі , – ДТЕК. Там ГПВ наразі не діють. Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110165",
-      "publishedAt": "2026-12-07T06:23:08+00:00",
-      "importance": "orange"
     }
   ]
 }

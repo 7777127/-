@@ -1,9 +1,249 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-10T17:08:28.921986+00:00",
+  "fetchedAt": "2026-12-10T18:35:12.943213+00:00",
   "retentionDays": 3,
-  "count": 198,
+  "count": 221,
   "items": [
+    {
+      "id": "kyivinfo-5e7613577667",
+      "title": "😱",
+      "text": "😱 💥 Обстановка на лівому березі за вікном у спальному районі… ❗️ Протягом ночі походу буде повтор… тому уважно до повідомлень, ми на зв’язку 🫡 🔞 Жахливі кадри з місця удару дивіться у нас в ІНСТАГРАМ 🕊 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 …",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110439",
+      "publishedAt": "2026-12-10T18:33:45+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-ebf6d2f0eec3",
+      "title": "❗️",
+      "text": "❗️ Тепер Дніпро криють балістичними ракетами 🚀 ⁉️ Ситуація з Дніпропетровщини 👉🏾 ТУТ https://t.me/+ANdGgP8q3Vw3MWRi",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110438",
+      "publishedAt": "2026-12-10T18:30:24+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-91fa3e708511",
+      "title": "Наразі все спокійно",
+      "text": "Наразі все спокійно",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35186",
+      "publishedAt": "2026-12-10T18:21:20+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-b5edfebe4438",
+      "title": "Ще активність в Брянську, уважно поки",
+      "text": "Ще активність в Брянську, уважно поки",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35185",
+      "publishedAt": "2026-12-10T18:16:56+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-98d3e488538d",
+      "title": "😱",
+      "text": "😱 ❗️ ПЕРШІ ЖАХЛИВІ КАДРИ З МІСЦЬ ВЛУЧАННЯ У КИЄВІ/ОБЛАСТІ Дивитись 👇🏽 👇🏽 👇🏽 https://t.me/+NGXyG3sT5qZkZjEy https://t.me/+NGXyG3sT5qZkZjEy https://t.me/+NGXyG3sT5qZkZjEy",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110437",
+      "publishedAt": "2026-12-10T18:15:10+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-39ff35b615d7",
+      "title": "Вже немає такого, що пускають тільки вночі. Можуть і зранку, і вдень, і ввечері.",
+      "text": "Вже немає такого, що пускають тільки вночі. Можуть і зранку, і вдень, і ввечері.",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35184",
+      "publishedAt": "2026-12-10T18:09:50+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-11a82116f4ab",
+      "title": "😱",
+      "text": "😱 ❗️ ПЕРШІ ЖАХЛИВІ КАДРИ З МІСЦЬ ВЛУЧАННЯ У КИЄВІ/ОБЛАСТІ Дивитись 👇🏽 👇🏽 👇🏽 https://t.me/+NGXyG3sT5qZkZjEy https://t.me/+NGXyG3sT5qZkZjEy https://t.me/+NGXyG3sT5qZkZjEy",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110436",
+      "publishedAt": "2026-12-10T18:09:32+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-4b30197f5dfb",
+      "title": "Серія ВИБУХІВ",
+      "text": "Серія ВИБУХІВ 💥 💥 цілі впали. Дорозвідка ✈️ ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110435",
+      "publishedAt": "2026-12-10T18:06:28+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-eb2710b2e5f3",
+      "title": "Наче все",
+      "text": "Наче все",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35183",
+      "publishedAt": "2026-12-10T18:06:13+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-cd7459450331",
+      "title": "Ще цілі",
+      "text": "Ще цілі 🚀 БАЛІСТИКА НА КИЇВ вже 8 ШТ",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110434",
+      "publishedAt": "2026-12-10T18:05:23+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-c47fd78d0e68",
+      "title": "8 цілей",
+      "text": "8 цілей",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35182",
+      "publishedAt": "2026-12-10T18:05:10+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-ccacd2791472",
+      "title": "Правий берег Києва і околиці",
+      "text": "Правий берег Києва і околиці",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35181",
+      "publishedAt": "2026-12-10T18:05:03+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-73631929010a",
+      "title": "🚀",
+      "text": "🚀 🚀 ⚠️ БАЛІСТИКА НА КИЇВ 2 ШТ",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110433",
+      "publishedAt": "2026-12-10T18:04:41+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-3e7622e0400d",
+      "title": "Падають",
+      "text": "Падають",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35180",
+      "publishedAt": "2026-12-10T18:04:29+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-07172361ab7d",
+      "title": "Підлітають",
+      "text": "Підлітають",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35179",
+      "publishedAt": "2026-12-10T18:04:08+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-ee8cceb5f294",
+      "title": "3-4",
+      "text": "3-4",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35178",
+      "publishedAt": "2026-12-10T18:03:46+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-8d67a90747ca",
+      "title": "2 цілі",
+      "text": "2 цілі",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35177",
+      "publishedAt": "2026-12-10T18:03:36+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-2fb89ad1ca2c",
+      "title": "Бровари - також уважно",
+      "text": "Бровари - також уважно",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35176",
+      "publishedAt": "2026-12-10T18:03:24+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-51a2394f4177",
+      "title": "🔴",
+      "text": "🔴 🔴 🔴 ❗️ БАЛІСТИКА НА КИЇВ 🚀 в укриття! ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110432",
+      "publishedAt": "2026-12-10T18:03:16+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-6056bf8e49c4",
+      "title": "На Київ",
+      "text": "На Київ",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35175",
+      "publishedAt": "2026-12-10T18:03:16+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-3d8f6ae5d5d2",
+      "title": "Ціль",
+      "text": "Ціль",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35174",
+      "publishedAt": "2026-12-10T18:03:07+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-ed3923ecd226",
+      "title": "🔴",
+      "text": "🔴 🔴 🔴 ТРИВОГА! ⚠️ Загроза балістики 🚀 з Брянська 💥 В укриття! ➡️ Попередьте рідних! 📢 Відправляйте друзям, багато хто не знає де переглянути інформацію про загрози! ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110431",
+      "publishedAt": "2026-12-10T18:02:23+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-3774727ecfe8",
+      "title": "Загроза балістики з Брянська",
+      "text": "Загроза балістики з Брянська",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35173",
+      "publishedAt": "2026-12-10T18:02:04+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-391a0bc4b716",
+      "title": "👍",
+      "text": "👍 Столиці потрібен не один, а два тунелі під Дніпром — і коштуватиме один від $1 млрд, — власник «Автостради» Максим Шкіль. 🔵 За його словами, звести проєкт такого масштабу місцева компанія здатна за 3-4 роки, іноземна — приблизно за 5. 🔵 Також він не вірить у пропозицію американської компанії побудувати тунель під Дніпром за $500 млн лише за рік. 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110430",
+      "publishedAt": "2026-12-10T17:24:28+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-e10601fd198a",
       "title": "❗️",
@@ -1972,16 +2212,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/110211",
       "publishedAt": "2026-12-07T19:41:34+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-6623d48b7311",
-      "title": "‼️",
-      "text": "‼️ Момент сьогоднішнього УДАРУ 💥 на півдні Київщини ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110209",
-      "publishedAt": "2026-12-07T18:17:28+00:00",
       "importance": "red"
     }
   ]

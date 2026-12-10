@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-10T02:43:07.317671+00:00",
+  "fetchedAt": "2026-12-10T04:27:55.655009+00:00",
   "retentionDays": 3,
-  "count": 221,
+  "count": 220,
   "items": [
+    {
+      "id": "kyivinfo-a58ca1346f8c",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110383",
+      "publishedAt": "2026-12-10T02:44:19+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivnebo-08f1baaec85d",
       "title": "Більше не летить",
@@ -2192,26 +2202,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/110163",
       "publishedAt": "2026-12-07T04:49:01+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-3ddfa823a0f8",
-      "title": "⚠️",
-      "text": "⚠️ ❗️ УВАГА! ПОВІТРЯНА ТРИВОГА! Всі в УКРИТТЯ! Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110162",
-      "publishedAt": "2026-12-07T04:20:54+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-22f7c4caa006",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110161",
-      "publishedAt": "2026-12-07T03:45:09+00:00",
       "importance": "red"
     }
   ]

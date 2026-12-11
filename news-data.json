@@ -1,9 +1,39 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-11T02:56:20.740090+00:00",
+  "fetchedAt": "2026-12-11T04:34:41.248228+00:00",
   "retentionDays": 3,
-  "count": 330,
+  "count": 332,
   "items": [
+    {
+      "id": "kyivinfo-0c5ab52fef21",
+      "title": "⚠️",
+      "text": "⚠️ ✈️ В повітрі 5 Ту-160 з аеродрому «Українка». Виліт бойовий. Пуски ракет очікуємо в районі 08:00-08:30 ✅ 05:34 ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110502",
+      "publishedAt": "2026-12-11T03:32:59+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-d9c728fdc1f2",
+      "title": "✈️",
+      "text": "✈️ Реактивний на Богуслав з Черкащини",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110501",
+      "publishedAt": "2026-12-11T03:15:33+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-32dc0d3283c1",
+      "title": "✈️",
+      "text": "✈️ Реактивний на Богуслав з Черкащини",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110500",
+      "publishedAt": "2026-12-11T03:05:47+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-5ff7dd72ea1a",
       "title": "🟡",
@@ -3293,16 +3323,6 @@
       "url": "https://t.me/kievinfo_kyiv/110230",
       "publishedAt": "2026-12-08T06:05:07+00:00",
       "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-bdaf5ec3fc69",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110228",
-      "publishedAt": "2026-12-08T03:16:09+00:00",
-      "importance": "red"
     }
   ]
 }

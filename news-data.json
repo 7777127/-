@@ -1,9 +1,69 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-11T19:00:34.953679+00:00",
+  "fetchedAt": "2026-12-11T20:29:05.028108+00:00",
   "retentionDays": 3,
-  "count": 396,
+  "count": 400,
   "items": [
+    {
+      "id": "kyivinfo-a6729d1a5d73",
+      "title": "❗️",
+      "text": "❗️ У Києві зафіксували перший значний водний блекаут, — енергетичний експерт Ігнатьєв Цієї зими повне відключення гарячої та холодної води може стати регулярним явищем. 🔜 Підписатись @kyivsvitlo_dtek",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110594",
+      "publishedAt": "2026-12-11T20:09:28+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-ca6347006f39",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110593",
+      "publishedAt": "2026-12-11T20:07:06+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-e32b5a791ff0",
+      "title": "Більше не летить",
+      "text": "Більше не летить",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35303",
+      "publishedAt": "2026-12-11T19:52:34+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-6f86676ba192",
+      "title": "1х рБПЛА йде в район Гоголів - Бровари",
+      "text": "1х рБПЛА йде в район Гоголів - Бровари 🇺🇦 : збили його",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110592",
+      "publishedAt": "2026-12-11T19:51:16+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-032a1e825685",
+      "title": "Реактивний курсом на Бровари",
+      "text": "Реактивний курсом на Бровари",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35302",
+      "publishedAt": "2026-12-11T19:48:40+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-a619e05f188f",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110591",
+      "publishedAt": "2026-12-11T19:48:22+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-4269459f5df3",
       "title": "Хотів, Чабани",
@@ -3942,26 +4002,6 @@
       "region": "kyiv",
       "url": "https://t.me/kyiv_nebo/35111",
       "publishedAt": "2026-12-08T20:53:41+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-32898671df78",
-      "title": "❗️",
-      "text": "❗️ росія може завдати ракетних ударів по Києва та області протягом найближчих ночей За наявною інформацією, до застосування готові 26 балістичних і протикорабельних ракет типів «Іскандер-М», С-400, «Циркон» та «Онікс-М». 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110278",
-      "publishedAt": "2026-12-08T20:15:01+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-98e8c8860bea",
-      "title": "Є попередження про можливий балістичний обстріл Києва/агломерації цієї ночі",
-      "text": "Є попередження про можливий балістичний обстріл Києва/агломерації цієї ночі",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35110",
-      "publishedAt": "2026-12-08T20:10:43+00:00",
       "importance": "red"
     }
   ]

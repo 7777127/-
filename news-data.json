@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-12T15:49:47.997372+00:00",
+  "fetchedAt": "2026-12-12T16:52:56.167288+00:00",
   "retentionDays": 3,
-  "count": 364,
+  "count": 365,
   "items": [
+    {
+      "id": "kyivinfo-dca6518cb4ad",
+      "title": "🤯",
+      "text": "🤯 Вантажівка «Автодору» перекинулася на Чоколівському бульварі. Рух ускладнений в обидві сторони. 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110644",
+      "publishedAt": "2026-12-12T16:11:47+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-db475f8e9de0",
       "title": "👀",

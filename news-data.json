@@ -1,9 +1,289 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-12T08:51:22.299640+00:00",
+  "fetchedAt": "2026-12-12T10:05:48.924236+00:00",
   "retentionDays": 3,
-  "count": 378,
+  "count": 405,
   "items": [
+    {
+      "id": "kyivinfo-8a48873ed148",
+      "title": "❗️",
+      "text": "❗️ ТЕРАКТ в центрі Києва! Тіла людей розкидані прямо на вулиці — посеред дороги горить машина, навколо все в диму. Вул. Велика Житомирська ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110630",
+      "publishedAt": "2026-12-12T09:45:49+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-62fa46632847",
+      "title": "Відбій",
+      "text": "Відбій",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35318",
+      "publishedAt": "2026-12-12T09:36:19+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-620d8a62e9af",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110629",
+      "publishedAt": "2026-12-12T09:35:55+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-75671ce8f482",
+      "title": "На цьому ймовірно все, очікуємо на відбої",
+      "text": "На цьому ймовірно все, очікуємо на відбої",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35317",
+      "publishedAt": "2026-12-12T09:13:58+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-51e0c1a29914",
+      "title": "Падає на Наливайківку",
+      "text": "Падає на Наливайківку",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110628",
+      "publishedAt": "2026-12-12T09:12:42+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-302e51c38d83",
+      "title": "Падає на Наливайківку",
+      "text": "Падає на Наливайківку",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110627",
+      "publishedAt": "2026-12-12T09:12:15+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-d5253c118a70",
+      "title": "Поки все",
+      "text": "Поки все",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35316",
+      "publishedAt": "2026-12-12T09:12:11+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-ffb2acddcb7d",
+      "title": "1 підлітає до Наливайківки, 1 схоже впала в Брянській",
+      "text": "1 підлітає до Наливайківки, 1 схоже впала в Брянській",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35315",
+      "publishedAt": "2026-12-12T09:11:05+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-625be86822a7",
+      "title": "УВАГА ЗНОВУ ЦІЛЬ",
+      "text": "УВАГА ЗНОВУ ЦІЛЬ 🚀 ⁉️ Вже у ППУ. Укриття!",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110626",
+      "publishedAt": "2026-12-12T09:09:19+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivinfo-19fc3d497717",
+      "title": "УВАГА ЗНОВУ ЦІЛЬ",
+      "text": "УВАГА ЗНОВУ ЦІЛЬ 🚀 ⁉️ Вже у ППУ. Укриття!",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110625",
+      "publishedAt": "2026-12-12T09:07:00+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivnebo-6f3b3d137bbc",
+      "title": "Наливайківка увага",
+      "text": "Наливайківка увага",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35314",
+      "publishedAt": "2026-12-12T09:06:45+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-0fa93bf7e0d1",
+      "title": "Є",
+      "text": "Є",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35313",
+      "publishedAt": "2026-12-12T09:06:32+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-3a8e064e2f03",
+      "title": "УВАГА ЩЕ ЦІЛЬ",
+      "text": "УВАГА ЩЕ ЦІЛЬ 🚀 ⁉️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110624",
+      "publishedAt": "2026-12-12T09:05:41+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-cc37b9d94b48",
+      "title": "Не фіксуються",
+      "text": "Не фіксуються",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35312",
+      "publishedAt": "2026-12-12T09:04:59+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-c2443752a79b",
+      "title": "УВАГА ЩЕ ЦІЛЬ",
+      "text": "УВАГА ЩЕ ЦІЛЬ 🚀 ⁉️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110623",
+      "publishedAt": "2026-12-12T09:04:18+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-e9bffd127ad9",
+      "title": "Ще цілі",
+      "text": "Ще цілі",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35311",
+      "publishedAt": "2026-12-12T09:04:02+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-5787e6a4608f",
+      "title": "ВИБУХИ",
+      "text": "ВИБУХИ 💥 в області.",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110622",
+      "publishedAt": "2026-12-12T09:02:18+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-19121520f327",
+      "title": "Поки все",
+      "text": "Поки все",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35310",
+      "publishedAt": "2026-12-12T09:00:55+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-61555df6598a",
+      "title": "Падають на Наливайківку",
+      "text": "Падають на Наливайківку",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35309",
+      "publishedAt": "2026-12-12T08:59:10+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-c99e3b0ec139",
+      "title": "Перші 3х",
+      "text": "Перші 3х 🚀 курсом на ПС-750 в Наливайківці",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110621",
+      "publishedAt": "2026-12-12T08:58:29+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-27f777fbd43e",
+      "title": "Перші 3х",
+      "text": "Перші 3х 🚀 курсом на ПС-750 в Наливайківці",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110620",
+      "publishedAt": "2026-12-12T08:57:37+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-216cd33e9647",
+      "title": "Макарів, Наливайківка",
+      "text": "Макарів, Наливайківка",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35308",
+      "publishedAt": "2026-12-12T08:57:27+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-d9a92b3f2808",
+      "title": "Пролетіли Чернігів",
+      "text": "Пролетіли Чернігів",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35307",
+      "publishedAt": "2026-12-12T08:56:58+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-c23396c49135",
+      "title": "🔴",
+      "text": "🔴 🔴 🔴 🚀 Ракети Х-22 з Брянської на Київщину! В укриття!",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110619",
+      "publishedAt": "2026-12-12T08:55:38+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-9c677b0e0a41",
+      "title": "Вектор Чернігів, Київ",
+      "text": "Вектор Чернігів, Київ",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35306",
+      "publishedAt": "2026-12-12T08:55:21+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-4400532f72ec",
+      "title": "УВАГА Є ЦІЛЬ",
+      "text": "УВАГА Є ЦІЛЬ 🚀 ⁉️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110618",
+      "publishedAt": "2026-12-12T08:54:56+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-c918a623bb4c",
+      "title": "Цілі",
+      "text": "Цілі",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35305",
+      "publishedAt": "2026-12-12T08:54:55+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-c60b214e8c7e",
+      "title": "✈️",
+      "text": "✈️ 🚨 Загроза пусків ракет Х-22 найближчим часом",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110617",
+      "publishedAt": "2026-12-12T08:54:15+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivnebo-a8a55d3aa399",
       "title": "Загроза по Х-22, 4 ТУшки у повітрі",
@@ -3773,16 +4053,6 @@
       "url": "https://t.me/kievinfo_kyiv/110326",
       "publishedAt": "2026-12-09T10:56:19+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-843d63163b67",
-      "title": "😎",
-      "text": "😎 До 11 000 грн в день (!) може заробити курʼєр 🛵 у Києві — відповідно в місяць дохід може сягати 200–250 тисяч гривень. 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110325",
-      "publishedAt": "2026-12-09T09:51:39+00:00",
-      "importance": "normal"
     }
   ]
 }

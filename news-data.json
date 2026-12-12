@@ -1,9 +1,59 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-12T07:02:39.139502+00:00",
+  "fetchedAt": "2026-12-12T08:51:22.299640+00:00",
   "retentionDays": 3,
-  "count": 374,
+  "count": 378,
   "items": [
+    {
+      "id": "kyivnebo-a8a55d3aa399",
+      "title": "Загроза по Х-22, 4 ТУшки у повітрі",
+      "text": "Загроза по Х-22, 4 ТУшки у повітрі",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35304",
+      "publishedAt": "2026-12-12T08:25:01+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-038942389ca2",
+      "title": "❗️",
+      "text": "❗️ Серед цілей, по яким можуть завдати удару Ту-22м3 є: - підстанція «Наливайківка» - Вишгородська ГЕС - цілі у Чернігівській, Сумській, Полтавській та Харківській областях. Сумарний залп оцінюється у 8 крилатих ракет Х-22/32. 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110616",
+      "publishedAt": "2026-12-12T08:22:03+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-7db895bfeae2",
+      "title": "⚠️",
+      "text": "⚠️ ❗️ УВАГА! ПОВІТРЯНА ТРИВОГА! Всі в УКРИТТЯ! Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110615",
+      "publishedAt": "2026-12-12T08:21:04+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-12ffcc16b49a",
+      "title": "В повітрі 4х Ту-22М3 з аеродрому «Оленья»",
+      "text": "В повітрі 4х Ту-22М3 з аеродрому «Оленья»",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110614",
+      "publishedAt": "2026-12-12T08:02:47+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-faf660e0e42d",
+      "title": "🤯",
+      "text": "🤯 Автівку розірвало від удару: жахлива аварія сталася на Варшавській трасі, — читачі. Рух на даному відрізку дороги ускладнено. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110613",
+      "publishedAt": "2026-12-12T07:25:46+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-3806b4aa702a",
       "title": "✅",
@@ -3732,16 +3782,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/110325",
       "publishedAt": "2026-12-09T09:51:39+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-984b5e62fbd1",
-      "title": "💥",
-      "text": "💥 💥 Під атакою передмістя Броварів/околиці Києва ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110316",
-      "publishedAt": "2026-12-09T08:12:10+00:00",
       "importance": "normal"
     }
   ]

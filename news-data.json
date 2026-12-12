@@ -1,9 +1,29 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-12T05:48:38.636968+00:00",
+  "fetchedAt": "2026-12-12T07:02:39.139502+00:00",
   "retentionDays": 3,
   "count": 374,
   "items": [
+    {
+      "id": "kyivinfo-3806b4aa702a",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110612",
+      "publishedAt": "2026-12-12T06:00:20+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-b4a940eefce0",
+      "title": "💡",
+      "text": "💡 О 07:39 змінили графіки відключень на Київщині , – ДТЕК. Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110611",
+      "publishedAt": "2026-12-12T05:54:11+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-0f6c6bfc6074",
       "title": "Реактивний БпЛА курсом на Кагарлик",
@@ -3723,26 +3743,6 @@
       "url": "https://t.me/kievinfo_kyiv/110316",
       "publishedAt": "2026-12-09T08:12:10+00:00",
       "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-ad8a7e3a50d4",
-      "title": "🤬",
-      "text": "🤬 😱 русня ціну ніч знижувала Епіцентр в Чернівцях. ТЦ зруйновано вщент 💥 Ситуація з Чернівців 👉🏽 СТЕЖИТИ 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110313",
-      "publishedAt": "2026-12-09T06:12:16+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-d95b52edb645",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110312",
-      "publishedAt": "2026-12-09T06:07:30+00:00",
-      "importance": "red"
     }
   ]
 }

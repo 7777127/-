@@ -1,9 +1,59 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-12T00:49:08.370299+00:00",
+  "fetchedAt": "2026-12-12T02:39:47.211597+00:00",
   "retentionDays": 3,
   "count": 377,
   "items": [
+    {
+      "id": "kyivinfo-6ec5109711be",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110607",
+      "publishedAt": "2026-12-12T02:21:59+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-79b2dcba60c0",
+      "title": "Реактивний БпЛА курсом на Яготин",
+      "text": "Реактивний БпЛА курсом на Яготин",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110606",
+      "publishedAt": "2026-12-12T02:09:25+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-c43b08992329",
+      "title": "Реактивний БпЛА курсом на Яготин",
+      "text": "Реактивний БпЛА курсом на Яготин",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110605",
+      "publishedAt": "2026-12-12T01:55:24+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-6aceb78954ef",
+      "title": "🟡",
+      "text": "🟡 Бориспільський район — повітряна тривога, жовтий рівень Загроза по БпЛА Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110604",
+      "publishedAt": "2026-12-12T01:52:50+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-64e91501a97c",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110603",
+      "publishedAt": "2026-12-12T00:55:11+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-19041e8d9199",
       "title": "Реактивний БпЛА курсом на Богуслав",
@@ -3722,56 +3772,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/110304",
       "publishedAt": "2026-12-09T04:15:28+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-0ab2798179df",
-      "title": "🟡",
-      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Загроза по реактивних БПЛА Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110303",
-      "publishedAt": "2026-12-09T02:08:12+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-75a553601e7c",
-      "title": "⚡️",
-      "text": "⚡️ графіки відключень на Київщині. О 04:04 ДТЕК скоригував розклад погодинних відключень на сьогодні. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110302",
-      "publishedAt": "2026-12-09T02:07:51+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-937adda75024",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110301",
-      "publishedAt": "2026-12-09T01:36:48+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-9d5683ed5ff3",
-      "title": "🟡",
-      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Загроза по реактивних з Чернігівщини Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110300",
-      "publishedAt": "2026-12-09T01:09:04+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-9fda9ebb257a",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110299",
-      "publishedAt": "2026-12-09T00:57:46+00:00",
       "importance": "red"
     }
   ]

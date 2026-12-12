@@ -1,9 +1,39 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-12T04:13:36.229364+00:00",
+  "fetchedAt": "2026-12-12T05:48:38.636968+00:00",
   "retentionDays": 3,
-  "count": 377,
+  "count": 374,
   "items": [
+    {
+      "id": "kyivinfo-0f6c6bfc6074",
+      "title": "Реактивний БпЛА курсом на Кагарлик",
+      "text": "Реактивний БпЛА курсом на Кагарлик Реактивний БпЛА курсом на Богуслав ✈️ ✈️ Детальний рух ШАХЕДІВ описується на нашому спеціалізованому каналі – @kievinform_ua1 @kievinform_ua1 @kievinform_ua1 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110610",
+      "publishedAt": "2026-12-12T05:31:12+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-fb806a8a587a",
+      "title": "РБпЛА курсом на Яготин",
+      "text": "РБпЛА курсом на Яготин",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110609",
+      "publishedAt": "2026-12-12T05:26:20+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-da1a25cb7d12",
+      "title": "🟡",
+      "text": "🟡 Жовтий рівень тривоги • Бориспільський район (Київська обл.) • Обухівський район (Київська обл.) Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110608",
+      "publishedAt": "2026-12-12T05:25:00+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-6ec5109711be",
       "title": "✅",
@@ -3712,66 +3742,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/110312",
       "publishedAt": "2026-12-09T06:07:30+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-9d1de0654e65",
-      "title": "⚠️",
-      "text": "⚠️ Київ трохи ЗАСНІЖИЛО ❄️ Дороги чистять, але на Берестейськомк проспекті ( Святошино ) Фура перегородила виїзд 😕 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110309",
-      "publishedAt": "2026-12-09T05:17:33+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-d01108e3ca9a",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110308",
-      "publishedAt": "2026-12-09T04:51:13+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-eac252145e93",
-      "title": "1х рБПЛА на Козин, Заспа",
-      "text": "1х рБПЛА на Козин, Заспа",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110307",
-      "publishedAt": "2026-12-09T04:43:53+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-7e068c0f0e97",
-      "title": "1х рБПЛА на Козин, Заспа",
-      "text": "1х рБПЛА на Козин, Заспа",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110306",
-      "publishedAt": "2026-12-09T04:42:13+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-e547c1aaf396",
-      "title": "🟡",
-      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110305",
-      "publishedAt": "2026-12-09T04:41:07+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-21b8f921b16e",
-      "title": "реактивні БпЛА повз Славутич курсом на Київщину.",
-      "text": "реактивні БпЛА повз Славутич курсом на Київщину. ✈️ ✈️ Детальний рух ШАХЕДІВ описується на нашому спеціалізованому каналі – @kievinform_ua1 @kievinform_ua1 @kievinform_ua1 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110304",
-      "publishedAt": "2026-12-09T04:15:28+00:00",
       "importance": "red"
     }
   ]

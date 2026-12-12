@@ -1,9 +1,39 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-11T23:47:40.205908+00:00",
+  "fetchedAt": "2026-12-12T00:49:08.370299+00:00",
   "retentionDays": 3,
-  "count": 378,
+  "count": 377,
   "items": [
+    {
+      "id": "kyivinfo-19041e8d9199",
+      "title": "Реактивний БпЛА курсом на Богуслав",
+      "text": "Реактивний БпЛА курсом на Богуслав",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110602",
+      "publishedAt": "2026-12-12T00:41:14+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-4d5b8a34a69c",
+      "title": "✈️",
+      "text": "✈️ Реактив на Переяслав/Яготин",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110601",
+      "publishedAt": "2026-12-12T00:32:49+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-68e2cdb5a6df",
+      "title": "🟡",
+      "text": "🟡 Броварський/Бориспільський район — повітряна тривога, жовтий рівень Загроза по БпЛА Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110600",
+      "publishedAt": "2026-12-12T00:28:39+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-7f66cf2073d9",
       "title": "💔",
@@ -3742,46 +3772,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/110299",
       "publishedAt": "2026-12-09T00:57:46+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-f60343561a84",
-      "title": "Київщина: Реактивний БпЛА курсом на Страхолісся з Чернігівщини  Реактивний БпЛА підлітає до Пісківки",
-      "text": "Київщина: Реактивний БпЛА курсом на Страхолісся з Чернігівщини Реактивний БпЛА підлітає до Пісківки",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110298",
-      "publishedAt": "2026-12-09T00:21:05+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-090b10d127f7",
-      "title": "Київщина:",
-      "text": "Київщина: Реактивний БпЛА курсом на Страхолісся з Чернігівщини Реактивний БпЛА підлітає до Пісківки",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110297",
-      "publishedAt": "2026-12-09T00:10:04+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-79b980ea6932",
-      "title": "2х Реактивні БпЛА курсом на Красятичі",
-      "text": "2х Реактивні БпЛА курсом на Красятичі",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110296",
-      "publishedAt": "2026-12-09T00:02:31+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-6085caff34dc",
-      "title": "❗️",
-      "text": "❗️ Реактивний БпЛА курсом на Димер",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110295",
-      "publishedAt": "2026-12-08T23:50:32+00:00",
       "importance": "red"
     }
   ]

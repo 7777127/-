@@ -1,9 +1,59 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-13T02:18:59.044510+00:00",
+  "fetchedAt": "2026-12-13T04:06:50.041635+00:00",
   "retentionDays": 3,
-  "count": 340,
+  "count": 344,
   "items": [
+    {
+      "id": "kyivinfo-6b9ee85ff981",
+      "title": "Реактивний БпЛА курсом на Страхолісся",
+      "text": "Реактивний БпЛА курсом на Страхолісся",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110662",
+      "publishedAt": "2026-12-13T03:57:38+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-87938ed6e9a4",
+      "title": "🟡",
+      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Загроза по БПЛА Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110661",
+      "publishedAt": "2026-12-13T03:46:41+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-806c78bb6f43",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110660",
+      "publishedAt": "2026-12-13T03:33:39+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-3b0a86d4b783",
+      "title": "Реактивний БпЛА курсом на Пісківку",
+      "text": "Реактивний БпЛА курсом на Пісківку",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110659",
+      "publishedAt": "2026-12-13T03:08:56+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-127d34d04146",
+      "title": "Реактив на Наливайківку",
+      "text": "Реактив на Наливайківку ✈️ Зниження",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110658",
+      "publishedAt": "2026-12-13T02:49:55+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-ffcde2549d77",
       "title": "Реактивний БпЛА курсом на Баришівку",
@@ -3392,16 +3442,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/110384",
       "publishedAt": "2026-12-10T05:42:26+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-a58ca1346f8c",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110383",
-      "publishedAt": "2026-12-10T02:44:19+00:00",
       "importance": "red"
     }
   ]

@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-12T23:22:07.685334+00:00",
+  "fetchedAt": "2026-12-13T00:29:32.480244+00:00",
   "retentionDays": 3,
-  "count": 361,
+  "count": 358,
   "items": [
     {
       "id": "kyivinfo-60a02666def1",
@@ -3582,36 +3582,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/110370",
       "publishedAt": "2026-12-10T00:29:47+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-c8191c2fddf1",
-      "title": "🟡",
-      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110369",
-      "publishedAt": "2026-12-10T00:29:25+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-f9c91246fb22",
-      "title": "❗️",
-      "text": "❗️ Бориспіль уважно по реактивному",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110368",
-      "publishedAt": "2026-12-10T00:27:59+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-d3c53ee8d6ae",
-      "title": "⚡️",
-      "text": "⚡️ зміни до графіків відключень для Київщини о 02:00 , – ДТЕК. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110367",
-      "publishedAt": "2026-12-10T00:04:26+00:00",
       "importance": "normal"
     }
   ]

@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-13T12:05:32.501054+00:00",
+  "fetchedAt": "2026-12-13T13:27:11.499000+00:00",
   "retentionDays": 3,
-  "count": 331,
+  "count": 332,
   "items": [
+    {
+      "id": "kyivinfo-c0246e8d23e0",
+      "title": "Радимо не сперечатися з водієм і поставити 5 зірок",
+      "text": "Радимо не сперечатися з водієм і поставити 5 зірок 😂 За вайб Cosmolot чайові окремо 🤝",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110679",
+      "publishedAt": "2026-12-13T13:20:17+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-f3b7d4a823c5",
       "title": "😬",

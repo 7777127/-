@@ -1,9 +1,29 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-14T01:44:30.988766+00:00",
+  "fetchedAt": "2026-12-14T03:21:50.719580+00:00",
   "retentionDays": 3,
   "count": 183,
   "items": [
+    {
+      "id": "kyivinfo-637f014d8024",
+      "title": "⚠️",
+      "text": "⚠️ ❗️ УВАГА! ПОВІТРЯНА ТРИВОГА! Всі в УКРИТТЯ! Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110697",
+      "publishedAt": "2026-12-14T03:20:05+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-694514c39f89",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110696",
+      "publishedAt": "2026-12-14T01:54:16+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-09088080cf5e",
       "title": "🟡",
@@ -1813,26 +1833,6 @@
       "url": "https://t.me/kievinfo_kyiv/110502",
       "publishedAt": "2026-12-11T03:32:59+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-d9c728fdc1f2",
-      "title": "✈️",
-      "text": "✈️ Реактивний на Богуслав з Черкащини",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110501",
-      "publishedAt": "2026-12-11T03:15:33+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-32dc0d3283c1",
-      "title": "✈️",
-      "text": "✈️ Реактивний на Богуслав з Черкащини",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110500",
-      "publishedAt": "2026-12-11T03:05:47+00:00",
-      "importance": "normal"
     }
   ]
 }

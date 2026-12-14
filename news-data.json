@@ -1,9 +1,39 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-14T19:55:33.655181+00:00",
+  "fetchedAt": "2026-12-14T21:07:42.309946+00:00",
   "retentionDays": 3,
-  "count": 127,
+  "count": 126,
   "items": [
+    {
+      "id": "kyivinfo-f9e925664d7d",
+      "title": "🤯",
+      "text": "🤯 Повідомляють про стрілянину на Оболоні , перед цим була погоня за автомобілем. Хто має відео з місця? ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110742",
+      "publishedAt": "2026-12-14T20:32:00+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-a7236e32b3b8",
+      "title": "👀",
+      "text": "👀 У столиці найближчими днями запровадять безкоштовний проїзд у громадському транспорті. Втім, з завтрашнього дня ця норма таки ще не діятиме, — прем’єр Корецький ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110741",
+      "publishedAt": "2026-12-14T20:18:42+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivinfo-0f9ba3e2ee00",
+      "title": "❗️",
+      "text": "❗️ ДТЕК : вже зʼявилися графіки відключення для Києва та області на завтра 💧 💡 Г рафіки та все про воду і світло у Києві та області читайте тут @kyivsvitlo_dtek",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110740",
+      "publishedAt": "2026-12-14T20:17:56+00:00",
+      "importance": "orange"
+    },
     {
       "id": "kyivinfo-d8bbd23905d2",
       "title": "❗️",
@@ -1232,46 +1262,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/110597",
       "publishedAt": "2026-12-11T21:26:31+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-aa2523512eba",
-      "title": "❗️",
-      "text": "❗️ Україна підтримує припинення вогню з 31 грудня по 2 січня, а також із 6 по 8 січня , – Зеленский. «Хотіли б, щоб не довелося повертатись у війну з цього перемирʼя». 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110596",
-      "publishedAt": "2026-12-11T20:42:25+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-e8918444e9d8",
-      "title": "❗️",
-      "text": "❗️ ДТЕК : вже зʼявилися графіки відключення для Києва та області на завтра 💧 💡 Г рафіки та все про воду і світло у Києві та області читайте тут @kyivsvitlo_dtek ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110595",
-      "publishedAt": "2026-12-11T20:31:07+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-a6729d1a5d73",
-      "title": "❗️",
-      "text": "❗️ У Києві зафіксували перший значний водний блекаут, — енергетичний експерт Ігнатьєв Цієї зими повне відключення гарячої та холодної води може стати регулярним явищем. 🔜 Підписатись @kyivsvitlo_dtek",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110594",
-      "publishedAt": "2026-12-11T20:09:28+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-ca6347006f39",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110593",
-      "publishedAt": "2026-12-11T20:07:06+00:00",
       "importance": "red"
     }
   ]

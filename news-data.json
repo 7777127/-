@@ -1,9 +1,29 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-17T19:10:45.279260+00:00",
+  "fetchedAt": "2026-12-17T22:48:38.312129+00:00",
   "retentionDays": 3,
-  "count": 120,
+  "count": 117,
   "items": [
+    {
+      "id": "kyivinfo-6d13a135a5f7",
+      "title": "😐",
+      "text": "😐 Офіційне повідомлення від МОЗ Київським РДА з проханням підтримати всесвітній день оргазму (з21на22 грудня) ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110952",
+      "publishedAt": "2026-12-17T21:13:46+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-da0b39402fc9",
+      "title": "#нампишуть",
+      "text": "#нампишуть 🔴 Обстановочка в 109 Автобусі, кажуть різанина, людина трималась за горло потім впала забрала швидка 🚑 Весь салон автобусу в крові. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/110949",
+      "publishedAt": "2026-12-17T20:07:49+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-4ac31c5f3dd8",
       "title": "#нампишуть",
@@ -1153,56 +1173,6 @@
       "url": "https://t.me/kievinfo_kyiv/110747",
       "publishedAt": "2026-12-15T01:06:40+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-d5cbece8691e",
-      "title": "🟡",
-      "text": "🟡 Білоцерківський район (Київська обл.) Жовтий рівень тривоги. Прямуйте в укриття! Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110745",
-      "publishedAt": "2026-12-14T22:06:40+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-4c30d10f8250",
-      "title": "🤯",
-      "text": "🤯 Повідомляють про стрілянину на Оболоні, перед цим була погоня за автомобілем. Хто має відео з місця? ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110743",
-      "publishedAt": "2026-12-14T21:21:18+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-f9e925664d7d",
-      "title": "🤯",
-      "text": "🤯 Повідомляють про стрілянину на Оболоні , перед цим була погоня за автомобілем. Хто має відео з місця? ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110742",
-      "publishedAt": "2026-12-14T20:32:00+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-a7236e32b3b8",
-      "title": "👀",
-      "text": "👀 У столиці найближчими днями запровадять безкоштовний проїзд у громадському транспорті. Втім, з завтрашнього дня ця норма таки ще не діятиме, — прем’єр Корецький ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110741",
-      "publishedAt": "2026-12-14T20:18:42+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-0f9ba3e2ee00",
-      "title": "❗️",
-      "text": "❗️ ДТЕК : вже зʼявилися графіки відключення для Києва та області на завтра 💧 💡 Г рафіки та все про воду і світло у Києві та області читайте тут @kyivsvitlo_dtek",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110740",
-      "publishedAt": "2026-12-14T20:17:56+00:00",
-      "importance": "orange"
     }
   ]
 }

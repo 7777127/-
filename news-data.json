@@ -1,9 +1,59 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-18T22:44:30.934841+00:00",
+  "fetchedAt": "2026-12-19T01:41:06.467377+00:00",
   "retentionDays": 3,
-  "count": 141,
+  "count": 146,
   "items": [
+    {
+      "id": "kyivinfo-0af632b47ebe",
+      "title": "🟡",
+      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Реактивні з Чернігівщини Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111043",
+      "publishedAt": "2026-12-19T01:36:39+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-19cf77a7be5a",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111042",
+      "publishedAt": "2026-12-19T00:39:09+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-f282d05b7e3c",
+      "title": "🟡",
+      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Реактив з Чернігівщини Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111041",
+      "publishedAt": "2026-12-18T23:59:27+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-61bbab93fe18",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111040",
+      "publishedAt": "2026-12-18T23:39:54+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-cdcf354fcc25",
+      "title": "🟡",
+      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Загроза по БпЛА Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111039",
+      "publishedAt": "2026-12-18T23:04:14+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-7fd5bc8caf54",
       "title": "✅",

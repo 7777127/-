@@ -1,9 +1,229 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-19T20:29:30.711680+00:00",
+  "fetchedAt": "2026-12-19T23:23:08.391882+00:00",
   "retentionDays": 3,
-  "count": 137,
+  "count": 153,
   "items": [
+    {
+      "id": "kyivinfo-1ac529b87ede",
+      "title": "✈️",
+      "text": "✈️ БпЛА курсом на Білу Церкву",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111108",
+      "publishedAt": "2026-12-19T23:18:31+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-3aad679bc09b",
+      "title": "✈️",
+      "text": "✈️ БпЛА курсом на Переяслав",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111107",
+      "publishedAt": "2026-12-19T22:54:18+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-ad7b52a3fcb0",
+      "title": "Відбій",
+      "text": "Відбій",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35443",
+      "publishedAt": "2026-12-19T22:48:31+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-8488f6617928",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ в Києві",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111106",
+      "publishedAt": "2026-12-19T22:48:24+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-94b36af9ed9b",
+      "title": "Ще один біля Козина проходить",
+      "text": "Ще один біля Козина проходить",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35442",
+      "publishedAt": "2026-12-19T22:42:11+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-630d5fcc665e",
+      "title": "✈️",
+      "text": "✈️ Реактив на Козин. Уважно",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111105",
+      "publishedAt": "2026-12-19T22:41:37+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-ec11c7b7c8c1",
+      "title": "Схоже через область буже багато транзитних звичайних Шахедів, табуном пруть від Сумщини 20+",
+      "text": "Схоже через область буже багато транзитних звичайних Шахедів, табуном пруть від Сумщини 20+",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35441",
+      "publishedAt": "2026-12-19T22:34:11+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-0da09c2ff162",
+      "title": "#нампишуть",
+      "text": "#нампишуть 🚘 На кільцевій дорозі моторошна аварія. Перекрито чотири полоси ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111104",
+      "publishedAt": "2026-12-19T22:31:38+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-98c52fb8901f",
+      "title": "✈️",
+      "text": "✈️ Київ наразі бех загроз. Ледь повзе в сторону Макарова.. і його так і не збили 👀 ✈️ ✈️ Детальний рух ШАХЕДІВ описується на нашому спеціалізованому каналі – @kievinform_ua1 @kievinform_ua1 @kievinform_ua1 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111103",
+      "publishedAt": "2026-12-19T22:18:38+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-4c8d3c64d4c5",
+      "title": "Київ наразі без загроз",
+      "text": "Київ наразі без загроз",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35440",
+      "publishedAt": "2026-12-19T22:17:58+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-4acfd26194cc",
+      "title": "Ледь повзе в бік Макарова",
+      "text": "Ледь повзе в бік Макарова",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35439",
+      "publishedAt": "2026-12-19T22:17:50+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-4da26654cfba",
+      "title": "✈️",
+      "text": "✈️ БПЛА на Крушинка / Васильків летовище",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111102",
+      "publishedAt": "2026-12-19T22:10:32+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-1d8d726d16a8",
+      "title": "Курс на Глеваху",
+      "text": "Курс на Глеваху",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35438",
+      "publishedAt": "2026-12-19T22:07:44+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-c03c9621b4c6",
+      "title": "Йде повз Козин в сторону Чабанів. Маєте чути ту тарахтєлку..",
+      "text": "Йде повз Козин в сторону Чабанів. Маєте чути ту тарахтєлку..",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111101",
+      "publishedAt": "2026-12-19T22:03:08+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-3f763e26a301",
+      "title": "Козин",
+      "text": "Козин",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35437",
+      "publishedAt": "2026-12-19T22:02:01+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-ac83b7d8e5da",
+      "title": "Звичайний дрон на/повз Бориспіль",
+      "text": "Звичайний дрон на/повз Бориспіль",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111100",
+      "publishedAt": "2026-12-19T21:57:16+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-58d83b355c46",
+      "title": "Летить на Вишеньки",
+      "text": "Летить на Вишеньки",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35436",
+      "publishedAt": "2026-12-19T21:56:42+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-496b8451f8fa",
+      "title": "Звичайний Шахед біля Борисполя",
+      "text": "Звичайний Шахед біля Борисполя",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35435",
+      "publishedAt": "2026-12-19T21:53:43+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-a582337f67e9",
+      "title": "Звичайний Шахед біля Борисполя",
+      "text": "Звичайний Шахед біля Борисполя",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35434",
+      "publishedAt": "2026-12-19T21:52:38+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-24dc2397d6ba",
+      "title": "Звичайний дрон на/повз Бориспіль",
+      "text": "Звичайний дрон на/повз Бориспіль",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111099",
+      "publishedAt": "2026-12-19T21:52:34+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-0d3faac48f02",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111098",
+      "publishedAt": "2026-12-19T21:52:00+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-be00ca6a0e83",
+      "title": "Ⓜ️",
+      "text": "Ⓜ️ Столичні зацепери вийшли на зовсім новий рівень 🙄 🥴 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111097",
+      "publishedAt": "2026-12-19T20:47:42+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-570d33b39407",
       "title": "👀",
@@ -1312,66 +1532,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/110916",
       "publishedAt": "2026-12-17T00:01:45+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-8f53108657c7",
-      "title": "❗️",
-      "text": "❗️ Дорогі читачі, які мають Telegram Premium, дуже прошу « підзарядити » наш канал 🇺🇦 . Для цього, потрібно перейти за цим посиланням, натиснути зарядити канал ( boost channel ). Це відкриває додаткові функції для каналу. https://t.me/boost/kievinfo_kyiv",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110915",
-      "publishedAt": "2026-12-16T21:17:38+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-556e434bab4d",
-      "title": "Відбій",
-      "text": "Відбій",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35395",
-      "publishedAt": "2026-12-16T21:05:31+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-6d9b954449e3",
-      "title": "Очікуємо на відбої у найближчі 10 хвилин",
-      "text": "Очікуємо на відбої у найближчі 10 хвилин",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35394",
-      "publishedAt": "2026-12-16T21:03:13+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-9d4d72239313",
-      "title": "Без фіксації цілей, ймовірно працює вороже ППО",
-      "text": "Без фіксації цілей, ймовірно працює вороже ППО",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35393",
-      "publishedAt": "2026-12-16T20:53:04+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-18742f062aaa",
-      "title": "Зреагувати",
-      "text": "Зреагувати",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35392",
-      "publishedAt": "2026-12-16T20:50:14+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-adf308538370",
-      "title": "Загроза балістики з Брянська",
-      "text": "Загроза балістики з Брянська",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35391",
-      "publishedAt": "2026-12-16T20:50:05+00:00",
       "importance": "red"
     }
   ]

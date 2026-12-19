@@ -1,9 +1,189 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-19T01:41:06.467377+00:00",
+  "fetchedAt": "2026-12-19T06:59:07.630982+00:00",
   "retentionDays": 3,
-  "count": 146,
+  "count": 159,
   "items": [
+    {
+      "id": "kyivinfo-15dc1b238f70",
+      "title": "💥",
+      "text": "💥 За попередньою інформацією, у Подільському районі на відкритій території впали уламки ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111061",
+      "publishedAt": "2026-12-19T06:07:35+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-f88d8c231091",
+      "title": "👀",
+      "text": "👀 Нову відстрочку пропонують військовозобовʼязаним: надавати тиждень без мобілізації (!) для вирішення особистих, сімейних, фінансових та інших питань, – як пише судово-юридична газета, зареєстрували відповідну петицію до ВР Скористатися відстрочкою можна буде раз на рік та брати її, не пояснюючи причини та не надаючи підтвердних документів . 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111060",
+      "publishedAt": "2026-12-19T06:00:37+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-42f9de634616",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111059",
+      "publishedAt": "2026-12-19T05:47:34+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-6b0f40211aba",
+      "title": "Чисто. Дорозвідка по області",
+      "text": "Чисто. Дорозвідка по області ✈️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111058",
+      "publishedAt": "2026-12-19T05:39:39+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-cb4369f75710",
+      "title": "Київ чисто, 1х на Білогородку і йде далі на захід поки по трасі",
+      "text": "Київ чисто, 1х на Білогородку і йде далі на захід поки по трасі ✈️ ✈️ Детальний рух ШАХЕДІВ описується на нашому спеціалізованому каналі – @kievinform_ua1 @kievinform_ua1 @kievinform_ua1 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111057",
+      "publishedAt": "2026-12-19T05:33:36+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-ff12a44f17a7",
+      "title": "-1",
+      "text": "-1 🚀 , другий курс Борщагівки ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111056",
+      "publishedAt": "2026-12-19T05:32:11+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-37a4ba3a7c5e",
+      "title": "Лівобережний масив курс центр",
+      "text": "Лівобережний масив курс центр",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111055",
+      "publishedAt": "2026-12-19T05:29:55+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-371eec1d27e5",
+      "title": "ДВРЗ, Рембаза",
+      "text": "ДВРЗ, Рембаза",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111054",
+      "publishedAt": "2026-12-19T05:28:20+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-6ac7e0eae7a1",
+      "title": "2х рБПЛА в район Гоголів - Бровари",
+      "text": "2х рБПЛА в район Гоголів - Бровари",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111053",
+      "publishedAt": "2026-12-19T05:26:47+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-5375b88c0b06",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111052",
+      "publishedAt": "2026-12-19T05:25:48+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-116792c92f71",
+      "title": "2х рБПЛА в район Гоголів - Бровари",
+      "text": "2х рБПЛА в район Гоголів - Бровари",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111051",
+      "publishedAt": "2026-12-19T05:23:06+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-07c4da0afd28",
+      "title": "🟡",
+      "text": "🟡 Вишгородський, Броварський район — повітряна тривога, жовтий рівень Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111050",
+      "publishedAt": "2026-12-19T05:14:16+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-26d3f10f72b2",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111049",
+      "publishedAt": "2026-12-19T04:42:59+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-2e05dd099d4c",
+      "title": "1х Реактивний БпЛА на Сквиру 1х Реактивний БпЛА на Красятичі",
+      "text": "1х Реактивний БпЛА на Сквиру 1х Реактивний БпЛА на Красятичі",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111048",
+      "publishedAt": "2026-12-19T04:05:17+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-74ce50a97879",
+      "title": "1х Реактивний БпЛА на Сквиру",
+      "text": "1х Реактивний БпЛА на Сквиру 1х Реактивний БпЛА на Красятичі",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111047",
+      "publishedAt": "2026-12-19T03:56:22+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-4c5456cdb43f",
+      "title": "Реактивний БпЛА курсом на Тетіїв",
+      "text": "Реактивний БпЛА курсом на Тетіїв",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111046",
+      "publishedAt": "2026-12-19T03:44:57+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-ed83ae13fece",
+      "title": "✈️",
+      "text": "✈️ Київщина: Реактивний БпЛА курсом на Чорнобиль з Чернігівщини Реактивний БпЛА курсом на Сквиру",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111045",
+      "publishedAt": "2026-12-19T03:21:36+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-17b8167c56dd",
+      "title": "⚡️",
+      "text": "⚡️ графік відключень на сьогодні для Київщини станом на 05:06, – ДТЕК. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111044",
+      "publishedAt": "2026-12-19T03:15:00+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-0af632b47ebe",
       "title": "🟡",
@@ -1413,56 +1593,6 @@
       "url": "https://t.me/kievinfo_kyiv/110846",
       "publishedAt": "2026-12-16T07:51:16+00:00",
       "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-d173ac0f7bab",
-      "title": "Унаслідок вчорашньої ворожої атаки постраждало 20 осіб, з яких 4 дитини.  На жаль, загинуло 7 осіб. Висловлюємо співчутт...",
-      "text": "Унаслідок вчорашньої ворожої атаки постраждало 20 осіб, з яких 4 дитини. На жаль, загинуло 7 осіб. Висловлюємо співчуття рідним та близьким. 7:51 ✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110841",
-      "publishedAt": "2026-12-16T06:48:58+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-74e325206af2",
-      "title": "Унаслідок вчорашньої ворожої атаки постраждало 20 осіб, з яких 4 дитини.",
-      "text": "Унаслідок вчорашньої ворожої атаки постраждало 20 осіб, з яких 4 дитини. На жаль, загинуло 7 осіб. Висловлюємо співчуття рідним та близьким. 7:51 ✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110834",
-      "publishedAt": "2026-12-16T05:51:29+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-4c303b73bfcb",
-      "title": "Відбій",
-      "text": "Відбій",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35347",
-      "publishedAt": "2026-12-16T02:19:22+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-4cdb242d2dc9",
-      "title": "Без фіксації цілей",
-      "text": "Без фіксації цілей",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35346",
-      "publishedAt": "2026-12-16T02:12:08+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-c4465d91489b",
-      "title": "Загроза балістики з Брянська",
-      "text": "Загроза балістики з Брянська",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35345",
-      "publishedAt": "2026-12-16T02:07:32+00:00",
-      "importance": "red"
     }
   ]
 }

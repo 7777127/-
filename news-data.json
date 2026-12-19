@@ -1,9 +1,99 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-19T13:04:23.001838+00:00",
+  "fetchedAt": "2026-12-19T17:34:23.256013+00:00",
   "retentionDays": 3,
-  "count": 160,
+  "count": 137,
   "items": [
+    {
+      "id": "kyivinfo-a4d9debfd32f",
+      "title": "🚘",
+      "text": "🚘 Серйозна ДТП на Володимирському узвозі. Станом на зараз відомо, що одного з потерпілих забрала швидка. 📩 Засняли або побачили щось цікаве чи важливе – одразу надсилайте нам в бот, опублікуємо – @novosty_kiev_bot 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111089",
+      "publishedAt": "2026-12-19T16:56:39+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-de9d46b97703",
+      "title": "🔴",
+      "text": "🔴 Пісня оновлення відкрився McDonald’s на Дарницькій площі (Леоніда Каденюка). Заклад уже приймає відвідувачів – всередині оновили інтер’єр, а на вході вже стоїть святкова ялинка. 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111084",
+      "publishedAt": "2026-12-19T15:19:57+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-f35d67840ac4",
+      "title": "❗️",
+      "text": "❗️ Розвідка США попереджає про високу ймовірність загального масованого удару в найближчі 48 годин ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111083",
+      "publishedAt": "2026-12-19T14:04:48+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-5ab1d7af0b19",
+      "title": "Київ наразі без загроз",
+      "text": "Київ наразі без загроз",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35433",
+      "publishedAt": "2026-12-19T13:34:32+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-155b9ea2e01c",
+      "title": "Більше не фіксується",
+      "text": "Більше не фіксується",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35432",
+      "publishedAt": "2026-12-19T13:34:14+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-096415ed935f",
+      "title": "Гостомель",
+      "text": "Гостомель",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35431",
+      "publishedAt": "2026-12-19T13:32:35+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-0b945960289c",
+      "title": "На Вишгород, Петрівці",
+      "text": "На Вишгород, Петрівці",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35430",
+      "publishedAt": "2026-12-19T13:30:20+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-bf20e56fdcc4",
+      "title": "Ще один реактивний до Броварів",
+      "text": "Ще один реактивний до Броварів",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35429",
+      "publishedAt": "2026-12-19T13:26:34+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-caa111121887",
+      "title": "Був реактивний в бік Броварів, вже немає",
+      "text": "Був реактивний в бік Броварів, вже немає",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35428",
+      "publishedAt": "2026-12-19T13:16:19+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-079b448762cd",
       "title": "😥",
@@ -1283,326 +1373,6 @@
       "url": "https://t.me/kievinfo_kyiv/110905",
       "publishedAt": "2026-12-16T18:23:07+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-2deeb6ddb8c6",
-      "title": "#нампишуть",
-      "text": "#нампишуть 🤯 Автомобіль влетів у людей на зупинці на перехресті вулиць Урлівської та Ахматової. Є постраждалі Хто має відео з місця? ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110898",
-      "publishedAt": "2026-12-16T17:15:05+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-0336045d943f",
-      "title": "#",
-      "text": "# нампишуть 🤯 Автомобіль влетів у людей на зупинці на перехресті вулиць Урлівської та Ахматової. Є постраждалі Хто має відео з місця? ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110897",
-      "publishedAt": "2026-12-16T16:18:41+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-beffbccd1e48",
-      "title": "😨",
-      "text": "😨 На Київщині автомобіль ВАЗ провалився під кригу разом із 60-річним водієм Трагедія сталася в селі Страхолісся: чоловік намагався проїхати льодом Київського водосховища, але крига не витримала ваги авто. Водій загинув. 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110896",
-      "publishedAt": "2026-12-16T15:38:14+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-9825212a354d",
-      "title": "😰",
-      "text": "😰 ❗️ У Києві через учорашній обстріл загинув музикант Національної філармонії Юрій Карнаух 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110895",
-      "publishedAt": "2026-12-16T14:22:10+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-b0cb4a051299",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110894",
-      "publishedAt": "2026-12-16T14:17:49+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-979e1e3a3257",
-      "title": "Все. Більше не летить. Дорозвідка",
-      "text": "Все. Більше не летить. Дорозвідка ✈️ ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110893",
-      "publishedAt": "2026-12-16T14:10:51+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-1800978f3c80",
-      "title": "Все, більше не летить",
-      "text": "Все, більше не летить",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35386",
-      "publishedAt": "2026-12-16T14:10:18+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-324e373c411c",
-      "title": "Зниження на Чабани",
-      "text": "Зниження на Чабани ✈️ ❗️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110892",
-      "publishedAt": "2026-12-16T14:10:14+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-c51842febf02",
-      "title": "Чабани",
-      "text": "Чабани",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35385",
-      "publishedAt": "2026-12-16T14:09:45+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-80cf8bcf2b34",
-      "title": "Падає",
-      "text": "Падає",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35384",
-      "publishedAt": "2026-12-16T14:09:40+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-ef4a966199f1",
-      "title": "На Лісники 2000 м. висота… таке враження що він проводить розвідку",
-      "text": "На Лісники 2000 м. висота… таке враження що він проводить розвідку 🙄",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110891",
-      "publishedAt": "2026-12-16T14:08:27+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-3b8078c8db40",
-      "title": "Лісники, Хотів, Чабани",
-      "text": "Лісники, Хотів, Чабани",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35383",
-      "publishedAt": "2026-12-16T14:08:26+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-f3848fbecc0a",
-      "title": "Нижні сади",
-      "text": "Нижні сади",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35382",
-      "publishedAt": "2026-12-16T14:06:40+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-27240bc2b467",
-      "title": "Совки, Печерськ, центр, Деміївка",
-      "text": "Совки, Печерськ, центр, Деміївка",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110890",
-      "publishedAt": "2026-12-16T14:06:39+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-70e807afc3b8",
-      "title": "Просто кружляє маневрує",
-      "text": "Просто кружляє маневрує",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35381",
-      "publishedAt": "2026-12-16T14:06:07+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-181b5f8516ed",
-      "title": "Видубичі",
-      "text": "Видубичі",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35380",
-      "publishedAt": "2026-12-16T14:05:57+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-b1cb3ebb3131",
-      "title": "Центр",
-      "text": "Центр",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35379",
-      "publishedAt": "2026-12-16T14:05:38+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-6c87db6f1099",
-      "title": "Совки, ще знижується",
-      "text": "Совки, ще знижується",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35378",
-      "publishedAt": "2026-12-16T14:04:48+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-959f4f8fd315",
-      "title": "Жуляни, Теремки знижується",
-      "text": "Жуляни, Теремки знижується ✈️ ❗️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110889",
-      "publishedAt": "2026-12-16T14:04:31+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-e8c4442ab8ba",
-      "title": "Жуляни",
-      "text": "Жуляни",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35377",
-      "publishedAt": "2026-12-16T14:04:08+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-9fe45d55d394",
-      "title": "Теремки",
-      "text": "Теремки",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35376",
-      "publishedAt": "2026-12-16T14:03:58+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-73c108a53dfe",
-      "title": "Виходить з Києва курсом на Чабани",
-      "text": "Виходить з Києва курсом на Чабани ✈️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110888",
-      "publishedAt": "2026-12-16T14:03:19+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-3894a1390776",
-      "title": "Хотів, Чабани",
-      "text": "Хотів, Чабани",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35375",
-      "publishedAt": "2026-12-16T14:02:49+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-5b391d06f461",
-      "title": "Віта-Литовська",
-      "text": "Віта-Литовська",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35374",
-      "publishedAt": "2026-12-16T14:01:43+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-f477d082d5fa",
-      "title": "Південний!!",
-      "text": "Південний!!",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110887",
-      "publishedAt": "2026-12-16T14:01:13+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-b3751d697ad8",
-      "title": "Нижні сади",
-      "text": "Нижні сади",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35373",
-      "publishedAt": "2026-12-16T14:00:37+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-9b20764004ee",
-      "title": "Знижується",
-      "text": "Знижується",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35372",
-      "publishedAt": "2026-12-16T14:00:25+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-d6906b14fe82",
-      "title": "Над мостами літає",
-      "text": "Над мостами літає",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35371",
-      "publishedAt": "2026-12-16T13:59:59+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-ac2568be59a2",
-      "title": "На Поділ летить",
-      "text": "На Поділ летить",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35370",
-      "publishedAt": "2026-12-16T13:58:36+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-50574d2f3d45",
-      "title": "Маневрує над Правим берегом, всі уважно",
-      "text": "Маневрує над Правим берегом, всі уважно",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35369",
-      "publishedAt": "2026-12-16T13:58:15+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-13ddc3cd1b64",
-      "title": "Жуляни",
-      "text": "Жуляни",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35368",
-      "publishedAt": "2026-12-16T13:56:51+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-523735ec5070",
-      "title": "Совки",
-      "text": "Совки",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35367",
-      "publishedAt": "2026-12-16T13:56:29+00:00",
-      "importance": "normal"
     }
   ]
 }

@@ -1,9 +1,219 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-19T23:23:08.391882+00:00",
+  "fetchedAt": "2026-12-20T02:04:36.293945+00:00",
   "retentionDays": 3,
-  "count": 153,
+  "count": 171,
   "items": [
+    {
+      "id": "kyivinfo-5efae8d5b672",
+      "title": "✈️",
+      "text": "✈️ Київщина: БпЛА курсом на Трипілля БпЛА курсом на Тетіїв БпЛА курсом на Ставище",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111122",
+      "publishedAt": "2026-12-20T01:32:33+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-2ecc1cefe248",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ в Києві",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111121",
+      "publishedAt": "2026-12-20T01:16:57+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-0051c90ff395",
+      "title": "✈️",
+      "text": "✈️ ⚠️ Київщина: 2х БпЛА курсом на Переяслав БпЛА курсом на Цвіткове БпЛА курсом на Володарку БпЛА курсом на Сквиру БпЛА курсом на Наливайківку",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111120",
+      "publishedAt": "2026-12-20T01:06:02+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-612e8b4eaa12",
+      "title": "Бровари/ДВРЗ/Княжичі уважно по БПЛА",
+      "text": "Бровари/ДВРЗ/Княжичі уважно по БПЛА ✈️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111119",
+      "publishedAt": "2026-12-20T00:57:56+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-3d9447cf9c45",
+      "title": "✈️",
+      "text": "✈️ Київщина: БпЛА курсом на Козин БпЛА курсом на Білу Церкву БпЛА курсом на Гребінки БпЛА курсом на Володарку БпЛА курсом на Таращу БпЛА курсом на Наливайківку",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111118",
+      "publishedAt": "2026-12-20T00:46:43+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-9e27090c2df2",
+      "title": "Київ наразі без загроз",
+      "text": "Київ наразі без загроз",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35450",
+      "publishedAt": "2026-12-20T00:32:20+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-142933759cd1",
+      "title": "✈️",
+      "text": "✈️ Загалом: БпЛА курсом на Миронівку БпЛА курсом на Рокитне 2х БпЛА курсом на Таращу 3х БпЛА курсом на Білу Церкву БпЛА курсом на Боярку БпЛА курсом на Васильків",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111117",
+      "publishedAt": "2026-12-20T00:29:44+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-671a73e04147",
+      "title": "Боярка",
+      "text": "Боярка",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35449",
+      "publishedAt": "2026-12-20T00:27:51+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-8aafbf253116",
+      "title": "Гатне",
+      "text": "Гатне",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35448",
+      "publishedAt": "2026-12-20T00:26:02+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-8444fea3b3a5",
+      "title": "✈️",
+      "text": "✈️ БпЛА курсом на Чабани",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111116",
+      "publishedAt": "2026-12-20T00:24:46+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-028d88064a74",
+      "title": "Звичайний на Хотів",
+      "text": "Звичайний на Хотів",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35447",
+      "publishedAt": "2026-12-20T00:24:05+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-50c37006d52f",
+      "title": "✈️",
+      "text": "✈️ Київщина: 4х БпЛА курсом на Миронівку БпЛА курсом на Володарку БпЛА курсом на Таращу БпЛА курсом на Білу Церкву БпЛА курсом на Узин БпЛА курсом на Київ повз Козин БпЛА курсом на Васильків БпЛА курсом на Красятичі",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111115",
+      "publishedAt": "2026-12-20T00:19:53+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-e4e43ca4f867",
+      "title": "⚠️",
+      "text": "⚠️ ✈️ Київщина: БпЛА курсом на Переяслав БпЛА курсом на Миронівку 2х БпЛА курсом на Богуслав 2х БпЛА курсом на Кагарлик БпЛА курсом на Білу Церкву БпЛА курсом на Сквиру БпЛА курсом на Узин БпЛА курсом на Димер БпЛА курсом на Трипілля",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111114",
+      "publishedAt": "2026-12-20T00:03:39+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-50475cde01d7",
+      "title": "Київ наразі без загроз",
+      "text": "Київ наразі без загроз",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35446",
+      "publishedAt": "2026-12-19T23:56:25+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-53d32d8d6197",
+      "title": "На водосховище",
+      "text": "На водосховище",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35445",
+      "publishedAt": "2026-12-19T23:56:20+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-8f4330bcc82a",
+      "title": "✈️",
+      "text": "✈️ Загалом: БпЛА курсом на Переяслав БпЛА курсом на Бровари БпЛА курсом на Миронівку БпЛА курсом на Ставище БпЛА курсом на Рокитне",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111113",
+      "publishedAt": "2026-12-19T23:51:04+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-e02768617ab7",
+      "title": "Звичайна нікчема біля Броварів",
+      "text": "Звичайна нікчема біля Броварів",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35444",
+      "publishedAt": "2026-12-19T23:50:41+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-a89eaa8645b6",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень) Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111112",
+      "publishedAt": "2026-12-19T23:50:03+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-e55f860c9fb8",
+      "title": "✈️",
+      "text": "✈️ Київщина: БпЛА курсом на Велику Димерку 2х БпЛА курсом на Миронівку БпЛА курсом на Богуслав БпЛА курсом на Білу Церкву БпЛА курсом на Сквиру",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111111",
+      "publishedAt": "2026-12-19T23:44:48+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-23db8939828f",
+      "title": "✈️",
+      "text": "✈️ БпЛА курсом на Білу Церкву/Сквиру",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111110",
+      "publishedAt": "2026-12-19T23:35:37+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-0a1475671198",
+      "title": "✈️",
+      "text": "✈️ БпЛА курсом на Білу Церкву",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111109",
+      "publishedAt": "2026-12-19T23:27:44+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-1ac529b87ede",
       "title": "✈️",
@@ -1502,36 +1712,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/110919",
       "publishedAt": "2026-12-17T02:04:49+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-e892458c651f",
-      "title": "🟡",
-      "text": "🟡 Вишгородський /Броварський/Бучанський район — повітряна тривога, жовтий рівень Загроза по реактивних БПЛА Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110918",
-      "publishedAt": "2026-12-17T01:55:49+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-d5ff14d37ccb",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110917",
-      "publishedAt": "2026-12-17T00:26:40+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-6e5bbe21ed9e",
-      "title": "🟡",
-      "text": "🟡 Вишгородський/Броварський район — повітряна тривога, жовтий рівень Реактив з Чернігівщини Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110916",
-      "publishedAt": "2026-12-17T00:01:45+00:00",
       "importance": "red"
     }
   ]

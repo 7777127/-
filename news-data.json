@@ -1,9 +1,159 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-21T16:02:19.983463+00:00",
+  "fetchedAt": "2026-12-21T22:57:29.200707+00:00",
   "retentionDays": 3,
-  "count": 168,
+  "count": 155,
   "items": [
+    {
+      "id": "kyivnebo-7503d8276343",
+      "title": "Наразі без бойових вильотів ТУшок",
+      "text": "Наразі без бойових вильотів ТУшок",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35472",
+      "publishedAt": "2026-12-21T22:36:17+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-03f06dbf5b60",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111252",
+      "publishedAt": "2026-12-21T22:31:27+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-cbd41300b6ca",
+      "title": "✈️",
+      "text": "✈️ ⚠️ Реактивний БпЛА курсом на Білу Церкву",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111251",
+      "publishedAt": "2026-12-21T22:18:45+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-54d0147ab0cb",
+      "title": "✈️",
+      "text": "✈️ ⚠️ Реактивний БпЛА курсом на Білу Церкву",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111250",
+      "publishedAt": "2026-12-21T22:12:49+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-a6354e6e57f7",
+      "title": "🎄",
+      "text": "🎄 На Майдані Незалежності у Києві з’явився різдвяний дідух. Його встановили біля Головпоштамту спільними зусиллями містян, військових та волонтерів. Це вже друга така різдвяна інсталяція в центрі столиці. Урочисто відкрити дідух планують 24 грудня. 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111249",
+      "publishedAt": "2026-12-21T21:45:51+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-d67037ff9ab1",
+      "title": "ВИБУХИ",
+      "text": "ВИБУХИ 💥 на Київщині ✈️ Дорозвідка",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111248",
+      "publishedAt": "2026-12-21T21:30:40+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-41d7d9b741e1",
+      "title": "Реактивний тримає курс на/повз",
+      "text": "Реактивний тримає курс на/повз Узин/Білу Церкву",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111247",
+      "publishedAt": "2026-12-21T21:21:04+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-0f6ae2adc399",
+      "title": "🔴",
+      "text": "🔴 Реактивний БПЛА — на Кагарлик з Черкащини",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111246",
+      "publishedAt": "2026-12-21T21:18:30+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-72a0d8f365cf",
+      "title": "🟡",
+      "text": "🟡 Жовтий рівень тривоги • Бориспільський район (Київська обл.) • Броварський район (Київська обл.) • Обухівський район (Київська обл.) Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111245",
+      "publishedAt": "2026-12-21T21:16:56+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-989430cc52eb",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111244",
+      "publishedAt": "2026-12-21T21:16:45+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-c72b54c25b2a",
+      "title": "‼️",
+      "text": "‼️ Підозру отримали нардеп та столична забудовниця, які дали хабар у розмірі 83,75 млн. грн гривень заступнику керівника апарату Верховної Ради за отримання земельної ділянки під забудову Йдеться про народного депутата Дмитра Ісаєнка та забудовницю Владу Молчанову. 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111242",
+      "publishedAt": "2026-12-21T20:21:07+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-8cd0df737d29",
+      "title": "Висока загроза масованої атаки цієї ночі",
+      "text": "Висока загроза масованої атаки цієї ночі",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35471",
+      "publishedAt": "2026-12-21T20:13:18+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-98010a2e80a7",
+      "title": "🕺",
+      "text": "🕺 Обстановка в 36Тр Стопнули даже не на зупинці… ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111240",
+      "publishedAt": "2026-12-21T18:37:53+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-df76fb38bf9a",
+      "title": "ВДНГ, яка ж тут краса",
+      "text": "ВДНГ, яка ж тут краса 😍 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111230",
+      "publishedAt": "2026-12-21T17:45:25+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-0b53a6b4d377",
+      "title": "Висока загроза масованої атаки цієї ночі",
+      "text": "Висока загроза масованої атаки цієї ночі",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35470",
+      "publishedAt": "2026-12-21T16:33:49+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-11913531640e",
       "title": "⚡️",
@@ -1403,286 +1553,6 @@
       "url": "https://t.me/kievinfo_kyiv/111039",
       "publishedAt": "2026-12-18T23:04:14+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-7fd5bc8caf54",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111038",
-      "publishedAt": "2026-12-18T22:31:55+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-f072ed8e305f",
-      "title": "❗️",
-      "text": "❗️ Реактивний БпЛА на Фастів",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111037",
-      "publishedAt": "2026-12-18T22:28:34+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-cf2232e27c7d",
-      "title": "⚠️",
-      "text": "⚠️ ✈️ Біла Церква уважно По реактивному",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111036",
-      "publishedAt": "2026-12-18T22:23:52+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-0fe904825d6f",
-      "title": "✈️",
-      "text": "✈️ Дальше курсом на / повз Ржищів",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111035",
-      "publishedAt": "2026-12-18T22:21:00+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-d777bb53b703",
-      "title": "✈️",
-      "text": "✈️ Реактив на Яготин. Уважно",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111034",
-      "publishedAt": "2026-12-18T22:13:14+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-85a4b3ce0397",
-      "title": "✈️",
-      "text": "✈️ Реактив на Яготин. Уважно",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111033",
-      "publishedAt": "2026-12-18T22:09:06+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-ba80045e1b17",
-      "title": "🟡",
-      "text": "🟡 Бориспільський, Броварський район — повітряна тривога, жовтий рівень Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111032",
-      "publishedAt": "2026-12-18T22:04:59+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-28ad4d4b6839",
-      "title": "Відбій",
-      "text": "Відбій",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35427",
-      "publishedAt": "2026-12-18T21:48:18+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-e374adbfc01a",
-      "title": "❗️",
-      "text": "❗️ До понеділка висока загроза балістичних ударів для всіх населених пунктів з мостами через Дніпро – особливо уважними треба бути в Києві ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111030",
-      "publishedAt": "2026-12-18T21:29:22+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-c509e7634cdb",
-      "title": "Наразі все спокійно, очікуємо на відбої",
-      "text": "Наразі все спокійно, очікуємо на відбої",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35426",
-      "publishedAt": "2026-12-18T21:26:46+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-bab3908b2e3d",
-      "title": "❗️",
-      "text": "❗️ Ще ціль на Канів, під ударом ГЕС Ситуація з Черкащини 👉🏽 ТУТ",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111029",
-      "publishedAt": "2026-12-18T21:15:19+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-70da8e1602df",
-      "title": "Той самий курс",
-      "text": "Той самий курс",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35425",
-      "publishedAt": "2026-12-18T21:12:28+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-d6e129b22d04",
-      "title": "Ще ціль",
-      "text": "Ще ціль",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35424",
-      "publishedAt": "2026-12-18T21:12:22+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-26338df28570",
-      "title": "Наразі все чисто",
-      "text": "Наразі все чисто",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35423",
-      "publishedAt": "2026-12-18T21:08:33+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-5f3d6180c358",
-      "title": "Черкаси/Канів ракета",
-      "text": "Черкаси/Канів ракета 🚀 Ситуація з Черкащини 👉🏽 ТУТ",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111028",
-      "publishedAt": "2026-12-18T21:07:15+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-c7a2b878a505",
-      "title": "В бік Києва поки нічого не фіксується",
-      "text": "В бік Києва поки нічого не фіксується",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35422",
-      "publishedAt": "2026-12-18T21:07:06+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-b4ffadc68eea",
-      "title": "Канів",
-      "text": "Канів",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35421",
-      "publishedAt": "2026-12-18T21:06:48+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-366f6cb7bfda",
-      "title": "Київ увага також",
-      "text": "Київ увага також",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35420",
-      "publishedAt": "2026-12-18T21:05:35+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-984846a0e666",
-      "title": "Циркони схоже",
-      "text": "Циркони схоже",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35419",
-      "publishedAt": "2026-12-18T21:05:25+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-a247f879e5e2",
-      "title": "На Черкаси",
-      "text": "На Черкаси",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35418",
-      "publishedAt": "2026-12-18T21:05:19+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-724444683df3",
-      "title": "Ціль",
-      "text": "Ціль",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35417",
-      "publishedAt": "2026-12-18T21:04:49+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-5d64f5c20803",
-      "title": "Реагуємо",
-      "text": "Реагуємо",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35416",
-      "publishedAt": "2026-12-18T21:03:36+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-a3cd9f05ee67",
-      "title": "Загроза балістики з Брянська/Воронежа",
-      "text": "Загроза балістики з Брянська/Воронежа",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35415",
-      "publishedAt": "2026-12-18T21:03:31+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-a654148decab",
-      "title": "👀",
-      "text": "👀 Затопило Борщагівку на вулиці Махова,вода тече зі сторони Корольова ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111024",
-      "publishedAt": "2026-12-18T20:09:04+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-6c1b4e6494f9",
-      "title": "Кав’ярні та ресторани в Україні продають за безцінь — ціни на заклади впали в кілька разів,",
-      "text": "Кав’ярні та ресторани в Україні продають за безцінь — ціни на заклади впали в кілька разів, — Dіlo Якщо раніше невелику кав’ярню оцінювали у $20–25 тисяч, то тепер її можна придбати приблизно за $5 тисяч. Заклади площею 30–35 м² віддають майже за вартістю обладнання та меблів, а великі ресторани виставляють на продаж зі знижками 25–50%. 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111023",
-      "publishedAt": "2026-12-18T18:45:46+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-b5d1b29eff57",
-      "title": "Є попередження про можливий балістичний обстріл Києва/агломерації цієї ночі",
-      "text": "Є попередження про можливий балістичний обстріл Києва/агломерації цієї ночі",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35414",
-      "publishedAt": "2026-12-18T18:16:47+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-2ec4495c1c36",
-      "title": "👀",
-      "text": "👀 Затопило Борщагівку на вулиці Махова,вода тече зі сторони Корольова ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111018",
-      "publishedAt": "2026-12-18T17:53:33+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-d97ea09250da",
-      "title": "❗️",
-      "text": "❗️ Українцям масово блокують (!) рахунки навіть за звичайні перекази від рідних – а через те, що перевірки можуть тривати і пів року, люди втрачають доступ до всіх грошей на рахунку 5 переказів на загальну суму 4719 грн теж можуть стати приводом для блокування. Також був випадок, коли чоловік після п’яти переказів залишився без доступу до 63 187 грн на 221 день. Тепер українцям треба зберігати і квитанції, і договори, скриншоти листування та навіть мету витрат – адже банки можуть все це вимагати. Найгіршим моментом – є загроза блокування всього залишку на рахунку, а також є ризик потрапити в «чорний список» навіть до відкриття рахунку , алже банки обмінюються інформацією про підозрілих клієнтів. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111012",
-      "publishedAt": "2026-12-18T16:16:42+00:00",
-      "importance": "normal"
     }
   ]
 }

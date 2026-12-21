@@ -1,9 +1,29 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-21T00:47:38.808749+00:00",
+  "fetchedAt": "2026-12-21T06:29:45.367922+00:00",
   "retentionDays": 3,
-  "count": 190,
+  "count": 181,
   "items": [
+    {
+      "id": "kyivinfo-64927a49e4fe",
+      "title": "❗️",
+      "text": "❗️ Нагадуємо, відзавтра проїзд у комунальному транспорті Києва буде безкоштовним",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111205",
+      "publishedAt": "2026-12-21T06:09:33+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivinfo-dc8598867b66",
+      "title": "💡",
+      "text": "💡 ОНОВЛЕНИЙ графік на сьогодні Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111204",
+      "publishedAt": "2026-12-21T05:41:05+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-f938ffc1358c",
       "title": "👍",
@@ -1793,116 +1813,6 @@
       "url": "https://t.me/kievinfo_kyiv/110987",
       "publishedAt": "2026-12-18T10:04:47+00:00",
       "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-0000ba80ed37",
-      "title": "Житомирська траса, обстановка, день другий…",
-      "text": "Житомирська траса, обстановка, день другий… 😕 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110977",
-      "publishedAt": "2026-12-18T06:28:46+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-784fd4774e10",
-      "title": "Київ поки без загроз",
-      "text": "Київ поки без загроз",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35405",
-      "publishedAt": "2026-12-18T06:04:16+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-a73f2d9cf9d0",
-      "title": "2 на Бориспіль",
-      "text": "2 на Бориспіль",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35404",
-      "publishedAt": "2026-12-18T06:01:18+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-1bfcf3f54d38",
-      "title": "1 Бортничі",
-      "text": "1 Бортничі",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35403",
-      "publishedAt": "2026-12-18T05:59:28+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-d9f9ae5375fa",
-      "title": "Обстановка на зараз",
-      "text": "Обстановка на зараз ✈️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110973",
-      "publishedAt": "2026-12-18T05:57:04+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-acf3bfffac87",
-      "title": "1 на Бориспіль",
-      "text": "1 на Бориспіль",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35402",
-      "publishedAt": "2026-12-18T05:51:13+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-94d77744a1e9",
-      "title": "Ще 1 в бік Броварів",
-      "text": "Ще 1 в бік Броварів",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35401",
-      "publishedAt": "2026-12-18T05:50:09+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-2c87601a5a10",
-      "title": "Реактивний біля Броварів",
-      "text": "Реактивний біля Броварів",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35400",
-      "publishedAt": "2026-12-18T05:45:40+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-bfef39f027f3",
-      "title": "🔥",
-      "text": "🔥 У Шевченківському районі вогнеборці ліквідували пожежу в складському приміщенні 18 грудня о 05:20 надійшло повідомлення про пожежу на проспекті Берестейському. Горіла одноповерхова складська споруда. Пожежу ліквідували о 06:26 на площі 200 кв. м. На щастя, жертв чи постраждалих немає. Причину виникнення пожежі встановлюватимуть правоохоронці. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110966",
-      "publishedAt": "2026-12-18T05:45:11+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-434888dba4df",
-      "title": "💥",
-      "text": "💥 👀 Якась ПОЖЕЖА в районі Довженко/Шулявки. Не приліт ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110962",
-      "publishedAt": "2026-12-18T04:36:20+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-2c9f60dc72f4",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/110955",
-      "publishedAt": "2026-12-18T01:42:15+00:00",
-      "importance": "red"
     }
   ]
 }

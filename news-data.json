@@ -1,9 +1,49 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-21T22:57:29.200707+00:00",
+  "fetchedAt": "2026-12-22T03:44:00.217020+00:00",
   "retentionDays": 3,
-  "count": 155,
+  "count": 152,
   "items": [
+    {
+      "id": "kyivinfo-fcfd1f3e21f9",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111256",
+      "publishedAt": "2026-12-21T23:25:05+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-88885804db1c",
+      "title": "⚠️",
+      "text": "⚠️ ✈️ Реактив на Узин/Білу Церкву",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111255",
+      "publishedAt": "2026-12-21T23:18:50+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-4f7bd95ac674",
+      "title": "⚠️",
+      "text": "⚠️ ✈️ Реактив на Узин/Білу Церкву",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111254",
+      "publishedAt": "2026-12-21T23:14:02+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-2bb0e0d1e4bf",
+      "title": "🟡",
+      "text": "🟡 Бориспільський район — повітряна тривога, жовтий рівень Реактив з Чернігівщини Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111253",
+      "publishedAt": "2026-12-21T22:58:22+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivnebo-7503d8276343",
       "title": "Наразі без бойових вильотів ТУшок",
@@ -1482,76 +1522,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/111046",
       "publishedAt": "2026-12-19T03:44:57+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-ed83ae13fece",
-      "title": "✈️",
-      "text": "✈️ Київщина: Реактивний БпЛА курсом на Чорнобиль з Чернігівщини Реактивний БпЛА курсом на Сквиру",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111045",
-      "publishedAt": "2026-12-19T03:21:36+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-17b8167c56dd",
-      "title": "⚡️",
-      "text": "⚡️ графік відключень на сьогодні для Київщини станом на 05:06, – ДТЕК. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111044",
-      "publishedAt": "2026-12-19T03:15:00+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-0af632b47ebe",
-      "title": "🟡",
-      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Реактивні з Чернігівщини Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111043",
-      "publishedAt": "2026-12-19T01:36:39+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-19cf77a7be5a",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111042",
-      "publishedAt": "2026-12-19T00:39:09+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-f282d05b7e3c",
-      "title": "🟡",
-      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Реактив з Чернігівщини Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111041",
-      "publishedAt": "2026-12-18T23:59:27+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-61bbab93fe18",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111040",
-      "publishedAt": "2026-12-18T23:39:54+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-cdcf354fcc25",
-      "title": "🟡",
-      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Загроза по БпЛА Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111039",
-      "publishedAt": "2026-12-18T23:04:14+00:00",
       "importance": "red"
     }
   ]

@@ -1,9 +1,29 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-25T00:58:45.781848+00:00",
+  "fetchedAt": "2026-12-25T07:34:30.073873+00:00",
   "retentionDays": 3,
   "count": 213,
   "items": [
+    {
+      "id": "kyivinfo-0fc6e5da5c2f",
+      "title": "💡",
+      "text": "💡 ❗️ Кияни повідомляють про різкі стрибки напруги в електромережі Якщо помітили перепади напруги, від’єднайте електроприлади від мережі, щоб уберегти техніку від пошкодження. 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111640",
+      "publishedAt": "2026-12-25T07:06:06+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivinfo-74592610649d",
+      "title": "🎄",
+      "text": "🎄 З Різдвом Христовим! Нехай це світле свято наповнить ваш дім теплом, любов’ю та затишком. Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111639",
+      "publishedAt": "2026-12-25T06:08:59+00:00",
+      "importance": "orange"
+    },
     {
       "id": "kyivinfo-fc0f2f7c99bd",
       "title": "❗️",
@@ -2112,26 +2132,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/111265",
       "publishedAt": "2026-12-22T08:50:15+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-590a38eb4a79",
-      "title": "❤️‍🩹",
-      "text": "❤️‍🩹 Попри війну і біль в серцях, в Києві наживо лунає «Щедрик» на центральному вокзалі. Чарівно 😑 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111258",
-      "publishedAt": "2026-12-22T07:13:57+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-935d27b9d6d2",
-      "title": "⚡️",
-      "text": "⚡️ графік відключень для Київщини станом на 05:42 , – ДТЕК. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111257",
-      "publishedAt": "2026-12-22T03:47:36+00:00",
       "importance": "normal"
     }
   ]

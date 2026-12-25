@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-24T20:52:42.799638+00:00",
+  "fetchedAt": "2026-12-25T00:58:45.781848+00:00",
   "retentionDays": 3,
-  "count": 227,
+  "count": 213,
   "items": [
     {
       "id": "kyivinfo-fc0f2f7c99bd",
@@ -2133,146 +2133,6 @@
       "url": "https://t.me/kievinfo_kyiv/111257",
       "publishedAt": "2026-12-22T03:47:36+00:00",
       "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-fcfd1f3e21f9",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111256",
-      "publishedAt": "2026-12-21T23:25:05+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-88885804db1c",
-      "title": "⚠️",
-      "text": "⚠️ ✈️ Реактив на Узин/Білу Церкву",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111255",
-      "publishedAt": "2026-12-21T23:18:50+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-4f7bd95ac674",
-      "title": "⚠️",
-      "text": "⚠️ ✈️ Реактив на Узин/Білу Церкву",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111254",
-      "publishedAt": "2026-12-21T23:14:02+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-2bb0e0d1e4bf",
-      "title": "🟡",
-      "text": "🟡 Бориспільський район — повітряна тривога, жовтий рівень Реактив з Чернігівщини Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111253",
-      "publishedAt": "2026-12-21T22:58:22+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-7503d8276343",
-      "title": "Наразі без бойових вильотів ТУшок",
-      "text": "Наразі без бойових вильотів ТУшок",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35472",
-      "publishedAt": "2026-12-21T22:36:17+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-03f06dbf5b60",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111252",
-      "publishedAt": "2026-12-21T22:31:27+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-cbd41300b6ca",
-      "title": "✈️",
-      "text": "✈️ ⚠️ Реактивний БпЛА курсом на Білу Церкву",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111251",
-      "publishedAt": "2026-12-21T22:18:45+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-54d0147ab0cb",
-      "title": "✈️",
-      "text": "✈️ ⚠️ Реактивний БпЛА курсом на Білу Церкву",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111250",
-      "publishedAt": "2026-12-21T22:12:49+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-a6354e6e57f7",
-      "title": "🎄",
-      "text": "🎄 На Майдані Незалежності у Києві з’явився різдвяний дідух. Його встановили біля Головпоштамту спільними зусиллями містян, військових та волонтерів. Це вже друга така різдвяна інсталяція в центрі столиці. Урочисто відкрити дідух планують 24 грудня. 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111249",
-      "publishedAt": "2026-12-21T21:45:51+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-d67037ff9ab1",
-      "title": "ВИБУХИ",
-      "text": "ВИБУХИ 💥 на Київщині ✈️ Дорозвідка",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111248",
-      "publishedAt": "2026-12-21T21:30:40+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-41d7d9b741e1",
-      "title": "Реактивний тримає курс на/повз",
-      "text": "Реактивний тримає курс на/повз Узин/Білу Церкву",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111247",
-      "publishedAt": "2026-12-21T21:21:04+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-0f6ae2adc399",
-      "title": "🔴",
-      "text": "🔴 Реактивний БПЛА — на Кагарлик з Черкащини",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111246",
-      "publishedAt": "2026-12-21T21:18:30+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-72a0d8f365cf",
-      "title": "🟡",
-      "text": "🟡 Жовтий рівень тривоги • Бориспільський район (Київська обл.) • Броварський район (Київська обл.) • Обухівський район (Київська обл.) Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111245",
-      "publishedAt": "2026-12-21T21:16:56+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-989430cc52eb",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111244",
-      "publishedAt": "2026-12-21T21:16:45+00:00",
-      "importance": "red"
     }
   ]
 }

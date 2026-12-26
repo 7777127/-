@@ -1,18 +1,78 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-26T00:30:04.155490+00:00",
+  "fetchedAt": "2026-12-26T06:32:10.849451+00:00",
   "retentionDays": 3,
-  "count": 167,
+  "count": 161,
   "items": [
+    {
+      "id": "kyivinfo-b8000deae4d7",
+      "title": "🗓",
+      "text": "🗓 День нитіка ( скиглія ) — відзначають сьогодні 😁 ⏩ ти знаєш кого варто сьогодні привітати. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111710",
+      "publishedAt": "2026-12-26T06:17:56+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-404caacb968a",
+      "title": "❗️",
+      "text": "❗️ Внаслідок удару по обʼєкту інфраструктури відсутнє водопостачання на лівому та частині правого берега. Фахівці працюють, щоб відновити постачання води киянам - Кличко ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111706",
+      "publishedAt": "2026-12-26T02:33:27+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-d284518e0b7b",
+      "title": "🇺🇦",
+      "text": "🇺🇦 🇺🇦 🇺🇦 Наразі відомо по 11 постраждалих внаслідок ворожої атаки - КМВА ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111704",
+      "publishedAt": "2026-12-26T02:30:57+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-75f8ea61f6f7",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111702",
+      "publishedAt": "2026-12-26T00:50:05+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-9a43fd76156f",
+      "title": "Відбій",
+      "text": "Відбій",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35799",
+      "publishedAt": "2026-12-26T00:47:11+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-812312b89ddc",
+      "title": "Очікуємо на відбої у найближчі 15 хвилин",
+      "text": "Очікуємо на відбої у найближчі 15 хвилин",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35798",
+      "publishedAt": "2026-12-26T00:42:47+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-7eb1b33d773f",
       "title": "Все горить: момент влучання",
-      "text": "Все горить: момент влучання 🤯 💥 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "text": "Все горить: момент влучання 🤯 💥 🇺🇦 🇺🇦 🇺🇦 За попередньою інформацією, у Деснянському районі внаслідок ворожої атаки пошкоджено 5-поверховий житловий будинок. Upd: По балістиці відбій ✈️ ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
       "source": "Київ ІНФО",
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/111701",
       "publishedAt": "2026-12-26T00:19:01+00:00",
-      "importance": "normal"
+      "importance": "orange"
     },
     {
       "id": "kyivinfo-5ce11f4960f6",
@@ -1553,126 +1613,6 @@
       "url": "https://t.me/kievinfo_kyiv/111477",
       "publishedAt": "2026-12-23T07:48:29+00:00",
       "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-3b65749465fe",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111432",
-      "publishedAt": "2026-12-23T02:21:07+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-64068b1dfdeb",
-      "title": "❗️",
-      "text": "❗️ Реактивний на Білу Церкву. Уважно",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111431",
-      "publishedAt": "2026-12-23T02:16:25+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-2791a6288e9a",
-      "title": "❗️",
-      "text": "❗️ Реактивний на Білу Церкву. Уважно",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111430",
-      "publishedAt": "2026-12-23T02:03:23+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-237c3b4ba14a",
-      "title": "🟡",
-      "text": "🟡 Білоцерківський район — повітряна тривога, жовтий рівень Загроза по реактивних з Черкащини Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111429",
-      "publishedAt": "2026-12-23T01:58:23+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-30098c3fd5cb",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111428",
-      "publishedAt": "2026-12-23T01:20:32+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-0c9eb526bcbe",
-      "title": "Відбій",
-      "text": "Відбій",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35651",
-      "publishedAt": "2026-12-23T01:20:20+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-5803256f2d7b",
-      "title": "‼️",
-      "text": "‼️ Цілі з Курщини!! Уважно Загроза БАЛІСТИКИ ‼️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111427",
-      "publishedAt": "2026-12-23T01:01:31+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-0d976442242d",
-      "title": "Перестали фіксуватися",
-      "text": "Перестали фіксуватися",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35650",
-      "publishedAt": "2026-12-23T01:00:47+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-21a87a4260bf",
-      "title": "Цілі з Курської",
-      "text": "Цілі з Курської",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35649",
-      "publishedAt": "2026-12-23T01:00:21+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-401545dda268",
-      "title": "‼️",
-      "text": "‼️ Цілі з Курщини!! Уважно Загроза БАЛІСТИКИ ‼️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111426",
-      "publishedAt": "2026-12-23T00:59:59+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-eb7e684ff17c",
-      "title": "⚠️",
-      "text": "⚠️ ❗️ УВАГА! ПОВІТРЯНА ТРИВОГА! Всі в УКРИТТЯ! Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111425",
-      "publishedAt": "2026-12-23T00:59:44+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-df332f79bb25",
-      "title": "Моменти ударів по Києву",
-      "text": "Моменти ударів по Києву",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111424",
-      "publishedAt": "2026-12-23T00:38:01+00:00",
-      "importance": "red"
     }
   ]
 }

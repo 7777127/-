@@ -1,9 +1,409 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-25T20:32:12.527098+00:00",
+  "fetchedAt": "2026-12-26T00:30:04.155490+00:00",
   "retentionDays": 3,
-  "count": 183,
+  "count": 167,
   "items": [
+    {
+      "id": "kyivinfo-7eb1b33d773f",
+      "title": "Все горить: момент влучання",
+      "text": "Все горить: момент влучання 🤯 💥 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111701",
+      "publishedAt": "2026-12-26T00:19:01+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-5ce11f4960f6",
+      "title": "✈️",
+      "text": "✈️ Чисто. До відбою обережно! ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111700",
+      "publishedAt": "2026-12-26T00:15:47+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-4c008ce22a44",
+      "title": "Поки все, почули",
+      "text": "Поки все, почули",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35797",
+      "publishedAt": "2026-12-26T00:15:02+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-7ff29815bd8b",
+      "title": "🚀",
+      "text": "🚀 ❗️ 6х РАКЕТ НА КИЇВ",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111698",
+      "publishedAt": "2026-12-26T00:14:16+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-2e23b2f93680",
+      "title": "😱",
+      "text": "😱 Потужні ВИБУХИ 💥 В КИЄВІ ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111697",
+      "publishedAt": "2026-12-26T00:14:11+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-c1de2ecd2631",
+      "title": "Падають",
+      "text": "Падають",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35796",
+      "publishedAt": "2026-12-26T00:13:13+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-367f63c33533",
+      "title": "🚀",
+      "text": "🚀 ❗️ 6х РАКЕТ НА КИЇВ",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111696",
+      "publishedAt": "2026-12-26T00:12:49+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-2801aa8f38a8",
+      "title": "8 цілей",
+      "text": "8 цілей",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35795",
+      "publishedAt": "2026-12-26T00:12:35+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-6fe3aec6c53b",
+      "title": "Підлітають",
+      "text": "Підлітають",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35794",
+      "publishedAt": "2026-12-26T00:12:32+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-9e491723ed1b",
+      "title": "4 цілі",
+      "text": "4 цілі",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35793",
+      "publishedAt": "2026-12-26T00:12:11+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-5ec59a766974",
+      "title": "З Брянська",
+      "text": "З Брянська",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35792",
+      "publishedAt": "2026-12-26T00:12:05+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-f17fa9f81b4d",
+      "title": "❗️",
+      "text": "❗️ Загроза БАЛІСТИКИ",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111695",
+      "publishedAt": "2026-12-26T00:12:02+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-3b6d28f16581",
+      "title": "🔴",
+      "text": "🔴 🔴 🔴 ❗️ БАЛІСТИКА НА КИЇВ 🚀 в укриття! ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111694",
+      "publishedAt": "2026-12-26T00:11:55+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-49924af1e862",
+      "title": "Декілька цілей",
+      "text": "Декілька цілей",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35791",
+      "publishedAt": "2026-12-26T00:11:54+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-52496d2eb232",
+      "title": "На Київ",
+      "text": "На Київ",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35790",
+      "publishedAt": "2026-12-26T00:11:39+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-00e0fb4b28ab",
+      "title": "❗️",
+      "text": "❗️ Загроза БАЛІСТИКИ",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111693",
+      "publishedAt": "2026-12-26T00:11:36+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-6da1bf348820",
+      "title": "Ціль",
+      "text": "Ціль",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35789",
+      "publishedAt": "2026-12-26T00:11:36+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-b988ff355334",
+      "title": "⚠️",
+      "text": "⚠️ ❗️ КИЇВ та ОБЛАСТЬ ТРИВОГА. В укриття!",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111692",
+      "publishedAt": "2026-12-26T00:11:24+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-37e2ba26a4b9",
+      "title": "Загроза балістики",
+      "text": "Загроза балістики",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35788",
+      "publishedAt": "2026-12-26T00:11:03+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-e45e6e8f1fdf",
+      "title": "‼️",
+      "text": "‼️ Ось такий ПЗДЦ на лівому березі Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111691",
+      "publishedAt": "2026-12-25T23:02:01+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-8bf80715c04b",
+      "title": "🟡",
+      "text": "🟡 Жовтий рівень тривоги • Броварський район (Київська обл.) • Бучанський район (Київська обл.) Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111690",
+      "publishedAt": "2026-12-25T23:00:00+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-202fc94ac9bb",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111689",
+      "publishedAt": "2026-12-25T22:55:57+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-0c0ea367a6a8",
+      "title": "Відбій по балістиці",
+      "text": "Відбій по балістиці",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35787",
+      "publishedAt": "2026-12-25T22:52:54+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-6064a29a06fc",
+      "title": "Наразі все спокійно, кілька реактивних повз північ області на Житомирщину",
+      "text": "Наразі все спокійно, кілька реактивних повз північ області на Житомирщину",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35786",
+      "publishedAt": "2026-12-25T22:28:46+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-18bdfc7f4dbb",
+      "title": "😱",
+      "text": "😱 ВИБУХИ 💥 В КИЄВІ ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111688",
+      "publishedAt": "2026-12-25T22:26:07+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-ae87ca4c0a4f",
+      "title": "😓",
+      "text": "😓 Мінус світло ( в кого було), русня по ньому б’є",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111687",
+      "publishedAt": "2026-12-25T22:19:37+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivinfo-9a130c2ed307",
+      "title": "😱",
+      "text": "😱 ВИБУХИ 💥 В КИЄВІ ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111686",
+      "publishedAt": "2026-12-25T22:17:38+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-8bd8936392df",
+      "title": "Все, поки чисто",
+      "text": "Все, поки чисто",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35785",
+      "publishedAt": "2026-12-25T22:17:20+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-0d012c508b4c",
+      "title": "Лівий берег ховайтеся! Дарниця терміново в укриття!",
+      "text": "Лівий берег ховайтеся! Дарниця терміново в укриття!",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111685",
+      "publishedAt": "2026-12-25T22:16:09+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivnebo-bb60ed48c97f",
+      "title": "Підлітає",
+      "text": "Підлітає",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35784",
+      "publishedAt": "2026-12-25T22:16:05+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-dafee72c995d",
+      "title": "Бровари, Київ - готовність",
+      "text": "Бровари, Київ - готовність",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35783",
+      "publishedAt": "2026-12-25T22:15:14+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-2e79b68f8ccd",
+      "title": "2х РАКЕТИ НА КИЇВ",
+      "text": "2х РАКЕТИ НА КИЇВ 🚀 🚀 ⚠️ ⚠️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111684",
+      "publishedAt": "2026-12-25T22:14:10+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-078a83504fd4",
+      "title": "🚀",
+      "text": "🚀 ⁉️ Теж Циркон, тим самим курсом на Київ",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111683",
+      "publishedAt": "2026-12-25T22:13:45+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-539842519674",
+      "title": "Також в бік Києва",
+      "text": "Також в бік Києва",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35782",
+      "publishedAt": "2026-12-25T22:13:16+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-3fa8fd068ba0",
+      "title": "Ще РАКЕТИ на Київ",
+      "text": "Ще РАКЕТИ на Київ ❗️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111681",
+      "publishedAt": "2026-12-25T22:13:04+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-33240dfd7e9d",
+      "title": "Ще ціль",
+      "text": "Ще ціль",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35781",
+      "publishedAt": "2026-12-25T22:12:39+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-b32dab60e9a6",
+      "title": "❗️",
+      "text": "❗️ Під атакою енергетичні об’єкти. Є перебої зі світлом 💡 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111680",
+      "publishedAt": "2026-12-25T22:10:17+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivnebo-6b3d2d1b9b8f",
+      "title": "Наразі все чисто",
+      "text": "Наразі все чисто",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35780",
+      "publishedAt": "2026-12-25T22:08:55+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-78342e94ec93",
+      "title": "Почули",
+      "text": "Почули",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35779",
+      "publishedAt": "2026-12-25T22:08:34+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-f4dd17f968ae",
+      "title": "Бровари, Київ - підлітають",
+      "text": "Бровари, Київ - підлітають",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35778",
+      "publishedAt": "2026-12-25T22:07:22+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-2f06dcc187eb",
       "title": "🚘",
@@ -1272,566 +1672,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/111424",
       "publishedAt": "2026-12-23T00:38:01+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-3bc9364bea8e",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111423",
-      "publishedAt": "2026-12-23T00:29:57+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-92f30c303a6f",
-      "title": "Зліт бортів Ту-160 з аеродрому Українка",
-      "text": "Зліт бортів Ту-160 з аеродрому Українка",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35648",
-      "publishedAt": "2026-12-23T00:21:02+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-aec7110e628d",
-      "title": "Працює вороже ППО",
-      "text": "Працює вороже ППО",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35647",
-      "publishedAt": "2026-12-23T00:08:26+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-5bcb5c3e94ab",
-      "title": "❗️",
-      "text": "❗️ Знову загроза БАЛІСТИКИ",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111422",
-      "publishedAt": "2026-12-23T00:05:47+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-10a4e598f0d3",
-      "title": "Загроза балістики з Брянська",
-      "text": "Загроза балістики з Брянська",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35646",
-      "publishedAt": "2026-12-23T00:05:28+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-a27ed0a3113e",
-      "title": "⚠️",
-      "text": "⚠️ ❗️ КИЇВ та ОБЛАСТЬ ТРИВОГА. В укриття! Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111421",
-      "publishedAt": "2026-12-23T00:05:14+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-7e14b84b967f",
-      "title": "💥",
-      "text": "💥 москва під атакою «добрих дронів»: в столиці рф оголошено тривогу , — мер Сергій Собянін Що там у раші 🇷🇺 насправді відбувається ? - Читайте тут Більше кадрів ударів 💥 по рф на - Раша Тудей 💥",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111420",
-      "publishedAt": "2026-12-23T00:02:01+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-42978ecf012f",
-      "title": "Відбій",
-      "text": "Відбій",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35645",
-      "publishedAt": "2026-12-22T23:45:48+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-c0b772eb706c",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111419",
-      "publishedAt": "2026-12-22T23:45:34+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-12ce0f36f7bf",
-      "title": "Працює вороже ППО",
-      "text": "Працює вороже ППО",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35644",
-      "publishedAt": "2026-12-22T23:28:53+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-55e4a210d524",
-      "title": "❗️",
-      "text": "❗️ Одна людина загинула, щонайменше 11 постраждали внаслідок масованої ракетної атаки на Київ, повідомляють у ДСНС У Святошинському районі спалахнула квартира, а в пʼятиповерхівці зруйновано з третього по пʼятий поверхи. За іншою адресою пошкоджено територію навчального закладу. В Оболонському районі зруйновано приватні житлові будинки, ще за однією адресою снаряд упав на проїжджу частину. У Солом’янському районі пошкоджено девʼятиповерхівку, де з заблокованої квартири деблокували людей, а також частково зруйновано пʼятиповерхівку. У Дніпровському районі сталося загоряння на території СТО. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111414",
-      "publishedAt": "2026-12-22T23:27:44+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-c1fcfee01602",
-      "title": "‼️",
-      "text": "‼️ Загроза БАЛІСТИКИ",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111413",
-      "publishedAt": "2026-12-22T23:25:58+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-bbcd6929dbdd",
-      "title": "Загроза балістики з Брянська",
-      "text": "Загроза балістики з Брянська",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35643",
-      "publishedAt": "2026-12-22T23:25:51+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-1929d807cc06",
-      "title": "Зліт 5 бортів Ту-160 з аеродрому Українка",
-      "text": "Зліт 5 бортів Ту-160 з аеродрому Українка",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35642",
-      "publishedAt": "2026-12-22T23:06:30+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-0e218cb341a7",
-      "title": "Ракети Х-101 з ТУшок очікуємо вранці, куди полетять — будемо дивитися по факту.",
-      "text": "Ракети Х-101 з ТУшок очікуємо вранці, куди полетять — будемо дивитися по факту.",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35641",
-      "publishedAt": "2026-12-22T22:56:52+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-63eeda6e0fb8",
-      "title": "Відбій по балістиці",
-      "text": "Відбій по балістиці",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35640",
-      "publishedAt": "2026-12-22T22:56:06+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-ddb9a0bac492",
-      "title": "🤯",
-      "text": "🤯 ❗️ Хрещатик ПОТУХ: момент повного блекауту в центрі столиці 💧 💡 Все про світло і воду у Києві та області читайте тут @kyivsvitlo_dtek Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111406",
-      "publishedAt": "2026-12-22T22:19:28+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-48011850ed49",
-      "title": "⚠️",
-      "text": "⚠️ Екстрені відключення у Києві, а також Броварському і Бориспільському районах , — ДТЕК 💧 💡 Все про світло і воду у Києві та області читайте тут @kyivsvitlo_dtek Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111405",
-      "publishedAt": "2026-12-22T22:14:20+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivnebo-eeac7f9af0cd",
-      "title": "Поки все спокійно, якщо нічого не зміниться, мають дати відбої",
-      "text": "Поки все спокійно, якщо нічого не зміниться, мають дати відбої",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35639",
-      "publishedAt": "2026-12-22T22:11:10+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-7f03368da999",
-      "title": "🤬",
-      "text": "🤬 ❗️ Окрім енергетики також пішли удари вже по мостам столиці Наразі пʼятеро постраждалих у Києві. Чотирьох поранених медики госпіталізували. 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111404",
-      "publishedAt": "2026-12-22T22:06:36+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-259be5d31392",
-      "title": "Перші кадри зруйнованих будинків в Києві",
-      "text": "Перші кадри зруйнованих будинків в Києві 🤬 😰 У Святошинському районі руйнування на рівні 3-5 поверхів 5-поверхового житлового будинку. За попередньою інформацією, в дворі виявили тіло загиблої людини. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111403",
-      "publishedAt": "2026-12-22T22:00:02+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-db50e7dddf46",
-      "title": "💥",
-      "text": "💥 💥 Ще Вибухи у Києві. На цю секунду чисто ✈️ ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111402",
-      "publishedAt": "2026-12-22T21:58:03+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-0576d7947053",
-      "title": "Цілі з Криму не до нас",
-      "text": "Цілі з Криму не до нас",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35637",
-      "publishedAt": "2026-12-22T21:57:58+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-2e89ecba123e",
-      "title": "Все, наразі чисто",
-      "text": "Все, наразі чисто",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35636",
-      "publishedAt": "2026-12-22T21:57:48+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-c047fed46048",
-      "title": "Осокорки",
-      "text": "Осокорки Воскресенка",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111401",
-      "publishedAt": "2026-12-22T21:57:00+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-61503f1b86e6",
-      "title": "🚀",
-      "text": "🚀 🚀 🚀 Лівий берег ⚠️ ⚠️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111400",
-      "publishedAt": "2026-12-22T21:56:37+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-a3ee1f0c2dfc",
-      "title": "+ ще загроза з Брянська",
-      "text": "+ ще загроза з Брянська",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35635",
-      "publishedAt": "2026-12-22T21:56:18+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-bec75ef00ddf",
-      "title": "Підлітають",
-      "text": "Підлітають",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35634",
-      "publishedAt": "2026-12-22T21:55:29+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-77606f4ef5ef",
-      "title": "Циркони",
-      "text": "Циркони",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35633",
-      "publishedAt": "2026-12-22T21:53:23+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-e4b2c9565218",
-      "title": "2 точно",
-      "text": "2 точно",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35632",
-      "publishedAt": "2026-12-22T21:53:16+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-886c31ee04f7",
-      "title": "ЩЕ РАКЕТИ",
-      "text": "ЩЕ РАКЕТИ ⚠️ ⚠️ ⚠️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111399",
-      "publishedAt": "2026-12-22T21:52:54+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-128bbcb11d2c",
-      "title": "Ще цілі",
-      "text": "Ще цілі",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35631",
-      "publishedAt": "2026-12-22T21:52:26+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-48fa50ddc8e3",
-      "title": "💥",
-      "text": "💥 💥 Вибухи у Києві. На цю секунду чисто ✈️ ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111398",
-      "publishedAt": "2026-12-22T21:48:16+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-f58c25d03f21",
-      "title": "Все, поки нічого не фіксується",
-      "text": "Все, поки нічого не фіксується",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35629",
-      "publishedAt": "2026-12-22T21:47:49+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-64cb0c700270",
-      "title": "Походу на мости",
-      "text": "Походу на мости ⚠️ ⚠️ Центр, Правий увага!!",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111397",
-      "publishedAt": "2026-12-22T21:47:36+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-a40442081728",
-      "title": "Лівий берег",
-      "text": "Лівий берег ⚠️ ⚠️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111396",
-      "publishedAt": "2026-12-22T21:46:51+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-92d04e70768f",
-      "title": "Підлітають",
-      "text": "Підлітають",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35628",
-      "publishedAt": "2026-12-22T21:46:39+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-de8936eef4c5",
-      "title": "ПАДАЮТЬ Бровари, Троя, Дарниця",
-      "text": "ПАДАЮТЬ Бровари, Троя, Дарниця ⚠️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111395",
-      "publishedAt": "2026-12-22T21:46:27+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-34524a010eaa",
-      "title": "2 точно",
-      "text": "2 точно",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35627",
-      "publishedAt": "2026-12-22T21:45:21+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-b7e0acc45858",
-      "title": "ЩЕ РАКЕТИ через Сумщину",
-      "text": "ЩЕ РАКЕТИ через Сумщину ⚠️ ⚠️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111394",
-      "publishedAt": "2026-12-22T21:45:07+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-ddd3ee01a0f7",
-      "title": "В наш бік",
-      "text": "В наш бік",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35626",
-      "publishedAt": "2026-12-22T21:44:19+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-2727919de2c1",
-      "title": "Схоже також Циркони",
-      "text": "Схоже також Циркони",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35625",
-      "publishedAt": "2026-12-22T21:44:09+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-a49c5edbedea",
-      "title": "ЩЕ РАКЕТИ через Сумщину",
-      "text": "ЩЕ РАКЕТИ через Сумщину ⚠️ ⚠️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111393",
-      "publishedAt": "2026-12-22T21:43:22+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-39dd7112c99d",
-      "title": "Цілі",
-      "text": "Цілі",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35624",
-      "publishedAt": "2026-12-22T21:42:44+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-75fd07a2ed53",
-      "title": "🚀",
-      "text": "🚀 🚀 4х РАКЕТИ Х-22 на Київ! Ці ракети дуже НЕ точні… в укриття!",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111392",
-      "publishedAt": "2026-12-22T21:41:43+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-3f9700d7adb7",
-      "title": "+ загроза балістики з Воронежа",
-      "text": "+ загроза балістики з Воронежа",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35623",
-      "publishedAt": "2026-12-22T21:41:30+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-d608081f24bd",
-      "title": "Цей залп теж впав… теж по енергетиці походу… Дорозвідка",
-      "text": "Цей залп теж впав… теж по енергетиці походу… Дорозвідка ✈️ 👀 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111391",
-      "publishedAt": "2026-12-22T21:38:16+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-f401aa2d68c8",
-      "title": "Все, поки нічого не фіксується",
-      "text": "Все, поки нічого не фіксується",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35622",
-      "publishedAt": "2026-12-22T21:38:06+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-15d72de107fd",
-      "title": "🚀",
-      "text": "🚀 🚀 4х РАКЕТИ Х-22 на Київ! Ці ракети дуже НЕ точні… в укриття!",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111390",
-      "publishedAt": "2026-12-22T21:37:11+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-071f06a44665",
-      "title": "Падають по черзі",
-      "text": "Падають по черзі",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35621",
-      "publishedAt": "2026-12-22T21:36:23+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-e1ac457ec828",
-      "title": "🚀",
-      "text": "🚀 🚀 РАКЕТИ Х-22 з Брянської в напрямку столиці",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111389",
-      "publishedAt": "2026-12-22T21:35:54+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-214402d3cf99",
-      "title": "4 наче",
-      "text": "4 наче",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35620",
-      "publishedAt": "2026-12-22T21:34:36+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-e93f0f46d849",
-      "title": "Ще 2",
-      "text": "Ще 2",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35619",
-      "publishedAt": "2026-12-22T21:34:18+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-dcdc16c23905",
-      "title": "Чорти бл*дь кончені! Інших слів немає! Ховайтеся бо це ПЗДЦ! Вже було 20+ ракет",
-      "text": "Чорти бл*дь кончені! Інших слів немає! Ховайтеся бо це ПЗДЦ! Вже було 20+ ракет 🚀 🚀 ⚠️ ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111388",
-      "publishedAt": "2026-12-22T21:34:04+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-be5cc0fc8640",
-      "title": "Підлітають",
-      "text": "Підлітають",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35618",
-      "publishedAt": "2026-12-22T21:33:19+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-8885c6cb337b",
-      "title": "🚀",
-      "text": "🚀 🚀 РАКЕТИ Х-22 з Брянської в напрямку столиці",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111387",
-      "publishedAt": "2026-12-22T21:32:28+00:00",
       "importance": "red"
     }
   ]

@@ -1,9 +1,59 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-26T22:14:15.055483+00:00",
+  "fetchedAt": "2026-12-27T01:38:00.959101+00:00",
   "retentionDays": 3,
-  "count": 165,
+  "count": 170,
   "items": [
+    {
+      "id": "kyivinfo-2cc8fb9b3c8a",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111804",
+      "publishedAt": "2026-12-27T01:20:16+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-ab7f05126ec0",
+      "title": "🟡",
+      "text": "🟡 Білоцерківський район — повітряна тривога, жовтий рівень Загроза по реактивних БпЛА Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111803",
+      "publishedAt": "2026-12-27T00:54:58+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-d9176047ac8c",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111802",
+      "publishedAt": "2026-12-27T00:46:03+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-6d8a1135d308",
+      "title": "✈️",
+      "text": "✈️ Реактив на Володарку. Уважно Upd: мінус по ньому 📡",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111801",
+      "publishedAt": "2026-12-27T00:38:04+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-73172c0daac8",
+      "title": "🟡",
+      "text": "🟡 Білоцерківський/Обухівський район — повітряна тривога, жовтий рівень Реактив з Черкащини Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111800",
+      "publishedAt": "2026-12-27T00:28:57+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-70d271b782f6",
       "title": "😨",

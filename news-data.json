@@ -1,9 +1,279 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-27T01:38:00.959101+00:00",
+  "fetchedAt": "2026-12-27T07:46:02.344904+00:00",
   "retentionDays": 3,
-  "count": 170,
+  "count": 194,
   "items": [
+    {
+      "id": "kyivinfo-9b3ccbdf0a9f",
+      "title": "👀",
+      "text": "👀 З нашими реаліями навіть тварини розуміють що таке життя 😁 📩 Засняли або побачили щось цікаве чи важливе – одразу надсилайте нам в бот, опублікуємо – @novosty_kiev_bot 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111825",
+      "publishedAt": "2026-12-27T07:42:37+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-e894b3e8338b",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111824",
+      "publishedAt": "2026-12-27T07:25:27+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-0d9824c2fd1b",
+      "title": "Знову РБПЛА на Бровари, Трою",
+      "text": "Знову РБПЛА на Бровари, Трою",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111823",
+      "publishedAt": "2026-12-27T07:14:56+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-3d351a01be85",
+      "title": "Більше не фіксується",
+      "text": "Більше не фіксується",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35896",
+      "publishedAt": "2026-12-27T07:14:00+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-3bd7ca683c49",
+      "title": "Русанівські сади",
+      "text": "Русанівські сади",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35895",
+      "publishedAt": "2026-12-27T07:12:55+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-04a8705477a4",
+      "title": "Знову РБПЛА на Бровари, Трою",
+      "text": "Знову РБПЛА на Бровари, Трою",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111822",
+      "publishedAt": "2026-12-27T07:12:29+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-bf3c2eafb6d3",
+      "title": "Лісовий масив",
+      "text": "Лісовий масив",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35894",
+      "publishedAt": "2026-12-27T07:12:10+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-256db1fc3631",
+      "title": "Троєщина",
+      "text": "Троєщина",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35893",
+      "publishedAt": "2026-12-27T07:11:49+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-399beccbb3d4",
+      "title": "Повернув на Бровари",
+      "text": "Повернув на Бровари",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35892",
+      "publishedAt": "2026-12-27T07:11:03+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-422dc0622ddc",
+      "title": "ГЕС",
+      "text": "ГЕС",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35891",
+      "publishedAt": "2026-12-27T07:10:30+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-c21b51e4f99f",
+      "title": "Реактивний на Вишгород",
+      "text": "Реактивний на Вишгород",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/35890",
+      "publishedAt": "2026-12-27T07:09:36+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-aa1a3cd81788",
+      "title": "✈️",
+      "text": "✈️ Київ чисто. 2х рБПЛА в районі Катюжанки ✈️ ✈️ Детальний рух ШАХЕДІВ описується на нашому спеціалізованому каналі – @kievinform_ua1 @kievinform_ua1 @kievinform_ua1 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111821",
+      "publishedAt": "2026-12-27T06:46:13+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-3d3102243e4b",
+      "title": "✈️",
+      "text": "✈️ ✈️ на Горенку, Мощун",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111820",
+      "publishedAt": "2026-12-27T06:40:37+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-106b213a672d",
+      "title": "Файна таун",
+      "text": "Файна таун",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111819",
+      "publishedAt": "2026-12-27T06:39:05+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-a867d9da7c2e",
+      "title": "✈️",
+      "text": "✈️ Курс Жд, Академ висота до 150 м",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111818",
+      "publishedAt": "2026-12-27T06:38:08+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-9880b1acbc39",
+      "title": "1х на Печерськ",
+      "text": "1х на Печерськ",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111817",
+      "publishedAt": "2026-12-27T06:37:19+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-4dc72aced82e",
+      "title": "Рембаза, ДВРЗ, Дарниця",
+      "text": "Рембаза, ДВРЗ, Дарниця ❗️ ✈️ ✈️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111816",
+      "publishedAt": "2026-12-27T06:36:32+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-557a9be43b3b",
+      "title": "Рембаза, ДВРЗ, Дарниця",
+      "text": "Рембаза, ДВРЗ, Дарниця ❗️ ✈️ ✈️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111815",
+      "publishedAt": "2026-12-27T06:34:30+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-61e0f7bdb7ad",
+      "title": "✈️",
+      "text": "✈️ ДВРЗ. 2 керованих. Низько",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111814",
+      "publishedAt": "2026-12-27T06:33:16+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-176fc108c494",
+      "title": "Знову РБПЛА на Бровари, Трою",
+      "text": "Знову РБПЛА на Бровари, Трою",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111813",
+      "publishedAt": "2026-12-27T06:31:09+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-3c0477567f08",
+      "title": "Київ/передмістя чисто",
+      "text": "Київ/передмістя чисто ✈️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111812",
+      "publishedAt": "2026-12-27T06:21:42+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-97d28314c441",
+      "title": "Вийшов на Зазимʼя",
+      "text": "Вийшов на Зазимʼя ✈️ ✈️ Детальний рух ШАХЕДІВ описується на нашому спеціалізованому каналі – @kievinform_ua1 @kievinform_ua1 @kievinform_ua1 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111811",
+      "publishedAt": "2026-12-27T06:10:14+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-480c80f4d73a",
+      "title": "Знову ціль над Троєю завели",
+      "text": "Знову ціль над Троєю завели",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111810",
+      "publishedAt": "2026-12-27T06:08:57+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-ecb0a8e43478",
+      "title": "Вибух",
+      "text": "Вибух 💥 Дорозвідка ✈️ 👀",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111809",
+      "publishedAt": "2026-12-27T06:07:16+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-68d643cd1806",
+      "title": "На Тец 6, Дарницю",
+      "text": "На Тец 6, Дарницю",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111808",
+      "publishedAt": "2026-12-27T06:06:11+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-b0fc445d834b",
+      "title": "РБПЛА на Бровари, Трою",
+      "text": "РБПЛА на Бровари, Трою",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111807",
+      "publishedAt": "2026-12-27T06:03:04+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-c383e5c3c34d",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень)",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111806",
+      "publishedAt": "2026-12-27T06:02:38+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-2cc8fb9b3c8a",
       "title": "✅",
@@ -1673,36 +1943,6 @@
       "url": "https://t.me/kievinfo_kyiv/111620",
       "publishedAt": "2026-12-24T08:03:35+00:00",
       "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-5990b5b3691c",
-      "title": "🤯",
-      "text": "🤯 У Києві через наслідки обстрілів перекриті Північний і Подільський мости, на зупинках скупчення людей, а автобуси переповнені. Тролейбуси не курсують через проблеми з електропостачанням. Інші мости працюють із обмеженнями: ▪️ Патона — реверсивний рух, без вантажівок; ▪️ Метро — звичайний режим, без вантажівок; ▪️ Південний — рух лише з лівого на правий берег для легковиків, вантажівок до 10 тонн і громадського транспорту до 18 тонн. Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111619",
-      "publishedAt": "2026-12-24T07:18:08+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-75576fbcead5",
-      "title": "🌟",
-      "text": "🌟 У Києві першу різдвяну зірку очікують о 16:02 Саме після її появи за традицією родини сідають до Святої вечері. Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111618",
-      "publishedAt": "2026-12-24T06:49:23+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-9500824051f4",
-      "title": "😡",
-      "text": "😡 Кияни залишаються БЕЗ електроенергії понад 32 години після масованої атаки ▪️ У частині Голосіївського району світла немає від початку обстрілу; ▪️ У Дарницькому районі електрику вмикали лише приблизно на годину; ▪️ Про тривалі відключення повідомляють і жителі інших районів столиці — на обох берегах Дніпра. Як у вас ситуація зі світлом? 👇 Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111617",
-      "publishedAt": "2026-12-24T06:06:54+00:00",
-      "importance": "red"
     }
   ]
 }

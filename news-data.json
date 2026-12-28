@@ -1,9 +1,349 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-28T10:26:28.743940+00:00",
+  "fetchedAt": "2026-12-28T20:59:58.215738+00:00",
   "retentionDays": 3,
-  "count": 320,
+  "count": 342,
   "items": [
+    {
+      "id": "kyivnebo-a17106414ced",
+      "title": "Масовану атаку очікуємо в ніч з 29 на 30 грудня",
+      "text": "Масовану атаку очікуємо в ніч з 29 на 30 грудня",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36074",
+      "publishedAt": "2026-12-28T20:46:22+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-5aefd4fc462c",
+      "title": "Відбій",
+      "text": "Відбій",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36073",
+      "publishedAt": "2026-12-28T20:02:13+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-37544f958f02",
+      "title": "Має бути відбій",
+      "text": "Має бути відбій",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36072",
+      "publishedAt": "2026-12-28T19:49:09+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-7873b5d432ca",
+      "title": "Працює вороже ППО",
+      "text": "Працює вороже ППО",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36071",
+      "publishedAt": "2026-12-28T19:27:18+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-9ef8d555b7df",
+      "title": "Загроза балістики Брянськ",
+      "text": "Загроза балістики Брянськ",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36070",
+      "publishedAt": "2026-12-28T19:24:13+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-faf8be44d5e2",
+      "title": "🤯",
+      "text": "🤯 ❗️ ГОРИТЬ квартира на вул. Володимира Сікевича 12 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111994",
+      "publishedAt": "2026-12-28T19:16:30+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-166c81524bfd",
+      "title": "💧",
+      "text": "💧 У Солом’янському районі Києва тимчасово відсутня гаряча вода через аварію на котельні Відновити постачання планують до 10:00 29 грудня. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111993",
+      "publishedAt": "2026-12-28T19:08:58+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-1eaeafc34786",
+      "title": "❗️",
+      "text": "❗️ Другий етап припинення вогню має бути, і напередодні росія знов хоче зробити масовану атаку , – Зеленський у зверненні. 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111991",
+      "publishedAt": "2026-12-28T18:08:23+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-0307b270a675",
+      "title": "Відбій",
+      "text": "Відбій",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36069",
+      "publishedAt": "2026-12-28T18:05:26+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-3990d86a184c",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111990",
+      "publishedAt": "2026-12-28T18:05:22+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-2faf40918aad",
+      "title": "✈️",
+      "text": "✈️ ⚠️ Борт Ту-22м2 в районі Курська. Загроза ракет Х-22/32",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111989",
+      "publishedAt": "2026-12-28T17:51:50+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-58aa3d837c35",
+      "title": "Оновлення. Загроза через борт Ту-22м3",
+      "text": "Оновлення. Загроза через борт Ту-22м3",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36068",
+      "publishedAt": "2026-12-28T17:51:05+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-4dac7ef04d12",
+      "title": "⚠️",
+      "text": "⚠️ 🚀 Герань-5 на Трипілля, Українка",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111988",
+      "publishedAt": "2026-12-28T17:49:33+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-c642edec0379",
+      "title": "Без фіксації цілей",
+      "text": "Без фіксації цілей",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36067",
+      "publishedAt": "2026-12-28T17:43:54+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-4827e613c97e",
+      "title": "🔴",
+      "text": "🔴 🔴 🔴 ⚠️ Загроза балістики 🚀 через активність ОТРК 💥 ворога В укриття! ➡️ Попередьте рідних! 📢 Відправляйте друзям, багато хто не знає де переглянути інформацію про загрози! ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111987",
+      "publishedAt": "2026-12-28T17:41:33+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-b12f0b1350c9",
+      "title": "Загроза балістики з Брянська",
+      "text": "Загроза балістики з Брянська",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36066",
+      "publishedAt": "2026-12-28T17:41:16+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-d7446c58ebec",
+      "title": "⚠️",
+      "text": "⚠️ КИЇВ та область ТРИВОГА ⚠️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111986",
+      "publishedAt": "2026-12-28T17:41:10+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-ad5276643aec",
+      "title": "😳",
+      "text": "😳 Новорічна ніч може стати найтеплішою за 30 років: прогнозують від +4° до +6°, вдень 1 січня – до +8°, – синоптики . Вже 2–3 січня потепління посилиться по всій Україні. У центральних областях повітря прогріється до +5°...+10°, а на півдні – до +14°...+16°. Підготували шорти? 🩳 ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111985",
+      "publishedAt": "2026-12-28T16:30:30+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-5a18b3e3792a",
+      "title": "💡",
+      "text": "💡 У Києві та Київській області поки не вдається повернутися до стабільного графіка електропостачання через значні пошкодження енергетичної інфраструктури після російських атак Аварійно-відновлювальні роботи тривають у посиленому режимі. До них залучені сотні фахівців та всі доступні ресурси. Енергетики також шукають технічні можливості для перерозподілу навантаження, щоб заживити якомога більше споживачів. Усі служби продовжують працювати над тим, щоб якнайшвидше відновити електропостачання в оселях мешканців столиці та області. 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111984",
+      "publishedAt": "2026-12-28T15:56:22+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivinfo-028eb0467700",
+      "title": "❌",
+      "text": "❌ ТРЦ Silver Breeze тимчасово не працює через наслідки російської атаки.",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111981",
+      "publishedAt": "2026-12-28T15:05:00+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-ddab4ff968f6",
+      "title": "Київ поки без загроз",
+      "text": "Київ поки без загроз",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36065",
+      "publishedAt": "2026-12-28T15:00:38+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-93bb39cfd6a2",
+      "title": "Розвернувся на північ",
+      "text": "Розвернувся на північ",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36064",
+      "publishedAt": "2026-12-28T15:00:26+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-b46f0a76800a",
+      "title": "Реактивний до Вишгорода, Троєщини",
+      "text": "Реактивний до Вишгорода, Троєщини",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36063",
+      "publishedAt": "2026-12-28T14:59:55+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-0c2a1d437a52",
+      "title": "На Січових стрільців ТЦК стопає всі автобуси і тролейбуси",
+      "text": "На Січових стрільців ТЦК стопає всі автобуси і тролейбуси 🚎 👀 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111976",
+      "publishedAt": "2026-12-28T13:36:12+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-ff36c423fb17",
+      "title": "❗️",
+      "text": "❗️ До ~70 ракет різних типів може застосувати русня: кацапи готують масований удар найближчим часом, – Зеленський. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111974",
+      "publishedAt": "2026-12-28T12:06:56+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-315e7a1b359c",
+      "title": "Все, має бути відбій",
+      "text": "Все, має бути відбій",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36062",
+      "publishedAt": "2026-12-28T11:58:41+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-23033b265435",
+      "title": "Новий на Бровари",
+      "text": "Новий на Бровари",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36061",
+      "publishedAt": "2026-12-28T11:56:12+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-89959b73a547",
+      "title": "Біля Києва наразі чисто",
+      "text": "Біля Києва наразі чисто",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36060",
+      "publishedAt": "2026-12-28T11:50:29+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-44ed870b39cf",
+      "title": "Біла Церква",
+      "text": "Біла Церква",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36059",
+      "publishedAt": "2026-12-28T11:49:17+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-72b0c0cbe825",
+      "title": "На Обухів",
+      "text": "На Обухів",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36058",
+      "publishedAt": "2026-12-28T11:41:49+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-590593fa816f",
+      "title": "До Борисполя",
+      "text": "До Борисполя",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36057",
+      "publishedAt": "2026-12-28T11:37:55+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-d0ad2156a0cf",
+      "title": "Видубичі, Теличка",
+      "text": "Видубичі, Теличка",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36056",
+      "publishedAt": "2026-12-28T11:36:57+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-328ab40db1d7",
+      "title": "Солома",
+      "text": "Солома",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36055",
+      "publishedAt": "2026-12-28T11:35:44+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-a44d21a80b5d",
+      "title": "✈️",
+      "text": "✈️ РбПЛА далі маневрує навколо Києва, передмістя…. Ймовірно проводить розвідку для наступногл МРУ, який очікуєть завьра-після завтра. Наразі в районі Бориспіль - Дударків ✈️ ✈️ Детальний рух ШАХЕДІВ описується на нашому спеціалізованому каналі – @kievinform_ua1 @kievinform_ua1 @kievinform_ua1 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111970",
+      "publishedAt": "2026-12-28T11:27:30+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-dfc153c1c459",
       "title": "❗️",
@@ -3083,126 +3423,6 @@
       "url": "https://t.me/kyiv_nebo/35778",
       "publishedAt": "2026-12-25T22:07:22+00:00",
       "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-2f06dcc187eb",
-      "title": "🚘",
-      "text": "🚘 Аварія на пр. Шевченко, є жертви ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111665",
-      "publishedAt": "2026-12-25T20:11:05+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-68a2cea20395",
-      "title": "🚘",
-      "text": "🚘 Жахлива ДТП на Повітрофлотьскому проспект, є постраждалі. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111662",
-      "publishedAt": "2026-12-25T17:57:17+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-5a06ba9fe9c7",
-      "title": "🎄",
-      "text": "🎄 ✨ Сьогодні по всій Україні люди влаштовують різдвяну КОЛЯДУ. Колядки лунають у Києві, Одесі, Харкові та інших містах. 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111654",
-      "publishedAt": "2026-12-25T17:40:28+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-8352c1934261",
-      "title": "🚒",
-      "text": "🚒 🔥 ПОЖЕЖА в горькому біля метро Контрактова площа ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111653",
-      "publishedAt": "2026-12-25T16:49:52+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-20fff8bfcfce",
-      "title": "😰",
-      "text": "😰 Кадри палаючих автівок. Просто немає слів. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111652",
-      "publishedAt": "2026-12-25T15:46:57+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-bd745860c57d",
-      "title": "🚒",
-      "text": "🚒 🔥 ПОЖЕЖА в горькому біля метро Контрактова площа ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111649",
-      "publishedAt": "2026-12-25T14:40:25+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-5031f9a170f0",
-      "title": "☠️",
-      "text": "☠️ Мусоровоз переїхав людину на вул. Миропільська ㅤ 👉🏽 Надіслати матеріал 👉🏽 ПІДПИСАТИСЬ ⤵️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111648",
-      "publishedAt": "2026-12-25T14:12:02+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-8c35bccceeb2",
-      "title": "✨",
-      "text": "✨ У Києві триває різдвяна хода 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111646",
-      "publishedAt": "2026-12-25T13:21:33+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-5a988791d585",
-      "title": "🍔",
-      "text": "🍔 На Київщині відкрили новий ресторан McDonald’s — його можна відвідати в Чабанах вздовж траси М-05 «Київ-Одеса». ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111645",
-      "publishedAt": "2026-12-25T12:01:30+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-67beadfa9c5f",
-      "title": "😭",
-      "text": "😭 Секунди перед ударом балістичної ракети «Іскандер-М» по мосту. 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111644",
-      "publishedAt": "2026-12-25T11:24:54+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-72903913fe30",
-      "title": "Льодове шоу Kevin at Home від зірок американського цирку",
-      "text": "Льодове шоу Kevin at Home від зірок американського цирку KEVIN AT HOME — нове льодове сімейне шоу сезону 2027 від зірок американського цирку, що поєднує акробатику, фігурне катання, комедію та циркову видовищність в одній неймовірній історії за мотивами культового фільму «Один вдома» . На глядачів чекає справжня зимова пригода, де улюблена історія оживає просто на льодовій арені , яка спеціально створюється на сцені кожного залу. Все починається з того моменту, коли Кевін залишається сам удома . Попереду — святкові пригоди, хитрі пастки, несподівані гості та двоє незграбних грабіжників, які навіть не здогадуються, з ким їм доведеться мати справу. Артисти американського цирку вражають акробатикою , неймовірними трюками та комедійними номерами, поєднуючи їх з унікальними навичками фігурного катання . Кожна сцена перетворюється на видовищний номер, а динамічна хореографія, світлові ефекти та масштабний відеоряд створюють атмосферу справжнього різдвяного кіно. KEVIN AT HOME — це історія про сміливість, винахідливість, сім'ю та справжнє різдвяне диво. Знайомі персонажі, улюблена атмосфера та нові видовищні рішення подарують глядачам можливість побачити легендарну історію зовсім по-новому: на льоду, наживо та просто перед собою . Це шоу, де сміх, цирк, фігурне катання та різдвяна магія об'єднуються для незабутньої сімейної пригоди. KEVIN AT HOME рекомендовано для глядачів будь-якого віку. Коли: 9 та 10 січня Де: Київ, МЦКМ(Жовтневий палац) Квитки - https://concert.ua/uk/events/lodove-shou-kevin-at-home #реклама",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111643",
-      "publishedAt": "2026-12-25T11:05:41+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-d79de0c43cba",
-      "title": "📉",
-      "text": "📉 Квартири в Києві подешевшали вперше за три роки через активізацію ударів рф та виїзд людей у передмістя, - повідомляє НБУ. 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111642",
-      "publishedAt": "2026-12-25T10:28:54+00:00",
-      "importance": "red"
     }
   ]
 }

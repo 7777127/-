@@ -1,9 +1,189 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-28T02:43:46.258250+00:00",
+  "fetchedAt": "2026-12-28T10:26:28.743940+00:00",
   "retentionDays": 3,
-  "count": 305,
+  "count": 320,
   "items": [
+    {
+      "id": "kyivinfo-dfc153c1c459",
+      "title": "❗️",
+      "text": "❗️ Був приліт в ЖК Ріверсайд, Погреби ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111959",
+      "publishedAt": "2026-12-28T09:48:55+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-d54c577204a2",
+      "title": "❌",
+      "text": "❌ ТРЦ Silver Breeze тимчасово не працює через наслідки російської атаки. У торговельному центрі пошкоджено фасад та вибито вікна. 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111958",
+      "publishedAt": "2026-12-28T08:29:13+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivinfo-92a833ba9fef",
+      "title": "💡",
+      "text": "💡 ❌ Екстрені відключення електроенергії запровадили у Києві, – ДТЕК 🇺🇦 : ❗️ Екстрені відключення застосовані Броварському, Бориспільському, Вишгородському та Бучанському районах , — ДТЕК. Звичні графіки не діють. Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111956",
+      "publishedAt": "2026-12-28T06:55:07+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-446160d1dd4d",
+      "title": "💥",
+      "text": "💥 В Оболонському районі влучання на територію гаражного кооперативу, – Кличко. Екстрені служби прямують на місце. Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111955",
+      "publishedAt": "2026-12-28T06:05:06+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-f9f3aaa1428e",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111954",
+      "publishedAt": "2026-12-28T05:56:13+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-e4feac462e27",
+      "title": "ВИБУХ",
+      "text": "ВИБУХ 💥 більше не летить ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111953",
+      "publishedAt": "2026-12-28T05:42:18+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-3d151da034bd",
+      "title": "Острів Муромець на Вишгород",
+      "text": "Острів Муромець на Вишгород",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111952",
+      "publishedAt": "2026-12-28T05:40:05+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-2978e9755b1a",
+      "title": "РБПЛА на Північний міст",
+      "text": "РБПЛА на Північний міст",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111951",
+      "publishedAt": "2026-12-28T05:38:41+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-43849ab2838d",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень) Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111950",
+      "publishedAt": "2026-12-28T05:12:57+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-d42d3afe5a85",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111949",
+      "publishedAt": "2026-12-28T03:57:32+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-b3ad3a341111",
+      "title": "Гучно",
+      "text": "Гучно 💥 на зараз без фіксації 📡",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111948",
+      "publishedAt": "2026-12-28T03:47:05+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-0d87c8038a12",
+      "title": "⚠️",
+      "text": "⚠️ ✈️ 2х реактивних над Києвом. Уважно",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111947",
+      "publishedAt": "2026-12-28T03:45:07+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-7c4a36b0923d",
+      "title": "Нивки уважно",
+      "text": "Нивки уважно ✈️ ⚠️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111946",
+      "publishedAt": "2026-12-28T03:42:25+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-69dc99f02503",
+      "title": "Реактивний БпЛА курсом на Бортничі.",
+      "text": "Реактивний БпЛА курсом на Бортничі.",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111945",
+      "publishedAt": "2026-12-28T03:39:38+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-ff2c30cbfaf4",
+      "title": "✈️",
+      "text": "✈️ Реактив на Бориспіль/Київ",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111944",
+      "publishedAt": "2026-12-28T03:37:01+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-89567c1814ff",
+      "title": "✈️",
+      "text": "✈️ Реактив на Бориспіль/Київ",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111943",
+      "publishedAt": "2026-12-28T03:34:10+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-9d16d82e90bd",
+      "title": "🟡",
+      "text": "🟡 м. Київ — повітряна тривога, жовтий рівень: Дронова загроза (жовтий рівень) Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111942",
+      "publishedAt": "2026-12-28T03:33:15+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-f7047c9faa2b",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/111941",
+      "publishedAt": "2026-12-28T03:14:31+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-fc91dbaf5f86",
       "title": "⚠️",
@@ -3023,36 +3203,6 @@
       "url": "https://t.me/kievinfo_kyiv/111642",
       "publishedAt": "2026-12-25T10:28:54+00:00",
       "importance": "red"
-    },
-    {
-      "id": "kyivinfo-0ecc33bfde02",
-      "title": "😕",
-      "text": "😕 Ось такий ПЗДЦ на Володимира Івасюка. Викрадення чоловіка працівниками ТЦК які передягнені в цивільних. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111641",
-      "publishedAt": "2026-12-25T08:51:03+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-0fc6e5da5c2f",
-      "title": "💡",
-      "text": "💡 ❗️ Кияни повідомляють про різкі стрибки напруги в електромережі Якщо помітили перепади напруги, від’єднайте електроприлади від мережі, щоб уберегти техніку від пошкодження. 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111640",
-      "publishedAt": "2026-12-25T07:06:06+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivinfo-74592610649d",
-      "title": "🎄",
-      "text": "🎄 З Різдвом Христовим! Нехай це світле свято наповнить ваш дім теплом, любов’ю та затишком. Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111639",
-      "publishedAt": "2026-12-25T06:08:59+00:00",
-      "importance": "orange"
     }
   ]
 }

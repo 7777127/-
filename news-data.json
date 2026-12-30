@@ -1,9 +1,409 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-29T19:07:32.295054+00:00",
+  "fetchedAt": "2026-12-30T00:32:07.024942+00:00",
   "retentionDays": 3,
-  "count": 323,
+  "count": 356,
   "items": [
+    {
+      "id": "kyivinfo-b49a8cbb4513",
+      "title": "Гучно по балістиці",
+      "text": "Гучно по балістиці 💥",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112135",
+      "publishedAt": "2026-12-30T00:30:22+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-9fa93b28ba74",
+      "title": "Почули, поки чисто",
+      "text": "Почули, поки чисто",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36200",
+      "publishedAt": "2026-12-30T00:30:20+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-b17743a6fee0",
+      "title": "Зараз гепне",
+      "text": "Зараз гепне",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36199",
+      "publishedAt": "2026-12-30T00:29:43+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-d1b7d3ed495f",
+      "title": "❗️",
+      "text": "❗️ Зліт МІГ-31к. Уважно",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112134",
+      "publishedAt": "2026-12-30T00:29:18+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-dc72b42f63f4",
+      "title": "✈️",
+      "text": "✈️ ⚠️ Зліт МіГ-31К ВПС рф. Проходимо в укриття!",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112133",
+      "publishedAt": "2026-12-30T00:29:13+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivnebo-d4d1fc808475",
+      "title": "Київ увага, кілька цілей по вектору",
+      "text": "Київ увага, кілька цілей по вектору",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36198",
+      "publishedAt": "2026-12-30T00:29:00+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-7d4a5c65a207",
+      "title": "Київ ціль",
+      "text": "Київ ціль",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36197",
+      "publishedAt": "2026-12-30T00:28:32+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-c6bf7f4565df",
+      "title": "МіГ у повітрі",
+      "text": "МіГ у повітрі",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36196",
+      "publishedAt": "2026-12-30T00:27:57+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-a310cd4868ec",
+      "title": "Наливайківка під атакою",
+      "text": "Наливайківка під атакою",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36195",
+      "publishedAt": "2026-12-30T00:27:36+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-cad66b778ed3",
+      "title": "‼️",
+      "text": "‼️ Наливайківка уважно по ракетах",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112132",
+      "publishedAt": "2026-12-30T00:26:40+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-28be32eca444",
+      "title": "І Циркони",
+      "text": "І Циркони",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36194",
+      "publishedAt": "2026-12-30T00:26:37+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-872c8609cba0",
+      "title": "Ймовірно, х-22/32",
+      "text": "Ймовірно, х-22/32",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112131",
+      "publishedAt": "2026-12-30T00:24:17+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-b7e61ff013f1",
+      "title": "2 точно",
+      "text": "2 точно",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36193",
+      "publishedAt": "2026-12-30T00:24:09+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-1d79209ea262",
+      "title": "2х ракети курс",
+      "text": "2х ракети курс МАКАРІВ/НАЛИВАЙКІВКА",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112130",
+      "publishedAt": "2026-12-30T00:24:07+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-f2f6819edc4d",
+      "title": "Вишгород, Київ, Наливайківка",
+      "text": "Вишгород, Київ, Наливайківка",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36192",
+      "publishedAt": "2026-12-30T00:23:26+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-596aa076b938",
+      "title": "‼️",
+      "text": "‼️ Ціль на Чернігівщині",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112129",
+      "publishedAt": "2026-12-30T00:22:51+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-d35c1ebb584b",
+      "title": "‼️",
+      "text": "‼️ Ціль на Чернігівщині",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112128",
+      "publishedAt": "2026-12-30T00:22:29+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-8873b7b2ebc4",
+      "title": "Ціль",
+      "text": "Ціль",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36191",
+      "publishedAt": "2026-12-30T00:22:09+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-8b65032919d9",
+      "title": "Увага",
+      "text": "Увага",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36190",
+      "publishedAt": "2026-12-30T00:20:45+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-2d2d5e915e43",
+      "title": "Наче пуски Х-22",
+      "text": "Наче пуски Х-22",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36189",
+      "publishedAt": "2026-12-30T00:20:42+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-7a1aaef70db9",
+      "title": "Вибухи",
+      "text": "Вибухи 💥 На зараз чисто 📡",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112127",
+      "publishedAt": "2026-12-30T00:17:11+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-83ed8d9c4861",
+      "title": "Все, наразі чисто",
+      "text": "Все, наразі чисто",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36188",
+      "publishedAt": "2026-12-30T00:16:59+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-5c4e4868ad3e",
+      "title": "⚠️",
+      "text": "⚠️ Циркони на Наливайківку!!",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112126",
+      "publishedAt": "2026-12-30T00:16:28+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-d12e4f865142",
+      "title": "На Наливайківку",
+      "text": "На Наливайківку",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36187",
+      "publishedAt": "2026-12-30T00:16:09+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-a06cd0c65ef6",
+      "title": "На КИЇВЩИНУ КУРС!!",
+      "text": "На КИЇВЩИНУ КУРС!!",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112125",
+      "publishedAt": "2026-12-30T00:15:27+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-d43da07fc33b",
+      "title": "‼️",
+      "text": "‼️ 6х ракет. Поки курс Полтавщина/Чернігівщина",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112124",
+      "publishedAt": "2026-12-30T00:15:02+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-49b148f99b1e",
+      "title": "Підлітають",
+      "text": "Підлітають",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36186",
+      "publishedAt": "2026-12-30T00:15:00+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-5c2332ebd24d",
+      "title": "‼️",
+      "text": "‼️ Ще пуски БАЛІСТИКИ. Уважно",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112123",
+      "publishedAt": "2026-12-30T00:14:46+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-749117bb7e13",
+      "title": "До нас 2 наче",
+      "text": "До нас 2 наче",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36185",
+      "publishedAt": "2026-12-30T00:14:13+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-1be93ee3e6dc",
+      "title": "На Київ та Кременчук",
+      "text": "На Київ та Кременчук",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36184",
+      "publishedAt": "2026-12-30T00:14:06+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-f47f0383a6b9",
+      "title": "Київ",
+      "text": "Київ",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36183",
+      "publishedAt": "2026-12-30T00:13:50+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-1266eb5f49d9",
+      "title": "Полтава поки",
+      "text": "Полтава поки",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36182",
+      "publishedAt": "2026-12-30T00:13:20+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-dcf3d5604599",
+      "title": "Циркон курсом до нас",
+      "text": "Циркон курсом до нас",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36181",
+      "publishedAt": "2026-12-30T00:12:43+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-f58843606cfb",
+      "title": "‼️",
+      "text": "‼️ Ще пуски БАЛІСТИКИ. Уважно",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112122",
+      "publishedAt": "2026-12-30T00:11:55+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-a8b82c601d71",
+      "title": "Реактивний БпЛА курсом на Теремки",
+      "text": "Реактивний БпЛА курсом на Теремки",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112121",
+      "publishedAt": "2026-12-30T00:10:24+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-ade4e9db9158",
+      "title": "❗️",
+      "text": "❗️ Реактивний БпЛА курсом на міст Патона По ракетах чисто 📡",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112120",
+      "publishedAt": "2026-12-30T00:09:18+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-22e777ba8e85",
+      "title": "❗️",
+      "text": "❗️ Реактивний БпЛА курсом на міст Патона По ракетах чисто 📡",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112119",
+      "publishedAt": "2026-12-30T00:08:34+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-d7643a20e1b5",
+      "title": "‼️",
+      "text": "‼️ Циркони на Київ уважно",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112118",
+      "publishedAt": "2026-12-30T00:05:35+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-79b94f4d8c95",
+      "title": "‼️",
+      "text": "‼️ Циркони на Київ уважно",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112117",
+      "publishedAt": "2026-12-30T00:03:43+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-e4e38b0a7d87",
+      "title": "‼️",
+      "text": "‼️ Загроза БАЛІСТИКИ",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112116",
+      "publishedAt": "2026-12-30T00:02:34+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-4eafa61ef6ac",
       "title": "❗️",
@@ -3162,76 +3562,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/111801",
       "publishedAt": "2026-12-27T00:38:04+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-73172c0daac8",
-      "title": "🟡",
-      "text": "🟡 Білоцерківський/Обухівський район — повітряна тривога, жовтий рівень Реактив з Черкащини Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111800",
-      "publishedAt": "2026-12-27T00:28:57+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-70d271b782f6",
-      "title": "😨",
-      "text": "😨 У Києві карусель зупинилася просто під час катання через відключення світла 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111796",
-      "publishedAt": "2026-12-26T21:24:31+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivnebo-8e4f3708a0c2",
-      "title": "Біля Києва наразі чисто",
-      "text": "Біля Києва наразі чисто",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35889",
-      "publishedAt": "2026-12-26T21:09:32+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-37ede84da13c",
-      "title": "1 біля Борисполя, 1 біля Бучі, звичайні",
-      "text": "1 біля Борисполя, 1 біля Бучі, звичайні",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35888",
-      "publishedAt": "2026-12-26T21:03:53+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-08dde6bb6ea0",
-      "title": "Бровари",
-      "text": "Бровари",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35887",
-      "publishedAt": "2026-12-26T20:54:56+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-0171331e66cf",
-      "title": "Звичайний Парк Залісся",
-      "text": "Звичайний Парк Залісся",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/35886",
-      "publishedAt": "2026-12-26T20:49:03+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-f20a48955544",
-      "title": "🤯",
-      "text": "🤯 🐆 😱 Леопарда тримали у підвалі та використовували для зйомок у соцмережі Тварину вилучили в с. Чайки у громадянина Китаю. Під час огляду з’ясувалося, що леопард не має жодного ікла та боїться людей. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111790",
-      "publishedAt": "2026-12-26T19:40:27+00:00",
       "importance": "normal"
     }
   ]

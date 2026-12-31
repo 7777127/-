@@ -1,9 +1,19 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-30T21:16:27.746949+00:00",
+  "fetchedAt": "2026-12-31T01:46:14.136794+00:00",
   "retentionDays": 3,
-  "count": 315,
+  "count": 312,
   "items": [
+    {
+      "id": "kyivinfo-4e8847e5b41c",
+      "title": "❗️",
+      "text": "❗️ Київ повертається до графіків відключення світла , – ДТЕК. 💧 💡 ГРАФІКИ у Києві та області дивіться тут @kyivsvitlo_dtek 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112281",
+      "publishedAt": "2026-12-30T22:06:01+00:00",
+      "importance": "orange"
+    },
     {
       "id": "kyivinfo-41c864b31f90",
       "title": "❗️",
@@ -3112,46 +3122,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/111919",
       "publishedAt": "2026-12-28T01:49:43+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-159c45b87043",
-      "title": "🟡",
-      "text": "🟡 Обухівський район — повітряна тривога, жовтий рівень Реактив з Черкащини Детальний радар 👉🏽 @kievinform_ua1",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111918",
-      "publishedAt": "2026-12-28T01:33:31+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-d25a2c5107c9",
-      "title": "#нампишуть",
-      "text": "#нампишуть 🤬 Ворог знову вдарив по багатоповерхівці. Очікуємо офіційного підтвердження. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111917",
-      "publishedAt": "2026-12-28T01:09:26+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-94589994890e",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111916",
-      "publishedAt": "2026-12-28T01:00:20+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-f2521a585397",
-      "title": "Ще вибух",
-      "text": "Ще вибух 💥 Дорозвідка 📡",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111915",
-      "publishedAt": "2026-12-28T00:55:18+00:00",
       "importance": "red"
     }
   ]

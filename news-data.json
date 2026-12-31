@@ -1,9 +1,79 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-31T16:46:14.848833+00:00",
+  "fetchedAt": "2026-12-31T22:19:37.078564+00:00",
   "retentionDays": 3,
-  "count": 250,
+  "count": 239,
   "items": [
+    {
+      "id": "kyivnebo-1b315ad3c12e",
+      "title": "Показуйте ваші новорічні столи",
+      "text": "Показуйте ваші новорічні столи 👇",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36262",
+      "publishedAt": "2026-12-31T22:04:41+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-09501772a5a7",
+      "title": "❗️",
+      "text": "❗️ З НОВИМ 2️⃣ 0️⃣ 2️⃣ 7️⃣ РОКОМ 💙 💛",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112296",
+      "publishedAt": "2026-12-31T22:00:33+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-6e0fae7dd309",
+      "title": "З Новим роком, дорогенькі!",
+      "text": "З Новим роком, дорогенькі!",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36260",
+      "publishedAt": "2026-12-31T22:00:22+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-e81a1a71115f",
+      "title": "😂",
+      "text": "😂 Навіть у блекаут новорічний стіл сам себе не приготує 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112295",
+      "publishedAt": "2026-12-31T20:13:27+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-25a00c5e87bc",
+      "title": "🪫",
+      "text": "🪫 Графік відключення електропостачання для Київської області на перший день 2027 року 💧 💡 ГРАФІКИ у Києві та області дивіться тут @kyivsvitlo_dtek ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112294",
+      "publishedAt": "2026-12-31T19:59:20+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-71bfbeefd428",
+      "title": "💡",
+      "text": "💡 У Києві скасували екстрені відключення світла, повертаються графіки , - повідомляє Укренерго. 💧 💡 ГРАФІКИ у Києві та області дивіться тут @kyivsvitlo_dtek 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112293",
+      "publishedAt": "2026-12-31T18:25:09+00:00",
+      "importance": "orange"
+    },
+    {
+      "id": "kyivinfo-1b81dadc04a8",
+      "title": "❗️",
+      "text": "❗️ За запуск салютів 🎇 на Новий рік українцям загрожує штраф до 34 тисяч гривень або позбавлення волі Відповідальність за використання піротехніки: ▪️ За заборонені вироби — штраф 595–1020 грн із конфіскацією, за повторне порушення — до 1700 грн; ▪️ За хуліганство — штраф до 34 тисяч грн або обмеження волі до 5 років; ▪️ За групове хуліганство — до 4 років ув’язнення; ▪️ Якщо порушення вчинили неповнолітні, їхнім батькам загрожує штраф до 5100 грн. Виняток — піротехніка класу F1: бенгальські вогні, хлопавки та фонтани для тортів. 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112292",
+      "publishedAt": "2026-12-31T17:07:36+00:00",
+      "importance": "normal"
+    },
     {
       "id": "kyivinfo-f58c71848154",
       "title": "🙄",
@@ -2323,186 +2393,6 @@
       "url": "https://t.me/kyiv_nebo/36081",
       "publishedAt": "2026-12-28T23:00:12+00:00",
       "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-83a29fdee8a2",
-      "title": "🤯",
-      "text": "🤯 💡 21,5 години без світла. Графіки відключень на завтра для Київської області 💧 💡 Все про світло і воду у Києві та області читайте тут @kyivsvitlo_dtek Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111997",
-      "publishedAt": "2026-12-28T21:25:07+00:00",
-      "importance": "orange"
-    },
-    {
-      "id": "kyivnebo-a17106414ced",
-      "title": "Масовану атаку очікуємо в ніч з 29 на 30 грудня",
-      "text": "Масовану атаку очікуємо в ніч з 29 на 30 грудня",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/36074",
-      "publishedAt": "2026-12-28T20:46:22+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-5aefd4fc462c",
-      "title": "Відбій",
-      "text": "Відбій",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/36073",
-      "publishedAt": "2026-12-28T20:02:13+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-37544f958f02",
-      "title": "Має бути відбій",
-      "text": "Має бути відбій",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/36072",
-      "publishedAt": "2026-12-28T19:49:09+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-7873b5d432ca",
-      "title": "Працює вороже ППО",
-      "text": "Працює вороже ППО",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/36071",
-      "publishedAt": "2026-12-28T19:27:18+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-9ef8d555b7df",
-      "title": "Загроза балістики Брянськ",
-      "text": "Загроза балістики Брянськ",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/36070",
-      "publishedAt": "2026-12-28T19:24:13+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-faf8be44d5e2",
-      "title": "🤯",
-      "text": "🤯 ❗️ ГОРИТЬ квартира на вул. Володимира Сікевича 12 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111994",
-      "publishedAt": "2026-12-28T19:16:30+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-166c81524bfd",
-      "title": "💧",
-      "text": "💧 У Солом’янському районі Києва тимчасово відсутня гаряча вода через аварію на котельні Відновити постачання планують до 10:00 29 грудня. ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111993",
-      "publishedAt": "2026-12-28T19:08:58+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-1eaeafc34786",
-      "title": "❗️",
-      "text": "❗️ Другий етап припинення вогню має бути, і напередодні росія знов хоче зробити масовану атаку , – Зеленський у зверненні. 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111991",
-      "publishedAt": "2026-12-28T18:08:23+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-0307b270a675",
-      "title": "Відбій",
-      "text": "Відбій",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/36069",
-      "publishedAt": "2026-12-28T18:05:26+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-3990d86a184c",
-      "title": "✅",
-      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111990",
-      "publishedAt": "2026-12-28T18:05:22+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-2faf40918aad",
-      "title": "✈️",
-      "text": "✈️ ⚠️ Борт Ту-22м2 в районі Курська. Загроза ракет Х-22/32",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111989",
-      "publishedAt": "2026-12-28T17:51:50+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-58aa3d837c35",
-      "title": "Оновлення. Загроза через борт Ту-22м3",
-      "text": "Оновлення. Загроза через борт Ту-22м3",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/36068",
-      "publishedAt": "2026-12-28T17:51:05+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-4dac7ef04d12",
-      "title": "⚠️",
-      "text": "⚠️ 🚀 Герань-5 на Трипілля, Українка",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111988",
-      "publishedAt": "2026-12-28T17:49:33+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivnebo-c642edec0379",
-      "title": "Без фіксації цілей",
-      "text": "Без фіксації цілей",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/36067",
-      "publishedAt": "2026-12-28T17:43:54+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-4827e613c97e",
-      "title": "🔴",
-      "text": "🔴 🔴 🔴 ⚠️ Загроза балістики 🚀 через активність ОТРК 💥 ворога В укриття! ➡️ Попередьте рідних! 📢 Відправляйте друзям, багато хто не знає де переглянути інформацію про загрози! ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111987",
-      "publishedAt": "2026-12-28T17:41:33+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivnebo-b12f0b1350c9",
-      "title": "Загроза балістики з Брянська",
-      "text": "Загроза балістики з Брянська",
-      "source": "Київ Небо",
-      "region": "kyiv",
-      "url": "https://t.me/kyiv_nebo/36066",
-      "publishedAt": "2026-12-28T17:41:16+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-d7446c58ebec",
-      "title": "⚠️",
-      "text": "⚠️ КИЇВ та область ТРИВОГА ⚠️",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/111986",
-      "publishedAt": "2026-12-28T17:41:10+00:00",
-      "importance": "red"
     }
   ]
 }

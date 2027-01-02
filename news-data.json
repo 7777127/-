@@ -1,9 +1,199 @@
 {
   "ok": true,
-  "fetchedAt": "2027-01-01T18:34:40.908202+00:00",
+  "fetchedAt": "2027-01-02T00:05:22.359141+00:00",
   "retentionDays": 3,
-  "count": 149,
+  "count": 165,
   "items": [
+    {
+      "id": "kyivinfo-a7a1843bd578",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112336",
+      "publishedAt": "2027-01-01T23:55:38+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-6d728a66f86e",
+      "title": "🟡",
+      "text": "🟡 Вишгородський район — повітряна тривога, жовтий рівень Реактив на ЧЗВ Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112335",
+      "publishedAt": "2027-01-01T23:32:30+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-2515edcaab75",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112334",
+      "publishedAt": "2027-01-01T22:53:09+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-b7f27b8d7924",
+      "title": "Яник викатіл обращєніє до НР",
+      "text": "Яник викатіл обращєніє до НР 🐒 а хейтери скажуть що ШІ 😂 ㅤ 👉🏽 Надіслати матеріал 👉🏽 ПІДПИСАТИСЬ ⤵️",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112333",
+      "publishedAt": "2027-01-01T22:03:26+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-40c71c58db42",
+      "title": "🟡",
+      "text": "🟡 Броварський район (Київська обл.) Жовтий рівень тривоги. Прямуйте в укриття! Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112332",
+      "publishedAt": "2027-01-01T21:49:36+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-2869e15d6112",
+      "title": "✈️",
+      "text": "✈️ Почались пуски БПЛА шахедів (реактивних) з різних напрямків 🐒",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112331",
+      "publishedAt": "2027-01-01T21:24:54+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-ec55a1692bb9",
+      "title": "✅",
+      "text": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112330",
+      "publishedAt": "2027-01-01T21:14:14+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-9db491d2cd53",
+      "title": "Відбій",
+      "text": "Відбій",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36271",
+      "publishedAt": "2027-01-01T21:14:14+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-e5b59c765455",
+      "title": "Протягом ночі реагуйте на можливі балістичні загрози",
+      "text": "Протягом ночі реагуйте на можливі балістичні загрози",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36270",
+      "publishedAt": "2027-01-01T21:11:55+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-e513e7f644ae",
+      "title": "У нас поки все тихо",
+      "text": "У нас поки все тихо",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36269",
+      "publishedAt": "2027-01-01T21:11:08+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-f65afc664ec0",
+      "title": "У русні ракетна небезпека",
+      "text": "У русні ракетна небезпека",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36268",
+      "publishedAt": "2027-01-01T21:11:03+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-3b82c9a49791",
+      "title": "Перемир’я офіційно завершилося",
+      "text": "Перемир’я офіційно завершилося",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36267",
+      "publishedAt": "2027-01-01T21:02:49+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-7f9c92c1a944",
+      "title": "✈️",
+      "text": "✈️ Зникла на Чернігівщині . До відбою уважно!",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112329",
+      "publishedAt": "2027-01-01T21:01:54+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-8d1b184c6e2f",
+      "title": "Більше не фіксуються",
+      "text": "Більше не фіксуються",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36265",
+      "publishedAt": "2027-01-01T21:01:25+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivinfo-13ec5aaf77bd",
+      "title": "🔴",
+      "text": "🔴 🔴 🔴 ❗️ БАЛІСТИКА НА КИЇВ 🚀 в укриття! ㅤ Надсилайте новини в анонімний бот ➡️ @novosty_kiev_bot 🇺🇦 ➡️ ПІДПИСАТИСЬ ⤵️ LIVE",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112328",
+      "publishedAt": "2027-01-01T21:00:35+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-97279103d4da",
+      "title": "⚠️",
+      "text": "⚠️ ❗️ УВАГА! ПОВІТРЯНА ТРИВОГА! Всі в УКРИТТЯ! Детальний радар 👉🏽 @kievinform_ua1",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112327",
+      "publishedAt": "2027-01-01T21:00:22+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivnebo-03ab02e4ab4d",
+      "title": "4 цілі",
+      "text": "4 цілі",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36264",
+      "publishedAt": "2027-01-01T21:00:17+00:00",
+      "importance": "normal"
+    },
+    {
+      "id": "kyivnebo-7e7965769976",
+      "title": "Балістика на Київ",
+      "text": "Балістика на Київ",
+      "source": "Київ Небо",
+      "region": "kyiv",
+      "url": "https://t.me/kyiv_nebo/36263",
+      "publishedAt": "2027-01-01T20:59:47+00:00",
+      "importance": "red"
+    },
+    {
+      "id": "kyivinfo-5b9fc5d0536c",
+      "title": "❗️",
+      "text": "❗️ Нагадуємо, що сьогодні о 23:01 закінчується «новорічне перемирʼя» і росія вже доставила 530 реактивних шахедів та значну партію балістичних ракет на пускові – ворог активно готується до нової масованої атаки напередодні останнього етапу припинення вогню 🇺🇦 Київ ІНФО | Надіслати новину",
+      "source": "Київ ІНФО",
+      "region": "kyiv",
+      "url": "https://t.me/kievinfo_kyiv/112326",
+      "publishedAt": "2027-01-01T20:23:55+00:00",
+      "importance": "red"
+    },
     {
       "id": "kyivinfo-d9aae39e74eb",
       "title": "🤯",
@@ -1462,36 +1652,6 @@
       "region": "kyiv",
       "url": "https://t.me/kievinfo_kyiv/112118",
       "publishedAt": "2026-12-30T00:05:35+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-79b94f4d8c95",
-      "title": "‼️",
-      "text": "‼️ Циркони на Київ уважно",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/112117",
-      "publishedAt": "2026-12-30T00:03:43+00:00",
-      "importance": "normal"
-    },
-    {
-      "id": "kyivinfo-e4e38b0a7d87",
-      "title": "‼️",
-      "text": "‼️ Загроза БАЛІСТИКИ",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/112116",
-      "publishedAt": "2026-12-30T00:02:34+00:00",
-      "importance": "red"
-    },
-    {
-      "id": "kyivinfo-4eafa61ef6ac",
-      "title": "❗️",
-      "text": "❗️ Аварійні відключення діятимуть і завтра у Києві та області: наразі немає можливості повернутися до планових графіків, — Укренерго. 🇺🇦 Київ ІНФО | Надіслати новину",
-      "source": "Київ ІНФО",
-      "region": "kyiv",
-      "url": "https://t.me/kievinfo_kyiv/112082",
-      "publishedAt": "2026-12-29T18:47:48+00:00",
       "importance": "normal"
     }
   ]
